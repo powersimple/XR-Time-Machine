@@ -1,5 +1,5 @@
 // Altspace plugin: the bone codec the studio uses to turn recorded Altspace bone poses into skeletons.
-// Joint positions come back in the avatar's local space (root at the origin, metres, y up, facing +z).
+// Joint positions come back in WORLD space (metres, y up): a bone pose carries the hip's world position and rotation.
 import { BONE_INDEX, BONE_POSE_CODEC_VERSION, decodeBonePose, forwardKinematics, loadRig } from 'altspace.js';
 
 const rig = loadRig('human');

@@ -10,10 +10,16 @@
 //                  bones?: false | { fromMs }                   no bone poses at all, or none until fromMs
 //                  transformHz?: number }]                      publish rate (default 60), e.g. lowered by distance LOD
 //   lines: [{ speaker, startMs, endMs, text }]
+//   objects?: [{ id, name, typeKey?, position, createdMs?, deletedMs?,
+//                moves?: [{ fromMs, toMs, to, by? }] }]     synced objects; a move is someone (by: character id) carrying it
+//   initialState?: { public: {}, protected: {} }            room state when the scene starts
+//   roomState?: [{ atMs, scope, path, value?, deleted? }]   room-state changes (the media on a screen is room state)
+//   userState?: [{ atMs, who, path, value }]                a character's own state changing (mute icon, raised hand)
 //   faults?: { voiceStalls: [{ fromMs, toMs }]        voice delivery pauses, then bursts everything that queued
 //              transformFreezes: [{ peer, fromMs, toMs }]  a peer's transform stops updating
 //              clockStalls: [{ atMs, durationMs }] }  the whole process stalls (GC, OS); timers fire late once
 import { BONE_INDEX, loadRig, quatFromEuler, quatFromYaw, quatMultiply, restPose } from 'altspace.js';
+const quatRotate = ([x, y, z, w], v) => { const tx = 2 * (y * v[2] - z * v[1]), ty = 2 * (z * v[0] - x * v[2]), tz = 2 * (x * v[1] - y * v[0]); return [v[0] + w * tx + (y * tz - z * ty), v[1] + w * ty + (z * tx - x * tz), v[2] + w * tz + (x * ty - y * tx)]; };
 
 export const VOICE_SAMPLE_RATE = 48_000;
 const TURN_MS = 500; // time to turn and face a new speaker
@@ -104,8 +110,38 @@ export function buildScene(def) {
     const lift = w * (45 + 20 * Math.sin(s * 2 * Math.PI * 1.3));
     rotations[BONE_INDEX.RightLowerArm] = quatMultiply(quatFromEuler(0, 0, lift), rest.rotations[BONE_INDEX.RightLowerArm]);
     const breathe = 0.004 * Math.sin(s * 2 * Math.PI * 0.25);
-    const hip = rest.hipWorldPos;
-    return { hipWorldPos: [hip[0], hip[1] + breathe, hip[2]], rotations };
+    // As the app sends it: the hip in WORLD space, and rotations[0] the hip's world rotation.
+    const root = rootAt(c, t), hip = rest.hipWorldPos;
+    rotations[0] = quatMultiply(root.rotation, rotations[0]);
+    const h = quatRotate(root.rotation, [hip[0], hip[1] + breathe, hip[2]]);
+    return { hipWorldPos: [root.position[0] + h[0], root.position[1] + h[1], root.position[2] + h[2]], rotations };
+  }
+
+  // ---- synced objects, room state and user state ----
+  const objects = (def.objects ?? []).map((o) => ({ typeKey: 'prop', createdMs: 0, deletedMs: Infinity, moves: [], ...o }));
+  const objectExistsAt = (o, t) => t >= o.createdMs && t < o.deletedMs;
+  // Carried objects ease to where they're taken and turn as they go; otherwise they stay exactly where they are.
+  function objectPoseAt(o, t) {
+    let p = o.position, yaw = 0;
+    for (const m of o.moves) {
+      if (t <= m.fromMs) break;
+      const k = Math.min(1, (t - m.fromMs) / (m.toMs - m.fromMs));
+      const e = k * k * (3 - 2 * k);
+      p = p.map((v, i) => v + (m.to[i] - v) * e);
+      yaw += 90 * e;
+    }
+    return { position: p.map((v) => Math.round(v * 1e4) / 1e4), rotation: quatFromYaw(yaw) };
+  }
+  // Who holds it: whoever last started carrying it (null: nobody has yet).
+  const objectOwnerAt = (o, t) => o.moves.findLast((m) => t >= m.fromMs && m.by)?.by ?? null;
+  const roomChanges = [...(def.roomState ?? [])].sort((a, b) => a.atMs - b.atMs);
+  const userChanges = [...(def.userState ?? [])].sort((a, b) => a.atMs - b.atMs);
+  const initialState = { public: {}, protected: {}, ...def.initialState };
+  // The room state at time t, as { public, protected }.
+  function roomStateAt(t) {
+    const s = { public: { ...initialState.public }, protected: { ...initialState.protected } };
+    for (const c of roomChanges) { if (c.atMs > t) break; if (c.deleted) delete s[c.scope ?? 'public'][c.path]; else s[c.scope ?? 'public'][c.path] = c.value; }
+    return s;
   }
 
   const hasBonesAt = (c, t) => c.bones !== false && !(c.bones && t < c.bones.fromMs);
@@ -153,6 +189,7 @@ export function buildScene(def) {
     name: def.name, description: def.description ?? '', durationMs: def.durationMs, characters, lines, faults,
     byId, sessionAt, isPresent, speakersAt, positionAt, rootAt, bonePoseAt, hasBonesAt, isMuted, isFrozen,
     voiceSamples, voicedExtent,
+    objects, objectExistsAt, objectPoseAt, objectOwnerAt, roomChanges, userChanges, initialState, roomStateAt,
     transformHz: (c) => c.transformHz ?? 60,
   };
 }

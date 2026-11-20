@@ -5,9 +5,12 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { dot, length, normalize, sub } from './math.mjs';
+import { decodeVoiceFile } from '../voice-sink.mjs';
 
 function readStem(rec, peer) {
   if (!peer.voiceFile) return null;
+  const decoded = decodeVoiceFile(join(rec.dir, peer.voiceFile)); // Opus tracks are decoded by ffmpeg
+  if (decoded) return decoded;
   const wav = readFileSync(join(rec.dir, peer.voiceFile));
   return new Int16Array(wav.buffer.slice(wav.byteOffset + 44, wav.byteOffset + wav.length));
 }

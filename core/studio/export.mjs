@@ -8,6 +8,8 @@
 //   project.json            cameras, cut list and audio modes: edit and re-export to change decisions
 // Each movie renders in its own worker thread (one per camera, one for the program), so exports scale with cores.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { wavBytes } from '../audio.mjs';
+import { decodeVoiceFile } from '../voice-sink.mjs';
 import { availableParallelism } from 'node:os';
 import { join, resolve } from 'node:path';
 import { Worker } from 'node:worker_threads';
@@ -62,7 +64,16 @@ export async function exportStudio(dir, { codecs = {}, codecsModule = null, work
   writeFileSync(join(out, 'mix-spatial.wav'), stereoWav(mixProgram(rec, { fps, frames, cameraAt, defaultMode: 'spatial', modes: {} }), rate));
   if (Object.keys(audio.modes).length) writeFileSync(join(out, 'mix-program.wav'), stereoWav(mixProgram(rec, { fps, frames, cameraAt, ...audio }), rate));
 
-  const stems = [...rec.peers.values()].filter((p) => p.voiceFile).map((p) => ({ id: p.id, name: p.name, path: resolve(dir, p.voiceFile) }));
+  // Editors don't read Ogg Opus: each Opus voice track is decoded to a WAV stem here, at edit time only.
+  const stems = [...rec.peers.values()].filter((p) => p.voiceFile).map((p) => {
+    const source = resolve(dir, p.voiceFile);
+    const pcm = decodeVoiceFile(source);
+    if (!pcm) return { id: p.id, name: p.name, path: source };
+    mkdirSync(join(out, 'stems'), { recursive: true });
+    const path = resolve(out, 'stems', `${p.voiceFile.replace(/.[^.]+$/, '')}.wav`);
+    writeFileSync(path, wavBytes([pcm], rate));
+    return { id: p.id, name: p.name, path };
+  });
   const media = { cameras: files, program: { path: resolve(out, 'program.mov') }, mixes: { micd: resolve(out, 'mix-micd.wav'), spatial: resolve(out, 'mix-spatial.wav') }, stems };
   const markers = [];
   for (const p of rec.peers.values()) for (const t of p.turns) {

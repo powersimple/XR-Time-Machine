@@ -202,4 +202,80 @@ function chaosScenario() {
 }
 export const chaos = chaosScenario();
 
-export const scenarios = { campfire, crowd, reconnect, mutes, network, bones, edge, chaos, long };
+// A show night, the way The Polys runs one (seeded, the same every run): the room fills a few people at a time,
+// a host talks from the stage, a video plays on the screen (protected room state, as the world's console writes it),
+// the volume changes, trophies are carried from the table to winners, hands go up, people mute and leave.
+// The world sits 800 m up, as The Polys does.
+function showScenario() {
+  let seed = 1977;
+  const rand = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+  const pick = (n) => Math.floor(rand() * n);
+  const durationMs = 120_000;
+  const Y = 800;
+  const names = ['Host', 'Juno', 'Kit', 'Lena', 'Milo', 'Nell', 'Otto', 'Pia', 'Quin', 'Rae', 'Sol', 'Tess', 'Uma', 'Vik', 'Wren', 'Xan', 'Yara', 'Zed', 'Abe', 'Bly', 'Cass', 'Dov', 'Esme', 'Finn'];
+  const seat = (i) => { const row = Math.floor((i - 1) / 6), col = (i - 1) % 6; return [(col - 2.5) * 1.1, Y, -3 - row * 1.3]; };
+  const characters = names.map((name, i) => {
+    const join = i === 0 ? 0 : i < 4 ? 500 * i : 3_000 + (i - 4) * 3_500 + pick(1_500); // the room fills over ~75 s
+    const c = { id: name.toLowerCase(), displayName: name, userId: 'sq:7' + String(i).padStart(3, '0'), pitchHz: 100 + ((i * 37) % 140), position: i === 0 ? [0, Y, 2.5] : [6 + Math.round(rand() * 20) / 10, Y, -8 + Math.round(rand() * 20) / 10], sessions: [{ joinMs: join }] };
+    // everyone but the host walks in from the door to a seat
+    c.walks = i === 0 ? [{ fromMs: 60_000, toMs: 63_000, to: [1.5, Y, 2.5] }] : [{ fromMs: join + 500, toMs: join + 4_500 + pick(2_000), to: seat(i) }];
+    if (i === 9) c.sessions = [{ joinMs: join, leaveMs: 70_000 }];                                    // leaves early
+    if (i === 12) c.sessions = [{ joinMs: join, leaveMs: 80_000, peerId: 'p-uma' }, { joinMs: 81_200, peerId: 'p-uma' }]; // drops and reconnects
+    if (i === 15) c.transformHz = 10;                                                                   // far away: thinned by the server
+    if (i === 17) c.bones = { fromMs: join + 3_000 };                                                   // avatar slow to load
+    c.mutes = i > 0 && i % 4 === 0 ? [{ fromMs: 0, toMs: durationMs }] : [];                            // muted throughout
+    return c;
+  });
+  const lines = [];
+  const say = (speaker, startMs, len, text) => lines.push({ speaker, startMs, endMs: Math.min(durationMs - 300, startMs + len), text });
+  say('host', 1_000, 9_000, 'Welcome, find a seat, we start in a minute.');
+  say('juno', 11_000, 3_000, 'Is this seat taken?');
+  say('kit', 13_500, 2_500, 'Go ahead.');
+  say('host', 20_000, 12_000, 'Good evening and welcome to the show.');
+  say('host', 62_000, 10_000, 'And the award goes to Lena.');
+  say('lena', 73_000, 8_000, 'Thank you, I did not expect this.');
+  say('milo', 76_000, 2_500, '(cheers)');
+  say('nell', 76_300, 2_800, '(cheers)');
+  say('otto', 76_500, 2_000, '(cheers)');
+  say('host', 84_000, 9_000, 'Our second award goes to Pia.');
+  say('pia', 95_000, 7_000, 'This is wonderful.');
+  for (let t = 104_000; t < durationMs - 3_000; t += 2_200 + pick(1_500)) say(names[1 + pick(11)].toLowerCase(), t, 1_500 + pick(2_000), 'chatter');
+  const K = 'polysconsole_';
+  return {
+    name: 'show', description: 'A show night: 24 people arrive over 75 s, a host on stage, a video on the screen, trophies carried to winners, hands, mutes, a reconnect.',
+    durationMs, characters, lines,
+    initialState: { public: {}, protected: { [K + 'video']: 'GpLZe8XO3MA@0', [K + 'label']: 'DJ Manynames: Keyframe', [K + 'muted']: '0', [K + 'stopped']: '0', [K + 'vol']: '60' } },
+    roomState: [
+      { atMs: 18_000, scope: 'protected', path: K + 'vol', value: '25' },                 // music down for the welcome
+      { atMs: 32_500, scope: 'protected', path: K + 'video', value: 'dQw4w9WgXcQ@12' },   // the opening film
+      { atMs: 32_500, scope: 'protected', path: K + 'label', value: 'Opening film' },
+      { atMs: 32_600, scope: 'protected', path: K + 'vol', value: '80' },
+      { atMs: 58_000, scope: 'protected', path: K + 'stopped', value: '1' },              // film over
+      { atMs: 59_000, scope: 'public', path: 'handRaisingEnabled', value: true },
+      { atMs: 83_000, scope: 'protected', path: K + 'muted', value: '1' },
+      { atMs: 103_000, scope: 'protected', path: K + 'stopped', value: '0' },             // walk-out music
+      { atMs: 103_000, scope: 'protected', path: K + 'video', value: 'GpLZe8XO3MA@0' },
+      { atMs: 103_100, scope: 'protected', path: K + 'muted', value: '0' },
+    ],
+    userState: [
+      { atMs: 40_000, who: 'milo', path: 'muted', value: '1' },
+      { atMs: 61_000, who: 'kit', path: 'handRaise', value: '1790000061000' },
+      { atMs: 66_000, who: 'kit', path: 'handRaise', value: '' },
+      { atMs: 75_500, who: 'milo', path: 'muted', value: '0' },
+      { atMs: 90_000, who: 'tess', path: 'avatar', value: 'avatar-b' },
+    ],
+    objects: [
+      { id: 'Poly Trophy Body 01', name: 'Poly Trophy Body 01', typeKey: 'trophy', position: [-1.5, Y + 1, 3.5],
+        moves: [{ fromMs: 68_000, toMs: 72_000, to: [0.8, Y + 1.2, 2.2], by: 'host' }, { fromMs: 73_000, toMs: 80_000, to: [-0.6, Y + 1.1, -3], by: 'lena' }] },
+      { id: 'Poly Trophy Body 02', name: 'Poly Trophy Body 02', typeKey: 'trophy', position: [-1.2, Y + 1, 3.5],
+        moves: [{ fromMs: 91_000, toMs: 94_500, to: [1.0, Y + 1.2, 2.2], by: 'host' }, { fromMs: 96_000, toMs: 101_000, to: [1.6, Y + 1.1, -4.3], by: 'pia' }] },
+      { id: 'Poly Trophy Body 03', name: 'Poly Trophy Body 03', typeKey: 'trophy', position: [-0.9, Y + 1, 3.5] }, // never touched
+      { id: 'Mini Monolith 2022', name: 'Mini Monolith 2022', typeKey: 'monolith', position: [3, Y + 1, 3], createdMs: 50_000, deletedMs: 110_000,
+        moves: [{ fromMs: 105_000, toMs: 108_000, to: [3, Y + 1.5, 1], by: 'juno' }] },
+    ],
+    faults: { voiceStalls: [{ fromMs: 26_000, toMs: 26_300 }], transformFreezes: [{ peer: 'sol', fromMs: 88_000, toMs: 89_000 }], clockStalls: [{ atMs: 47_000, durationMs: 120 }] },
+  };
+}
+export const show = showScenario();
+
+export const scenarios = { campfire, crowd, reconnect, mutes, network, bones, edge, chaos, long, show };

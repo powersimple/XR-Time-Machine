@@ -1,4 +1,5 @@
-// One participant's voice: places each arriving frame on the recording's timeline and streams it to a WAV file.
+// One participant's voice: places each arriving frame on the recording's timeline and streams it to a sink
+// (see ./voice-sink.mjs: Ogg Opus while recording, or WAV).
 //
 // Frames carry no timestamps, only their arrival time, and arrival is noisy: frames come late and in bursts,
 // and stop entirely while someone is muted. The audio's own sample count is the clock. Placement rules:
@@ -9,8 +10,8 @@
 //    shows lateness that stays high. So a run is split only when lateness stays above GAP_MS for LOOKAHEAD_MS
 //    of arrival time. To allow that, frames are committed to disk only once they're LOOKAHEAD_MS old.
 //  - Speech detection runs on committed frames, so its times always match the audio's place in the file.
-import { closeSync, openSync, writeSync } from 'node:fs';
-import { SAMPLE_RATE, wavHeader } from './audio.mjs';
+import { SAMPLE_RATE } from './audio.mjs';
+import { wavSink } from './voice-sink.mjs';
 
 const MS = SAMPLE_RATE / 1000;
 const LOOKAHEAD_MS = 300;
@@ -20,11 +21,10 @@ const SPEAKING_RMS = 0.01;
 const SPEAKING_HOLD_MS = 400;
 
 export class VoiceTrack {
-  constructor(path, { onSpeaking } = {}) {
-    this.path = path;
-    this.fd = openSync(path, 'w');
-    writeSync(this.fd, wavHeader(0)); // sizes patched on close; tools/recover can fix them after a crash
-    this.cursor = 0; // samples written to disk
+  // sink: where the samples go (./voice-sink.mjs); a path alone means a WAV there.
+  constructor(sink, { onSpeaking } = {}) {
+    this.sink = typeof sink === 'string' ? wavSink(sink) : sink;
+    this.cursor = 0; // samples handed to the sink
     this.run = null; // { lead, samples, committed } for the current run of audio
     this.pending = []; // [{ pcm, rms, arrived, offset }] not yet committed; offset = position within its run
     this.candidate = -1; // index in pending of an unsettled jump in lateness (a possible gap), or -1
@@ -116,7 +116,8 @@ export class VoiceTrack {
       if (at < this.cursor) { pcm = pcm.subarray(Math.min(pcm.length, this.cursor - at)); at = this.cursor; }
       if (at > this.cursor) {
         // A gap (mute, dropout) is silence too: without this a turn would never end across a long mute.
-        this.write(new Int16Array(at - this.cursor));
+        // in pieces: someone muted for an hour is hundreds of MB of zeros as one array
+        for (let left = at - this.cursor; left > 0;) { const n = Math.min(left, SAMPLE_RATE * 10); this.write(new Int16Array(n)); left -= n; }
         this.detectSpeech(0, this.cursor / MS);
       }
       if (pcm.length) this.write(pcm);
@@ -127,7 +128,7 @@ export class VoiceTrack {
   }
 
   write(pcm) {
-    writeSync(this.fd, Buffer.from(pcm.buffer, pcm.byteOffset, pcm.byteLength));
+    this.sink.write(pcm);
     this.cursor += pcm.length;
   }
 
@@ -151,10 +152,10 @@ export class VoiceTrack {
     this.run = null; // the next frame starts a new run, placed by its own arrival
   }
 
-  close() {
+  // Resolves once the file is finished: { samples, runs, ok, note?, parts? }.
+  async close() {
     this.flush();
-    writeSync(this.fd, wavHeader(this.cursor), 0, 44, 0);
-    closeSync(this.fd);
-    return { samples: this.cursor, runs: this.runs };
+    const result = await this.sink.close();
+    return { samples: this.cursor, runs: this.runs, ...result };
   }
 }

@@ -2,6 +2,9 @@
 // It implements the parts of the RoomClient API a recorder uses, with the same shapes:
 //   on(event, fn) -> off, joinRoom(), getPeers(), getPeer(), transforms.view(target).sample()/.extension(),
 //   voice.onRemotePcmFrame(), leaveRoom(), disconnect()  (so altspace.js's own hardLeave() works on it)
+//   getRoomState(), roomStateSnapshot / roomStateChanged, userStateChanged, getObjects(), objectSnapshot /
+//   objectCreated / objectOwnerChanged / objectDeleted, transforms.view({ kind: 'object' }), setOwnUserState(),
+//   setRoomState() (a test's stand-in for a moderator's panel writing protected state), roomTimeMs
 // Time comes from a clock (see ../../core/clock.mjs): virtual for instant runs, or wall-clock for real time.
 // The scene's faults are played too: mutes, voice delivery stalls, frozen transforms, low transform rates.
 import { BONE_POSE_CODEC_ID, encodeBonePose, guestAvatarTriple } from 'altspace.js';
@@ -23,6 +26,10 @@ export function createMockRoomClient({ clock, scene = buildScene(campfire), disp
   let joined = false;
   let voiceSample = 0;
   let boneSlot = -1;
+  let stateCursor = 0, userCursor = 0, revision = 0;
+  const roomState = { public: { ...scene.initialState.public }, protected: { ...scene.initialState.protected } };
+  const liveObjects = new Map(); // object id -> SyncedObjectRecord
+  const ownUserState = {};
 
   const local = { peerId: 'p-local', roomSessionId: 'rs-local', displayName, isLocal: true };
   const triple = guestAvatarTriple();
@@ -39,8 +46,26 @@ export function createMockRoomClient({ clock, scene = buildScene(campfire), disp
     userState: { ...triple, avatarImage: '', muted: '0', cam: '', handRaise: '' },
   });
 
+  const sessionOf = (characterId) => {
+    for (const p of present.values()) if (p.c.id === characterId) return p.view.roomSessionId;
+    return 'rs-nobody';
+  };
+  const objectRecord = (o, t) => ({
+    objectId: o.id, typeKey: o.typeKey, origin: 'scene', ownerRoomSessionId: sessionOf(scene.objectOwnerAt(o, t)),
+    ownerDisconnectPolicy: 'release', ownershipGeneration: 1, locked: false, components: {}, metadata: { name: o.name },
+    state: { transform: { position: [...scene.objectPoseAt(o, t).position], rotation: [...scene.objectPoseAt(o, t).rotation] }, ownershipGeneration: 1, updatedAtEpochMs: 0 },
+    revision: 1, createdAtEpochMs: 0,
+  });
+  function applyRoomChange(c) {
+    const scope = c.scope ?? 'public';
+    if (c.deleted) delete roomState[scope][c.path]; else roomState[scope][c.path] = c.value;
+    emit('roomStateChanged', { scope, revision: ++revision, changes: [c.deleted ? { path: c.path, deleted: true } : { path: c.path, value: c.value }] });
+  }
+
   function tick() {
     const t = clock.now();
+    // Room state changes that are due.
+    while (stateCursor < scene.roomChanges.length && scene.roomChanges[stateCursor].atMs <= t) applyRoomChange(scene.roomChanges[stateCursor++]);
     // Joins and leaves.
     for (const [peerId, p] of present) {
       if (!scene.sessionAt(p.c, t) || scene.sessionAt(p.c, t).peerId !== peerId) {
@@ -56,6 +81,30 @@ export function createMockRoomClient({ clock, scene = buildScene(campfire), disp
         present.set(session.peerId, { c, view });
         emit('peerJoined', view);
       }
+    }
+    // Synced objects: created, handed over, deleted (after joins, so an owner who just arrived is known).
+    for (const o of scene.objects) {
+      const exists = scene.objectExistsAt(o, t), rec = liveObjects.get(o.id);
+      if (exists && !rec) { const r = objectRecord(o, t); liveObjects.set(o.id, r); if (joined && t > 0) emit('objectCreated', { object: r, revision: ++revision }); }
+      else if (!exists && rec) { liveObjects.delete(o.id); emit('objectDeleted', { objectId: o.id, reason: 'deleted', revision: ++revision }); }
+      else if (exists) {
+        const owner = sessionOf(scene.objectOwnerAt(o, t));
+        if (owner !== rec.ownerRoomSessionId) {
+          const previous = rec.ownerRoomSessionId;
+          const next = { ...objectRecord(o, t), ownershipGeneration: rec.ownershipGeneration + 1 };
+          liveObjects.set(o.id, next);
+          emit('objectOwnerChanged', { object: next, previousOwnerRoomSessionId: previous, reason: 'acquired', revision: ++revision });
+        }
+      }
+    }
+    // User state changes that are due (a mute icon, a raised hand).
+    while (userCursor < scene.userChanges.length && scene.userChanges[userCursor].atMs <= t) {
+      const u = scene.userChanges[userCursor++];
+      const p = [...present.values()].find((x) => x.c.id === u.who);
+      if (!p) continue;
+      p.view.userState = { ...p.view.userState, [u.path]: u.value };
+      emit('userStateChanged', { roomSessionId: p.view.roomSessionId, revision: ++revision, changes: [{ path: u.path, value: u.value }] });
+      emit('peerUpdated', p.view);
     }
     // Transforms, at each peer's own rate, unless frozen.
     for (const { c, view } of present.values()) {
@@ -116,8 +165,23 @@ export function createMockRoomClient({ clock, scene = buildScene(campfire), disp
       tick();
       const result = { roomId, assignedInstance: requestedInstance ?? 'mock' };
       emit('roomJoined', result);
+      emit('roomStateSnapshot', { revision, public: { ...roomState.public }, protected: { ...roomState.protected }, protectedPrefixes: Object.keys(roomState.protected) });
+      emit('objectSnapshot', { revision, objects: [...liveObjects.values()] });
       return result;
     },
+    getRoomState() {
+      return { revision, values: { ...roomState.public, ...roomState.protected }, protectedPrefixes: Object.keys(roomState.protected) };
+    },
+    // Not a guest bot's right in a real room (protected writes need a moderator): tests use these to play the
+    // moderator's sleeve starting and stopping a recording.
+    async setRoomState(path, value, { scope = 'public' } = {}) { applyRoomChange({ scope, path, value }); return revision; },
+    async deleteRoomState(path, { scope = 'public' } = {}) { applyRoomChange({ scope, path, deleted: true }); return revision; },
+    getObjects() { return { revision, objects: new Map(liveObjects) }; },
+    ownUserState,
+    getOwnUserState() { return { ...ownUserState }; },
+    async setOwnUserState(path, value) { ownUserState[path] = value; return ++revision; },
+    get roomTimeMs() { return Math.round(1_000_000 + clock.now()); },
+    roomTimeStatus: 'synchronized',
     getPeers() {
       return [local, ...[...present.values()].map((p) => p.view)];
     },
@@ -127,6 +191,11 @@ export function createMockRoomClient({ clock, scene = buildScene(campfire), disp
     transforms: {
       extensions: { register() {}, get: () => true },
       view(target) {
+        if (target?.kind === 'object' && target.transformKey === 'root') {
+          const o = scene.objects.find((x) => x.id === target.objectId);
+          if (!o || !liveObjects.has(o.id)) return undefined;
+          return { sample: () => { const p = scene.objectPoseAt(o, clock.now()); return { position: [...p.position], rotation: [...p.rotation] }; }, extension: () => undefined };
+        }
         if (target?.kind !== 'participant' || target.transformKey !== 'root') return undefined;
         const rs = target.roomSessionId;
         if (!latest.has(rs)) return undefined;

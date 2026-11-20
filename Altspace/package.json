@@ -15,11 +15,21 @@
     "test:full": "node test/harness.mjs --long && node test/harness.mjs --realtime && node test/harness.mjs --crash",
     "recover": "node ../core/recover.mjs",
     "studio": "node studio.mjs",
-    "test:studio": "node test/studio.test.mjs"
+    "test:studio": "node test/studio.test.mjs",
+    "view": "node view.mjs",
+    "sim": "node --env-file-if-exists=.env record.mjs --mock --scenario show --out recordings/sim-show",
+    "test:capture": "node test/capture.test.mjs",
+    "show": "node --env-file-if-exists=.env record.mjs --follow",
+    "probe": "node --env-file-if-exists=.env bots/probe.mjs",
+    "report": "node view.mjs --check",
+    "preflight": "node --env-file-if-exists=.env preflight.mjs",
+    "signin": "node --env-file-if-exists=.env bots/probe.mjs --sign-in",
+    "replay": "node --env-file-if-exists=.env view.mjs",
+    "names": "node names.mjs"
   },
   "dependencies": {
     "@roamhq/wrtc": "^0.9.1",
-    "altspace.js": "https://greenfield-registry.sdq.st/altspace.js/-/altspace.js-0.1.2.tgz"
+    "altspace.js": "https://greenfield-registry.sdq.st/altspace.js/-/altspace.js-0.1.3.tgz"
   },
   "description": "XR Time Machine platform plugin for Altspace (altspace.js)"
 }

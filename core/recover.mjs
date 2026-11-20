@@ -18,7 +18,7 @@ export function recoverRecording(dir) {
 
   // JSONL: keep whole lines only (a crash can cut the last one short).
   let lastMs = 0;
-  for (const file of ['poses.jsonl', 'events.jsonl']) {
+  for (const file of ['poses.jsonl', 'events.jsonl', 'state.jsonl', 'objects.jsonl']) {
     const path = join(dir, file);
     if (!existsSync(path)) continue;
     const text = readFileSync(path, 'utf8');
@@ -46,8 +46,12 @@ export function recoverRecording(dir) {
   }
   // Voice files the session didn't know about yet (a voice that started after the last roster write).
   for (const [id, peer] of Object.entries(session.peers ?? {})) {
-    if (!peer.voiceFile && existsSync(join(dir, `voice-${id}.wav`))) peer.voiceFile = `voice-${id}.wav`;
+    for (const ext of ['opus', 'wav']) if (!peer.voiceFile && existsSync(join(dir, `voice-${id}.${ext}`))) peer.voiceFile = `voice-${id}.${ext}`;
   }
+  // Opus tracks need no repair: an Ogg file is whole pages, playable up to the last one written.
+  const opus = readdirSync(dir).filter((f) => /^voice-.*.opus$/.test(f));
+  if (opus.length) repaired.push(`${opus.length} Opus voice track(s): playable as they are`);
+  lastMs = Math.max(lastMs, session.aliveMs ?? 0);
 
   session.status = 'recovered';
   session.durationMs = Math.round(lastMs);

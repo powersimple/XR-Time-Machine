@@ -56,7 +56,7 @@ export function loadRecording(dir, { codecs = {} } = {}) {
     const rotation = b && k ? slerp(a.rot, b.rot, k) : a.rot;
     const ja = jointsOf(peer, a), jb = b && k ? jointsOf(peer, b) : null;
     const local = ja && jb ? ja.map((p, i) => lerp(p, jb[i], k)) : ja;
-    const joints = local?.map((p) => add(position, rotate(rotation, p))) ?? null;
+    const joints = local ?? null; // already in world space
     return { id, name: peer.name, position, rotation, joints, speaking: peer.turns.some((x) => t >= x.start && t < x.end) };
   }
 

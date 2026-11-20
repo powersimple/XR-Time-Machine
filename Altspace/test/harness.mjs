@@ -24,7 +24,7 @@ const TOL = {
   positionM: 0.001, // within the staleness window, only quantization error is allowed
   rotationDeg: 0.5,
   boneDeg: 0.5,
-  hipM: 0.001,
+  hipM: 0.005, // the codec keeps a world-space hip to a few millimetres
   realtimeExtraStaleMs: 25, // real timers run late; real-time runs also add the worst measured stall
   maxGapPeriods: 3, // real time: longest hole between pose samples, in sample periods (plus any measured stall)
   speechMs: 50,
@@ -40,7 +40,7 @@ const crash = args.includes('--crash');
 const CRASH_AT_MS = 6_000;
 const realtime = args.includes('--realtime') || crash;
 const compareDir = opt('compare');
-const names = compareDir ? [null] : opt('scenario') && opt('scenario') !== 'all' ? opt('scenario').split(',') : crash ? ['campfire'] : Object.keys(scenarios).filter((n) => n !== 'long' || args.includes('--long'));
+const names = compareDir ? [null] : opt('scenario') && opt('scenario') !== 'all' ? opt('scenario').split(',') : crash ? ['campfire'] : Object.keys(scenarios).filter((n) => (n !== 'long' && n !== 'show') || args.includes('--long'));
 
 const results = [];
 for (const name of names) results.push(await runOne(name));
@@ -209,7 +209,9 @@ function checkPose(ctx, rec, exp, max) {
   if (!exp.bones && !scene.hasBonesAt(peers(scene).find((p) => p.peerId === rec.peer).c, T - boneWindow)) { ctx.fail(where, `${rec.peer} t=${rec.t} has bones the scene never sent`); return; }
   const fit = bestInWindow(T, boneWindow, (t) => {
     const truth = truthAt(scene, rec.peer, t).bones;
-    return Math.max(...bones.rotations.map((q, b) => quatAngle(q, truth.rotations[b]))) / TOL.boneDeg;
+    // the hip is in world space, so it moves with a walking body: match the moment on the hip as well as the bones
+    const hipOff = Math.hypot(...bones.hipWorldPos.map((v, i) => v - truth.hipWorldPos[i]));
+    return Math.max(hipOff / TOL.hipM, Math.max(...bones.rotations.map((q, b) => quatAngle(q, truth.rotations[b]))) / TOL.boneDeg);
   });
   const truth = truthAt(scene, rec.peer, T - fit.ageMs).bones;
   const hip = Math.hypot(...bones.hipWorldPos.map((v, i) => v - truth.hipWorldPos[i]));

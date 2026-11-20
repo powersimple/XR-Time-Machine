@@ -1,0 +1,4651 @@
+{
+ "world": "thepolys",
+ "project": "B:/ThePolysWorld/AltspaceVR/ThePolysTheatreAltspaceVR",
+ "madeUtc": "2026-11-20T04:12:19.474Z",
+ "names": {
+  "7GygGhnmUESb09SqNW1yQg": {
+   "name": "Seat @ 8",
+   "path": "AtEmblem / Seats / Seat @ 8",
+   "in": "AtEmblem.prefab",
+   "label": "Seat @ 8"
+  },
+  "kfM8Om5JM0KHtjgyjQ40tQ": {
+   "name": "Seat @ 3",
+   "path": "AtEmblem / Seats / Seat @ 3",
+   "in": "AtEmblem.prefab",
+   "label": "Seat @ 3"
+  },
+  "XY9zKqpoFEWsvgTK41ZPgw": {
+   "name": "Seat @ 5",
+   "path": "AtEmblem / Seats / Seat @ 5",
+   "in": "AtEmblem.prefab",
+   "label": "Seat @ 5"
+  },
+  "mRFMX5H95kCjroKUh3zgTw": {
+   "name": "Seat @ 1",
+   "path": "AtEmblem / Seats / Seat @ 1",
+   "in": "AtEmblem.prefab",
+   "label": "Seat @ 1"
+  },
+  "Wv9hlkQMlE6TLuKoSxMnbQ": {
+   "name": "Seat @ 7",
+   "path": "AtEmblem / Seats / Seat @ 7",
+   "in": "AtEmblem.prefab",
+   "label": "Seat @ 7"
+  },
+  "OtmgC1bazUqngd9N3eRC6g": {
+   "name": "Seat @ 2",
+   "path": "AtEmblem / Seats / Seat @ 2",
+   "in": "AtEmblem.prefab",
+   "label": "Seat @ 2"
+  },
+  "YLmPSpqZVUiAchUl04vXvA": {
+   "name": "Seat @ 4",
+   "path": "AtEmblem / Seats / Seat @ 4",
+   "in": "AtEmblem.prefab",
+   "label": "Seat @ 4"
+  },
+  "AH-168EuKUe17DSD1rZSzA": {
+   "name": "Seat @ 6",
+   "path": "AtEmblem / Seats / Seat @ 6",
+   "in": "AtEmblem.prefab",
+   "label": "Seat @ 6"
+  },
+  "m3vbJxRZh0qRT-JHLQPA-g": {
+   "name": "ElevatorCabin",
+   "path": "ElevatorCar / ElevatorCabin",
+   "in": "ElevatorCar.prefab",
+   "label": "ElevatorCabin"
+  },
+  "2Z1b2giT50Wm7mG8_FHlrg": {
+   "name": "Seat 120",
+   "path": "ElevatorCar / Seats / Seat 120",
+   "in": "ElevatorCar.prefab",
+   "label": "Seat 120"
+  },
+  "3IC9fgDPvUCVvaIq9lwJvg": {
+   "name": "Seat 060",
+   "path": "ElevatorCar / Seats / Seat 060",
+   "in": "ElevatorCar.prefab",
+   "label": "Seat 060"
+  },
+  "Ke5fO3emN0GmVfwGKpgvSw": {
+   "name": "Seat 150",
+   "path": "ElevatorCar / Seats / Seat 150",
+   "in": "ElevatorCar.prefab",
+   "label": "Seat 150"
+  },
+  "-gIMWaFaG0OuDAC0RZHFXg": {
+   "name": "Seat 330",
+   "path": "ElevatorCar / Seats / Seat 330",
+   "in": "ElevatorCar.prefab",
+   "label": "Seat 330"
+  },
+  "tZrR4-dbwkmh5xS03Grx2g": {
+   "name": "ElevatorCar",
+   "in": "ElevatorCar.prefab",
+   "label": "ElevatorCar (23)"
+  },
+  "hRp1AooamUuNqCewKM87Vw": {
+   "name": "Thrusters",
+   "path": "ElevatorCar / Thrusters",
+   "in": "ElevatorCar.prefab",
+   "label": "Thrusters"
+  },
+  "5CheP-wJeUy1J7TcLr8HKA": {
+   "name": "Seat 180",
+   "path": "ElevatorCar / Seats / Seat 180",
+   "in": "ElevatorCar.prefab",
+   "label": "Seat 180"
+  },
+  "i3JfLLFdGUm3HhUWqFAgGw": {
+   "name": "Seat 000",
+   "path": "ElevatorCar / Seats / Seat 000",
+   "in": "ElevatorCar.prefab",
+   "label": "Seat 000"
+  },
+  "OXU3x-Kis0-Jq2pN1vWsxA": {
+   "name": "Seat 030",
+   "path": "ElevatorCar / Seats / Seat 030",
+   "in": "ElevatorCar.prefab",
+   "label": "Seat 030"
+  },
+  "pmL9GukRJU6J-HEID9MlNg": {
+   "name": "Seat 300",
+   "path": "ElevatorCar / Seats / Seat 300",
+   "in": "ElevatorCar.prefab",
+   "label": "Seat 300"
+  },
+  "IK4_FBaeDUau-U3oEvG49A": {
+   "name": "Seat 090",
+   "path": "ElevatorCar / Seats / Seat 090",
+   "in": "ElevatorCar.prefab",
+   "label": "Seat 090"
+  },
+  "soxvMNMBW0OnfhNLv4crfQ": {
+   "name": "Seat 210",
+   "path": "ElevatorCar / Seats / Seat 210",
+   "in": "ElevatorCar.prefab",
+   "label": "Seat 210"
+  },
+  "dFtb6ytUME--gKCFXjdnSQ": {
+   "name": "Seat_L",
+   "path": "Loveseat / Seat_L",
+   "in": "Loveseat.prefab",
+   "label": "Seat_L"
+  },
+  "ZwOgL7YcBUGC7PfgGnTRYw": {
+   "name": "Seat_R",
+   "path": "Loveseat / Seat_R",
+   "in": "Loveseat.prefab",
+   "label": "Seat_R"
+  },
+  "mWs8-ZKwX0yI4dZDz-u15Q": {
+   "name": "Seat",
+   "path": "Single Seat / Seat",
+   "in": "Single Seat.prefab",
+   "label": "Seat"
+  },
+  "XSuiEdLNaUWslS0X9aSPpw": {
+   "name": "Thumb_-y9qdTAQmxg",
+   "path": "Video Thumbs / Thumb_-y9qdTAQmxg",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_-y9qdTAQmxg"
+  },
+  "v8t8axi-0keaeIHHyftyIw": {
+   "name": "Award_69",
+   "path": "Award Tiles / Award_69",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_69"
+  },
+  "FbW7bARwUEOm2UlYRwPvrQ": {
+   "name": "Award_59",
+   "path": "Award Tiles / Award_59",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_59"
+  },
+  "ct0McAyb80y7pBMj6HnCqw": {
+   "name": "Tile_24",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Tile_24"
+  },
+  "4tlOeDwfgEK3y6Axfu5aeQ": {
+   "name": "Label_Btn_Menu5",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Menu5"
+  },
+  "6BEyfoNuAEm78nek4uZnFA": {
+   "name": "Award_57",
+   "path": "Award Tiles / Award_57",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_57"
+  },
+  "17-t2KtqVky5GXxma8Qbfg": {
+   "name": "Thumb_sc7929160",
+   "path": "Video Thumbs / Thumb_sc7929160",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc7929160"
+  },
+  "BgVI7aVKd0ajwbsx5k_Wxg": {
+   "name": "Thumb_sc1077824140",
+   "path": "Video Thumbs / Thumb_sc1077824140",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc1077824140"
+  },
+  "dxiCZ2P_iEiEyx3D08IY8w": {
+   "name": "Award_61",
+   "path": "Award Tiles / Award_61",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_61"
+  },
+  "grIsZGd6Fkqcp6v5rsp_-w": {
+   "name": "Thumb_Nj5SwsKnpd8",
+   "path": "Video Thumbs / Thumb_Nj5SwsKnpd8",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_Nj5SwsKnpd8"
+  },
+  "ic_Jf2q3VkyV-vez66aRbQ": {
+   "name": "Thumb_KtrqNwHkDXE",
+   "path": "Video Thumbs / Thumb_KtrqNwHkDXE",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_KtrqNwHkDXE"
+  },
+  "XyoqkuYFhUqDNTOeiSV53Q": {
+   "name": "Thumb_cwSl3pYwoeA",
+   "path": "Video Thumbs / Thumb_cwSl3pYwoeA",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_cwSl3pYwoeA"
+  },
+  "Vsl9aDDuDk6iV4ju65muZA": {
+   "name": "Couch 2 Seat 9",
+   "path": "SpawnPointWrapper / Hidden Room Couch Seats / Couch 2 Seat 9",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Couch 2 Seat 9"
+  },
+  "CeVxGeXtZkSoRNZ4lRartQ": {
+   "name": "Award_34",
+   "path": "Award Tiles / Award_34",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_34"
+  },
+  "hMF8ctaR8UC3XiVYXcDeDQ": {
+   "name": "Thumb_sc7922341",
+   "path": "Video Thumbs / Thumb_sc7922341",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc7922341"
+  },
+  "J5qE7rYh7keNxKnLDwFEDQ": {
+   "name": "Thumb_izpqCIuOQuU",
+   "path": "Video Thumbs / Thumb_izpqCIuOQuU",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_izpqCIuOQuU"
+  },
+  "f9mNdcdpEUet4tjUUTHK_Q": {
+   "name": "Thumb_qYSB9uSklro",
+   "path": "Video Thumbs / Thumb_qYSB9uSklro",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_qYSB9uSklro"
+  },
+  "HwSzCdfol0udkW6GKCEtFQ": {
+   "name": "Thumb_sc7859841",
+   "path": "Video Thumbs / Thumb_sc7859841",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc7859841"
+  },
+  "EEAvQOEJSEK7ae0SdmZmtQ": {
+   "name": "Award_20",
+   "path": "Award Tiles / Award_20",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_20"
+  },
+  "1GdI46s2JkG71ixkFfu_qA": {
+   "name": "Label_Btn_Slot3",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Slot3"
+  },
+  "aLKSRhOdp06mPaIhNVxViQ": {
+   "name": "Couch 2 Seat 10",
+   "path": "SpawnPointWrapper / Hidden Room Couch Seats / Couch 2 Seat 10",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Couch 2 Seat 10"
+  },
+  "7QtoONoD1UCzzBJKrdkSQA": {
+   "name": "Thumb_royRIvHb90Q",
+   "path": "Video Thumbs / Thumb_royRIvHb90Q",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_royRIvHb90Q"
+  },
+  "wYtsUBhLvEeZIpkLkv2d9g": {
+   "name": "Thumb_e29WnqRQxNw",
+   "path": "Video Thumbs / Thumb_e29WnqRQxNw",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_e29WnqRQxNw"
+  },
+  "8ah-tZSCSkCAIZtSK3F69w": {
+   "name": "Thumb_9lnMeLAlfQM",
+   "path": "Video Thumbs / Thumb_9lnMeLAlfQM",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_9lnMeLAlfQM"
+  },
+  "ZvErLEl3J0OK___5I0Viuw": {
+   "name": "Thumb_lg98ywVGvIo",
+   "path": "Video Thumbs / Thumb_lg98ywVGvIo",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_lg98ywVGvIo"
+  },
+  "JZ0hppRsGUahyAZvBskMpQ": {
+   "name": "Thumb_k_mCK01h4wI",
+   "path": "Video Thumbs / Thumb_k_mCK01h4wI",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_k_mCK01h4wI"
+  },
+  "p3Nc3MMuHkSIyK5bRyaS6Q": {
+   "name": "Tile_13",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Tile_13"
+  },
+  "4U7Ovd90gkety1QzShBDrw": {
+   "name": "Thumb_ATJa_w-8GnI",
+   "path": "Video Thumbs / Thumb_ATJa_w-8GnI",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_ATJa_w-8GnI"
+  },
+  "DYVC9fMLNES0jlB10fErSQ": {
+   "name": "Thumb_sc120776468",
+   "path": "Video Thumbs / Thumb_sc120776468",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc120776468"
+  },
+  "YY-bTbu-JUO-5Gfo806-SQ": {
+   "name": "Thumb_FVdsJYwKGFU",
+   "path": "Video Thumbs / Thumb_FVdsJYwKGFU",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_FVdsJYwKGFU"
+  },
+  "ttoAHc6f7UOAAoOsX2mn3A": {
+   "name": "Thumb_NiC0xmY8ShY",
+   "path": "Video Thumbs / Thumb_NiC0xmY8ShY",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_NiC0xmY8ShY"
+  },
+  "W3XGvD3yRUWiuu72qXzvtQ": {
+   "name": "Thumb_sc16897223",
+   "path": "Video Thumbs / Thumb_sc16897223",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc16897223"
+  },
+  "L32LY6pI_UuyOo-1iWx79A": {
+   "name": "Thumb_sc2054544296",
+   "path": "Video Thumbs / Thumb_sc2054544296",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc2054544296"
+  },
+  "m3qswYXUtUaez_3kR0-7wA": {
+   "name": "Thumb_vaFWcCp-Rdc",
+   "path": "Video Thumbs / Thumb_vaFWcCp-Rdc",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_vaFWcCp-Rdc"
+  },
+  "utb8DqaCC02Giehfqh8Ysw": {
+   "name": "Thumb_vj8F2yPhJ9Q",
+   "path": "Video Thumbs / Thumb_vj8F2yPhJ9Q",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_vj8F2yPhJ9Q"
+  },
+  "CIcbUpJyYUaYgHVf1qwJsg": {
+   "name": "FloorLamp_Atrium_Atrium_Lit",
+   "path": "SpawnPointWrapper / === NAVIGATION === / Elevator Call Stations / CallStation_Atrium / FloorLights / FloorLamp_Atrium_Atrium_Lit",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "FloorLamp_Atrium_Atrium_Lit"
+  },
+  "x6tWUhqfmE6I8-4VIT_Pkg": {
+   "name": "Award_60",
+   "path": "Award Tiles / Award_60",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_60"
+  },
+  "2B4sUrW1xkuPpna7bIFhdw": {
+   "name": "Seat Academy 5",
+   "path": "SpawnPointWrapper / === MUSEUM === / Academy Emblem / Seats / Seat Academy 5",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Seat Academy 5"
+  },
+  "tc5BSBBbgUmfzK73hlcDtA": {
+   "name": "Award_53",
+   "path": "Award Tiles / Award_53",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_53"
+  },
+  "1iHbNJ3o0UWMcv910U759w": {
+   "name": "Thumb_sc7859843",
+   "path": "Video Thumbs / Thumb_sc7859843",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc7859843"
+  },
+  "R723I3cXuEWZ4JimIq0Rhg": {
+   "name": "Label_Btn_Menu2",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Menu2"
+  },
+  "MDo_GtIWSUKljIm33n8S0A": {
+   "name": "Thumb_sc55108249",
+   "path": "Video Thumbs / Thumb_sc55108249",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc55108249"
+  },
+  "4TDWg6JAeEOaNrjoZ4Ll2A": {
+   "name": "Thumb__OiiKXec6DY",
+   "path": "Video Thumbs / Thumb__OiiKXec6DY",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb__OiiKXec6DY"
+  },
+  "uAAacpqgxUeJncPGqVvj1w": {
+   "name": "Award_62",
+   "path": "Award Tiles / Award_62",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_62"
+  },
+  "O8vYMaVwuEWaLq3HCBZpJw": {
+   "name": "Thumb_sc119109723",
+   "path": "Video Thumbs / Thumb_sc119109723",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc119109723"
+  },
+  "jWddD1gBkkqa5Z8NP2DVqA": {
+   "name": "SecretBtn_Carpet_Lit",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "SecretBtn_Carpet_Lit"
+  },
+  "tSlFLUwtVUaoJK5RZF46Tg": {
+   "name": "Thumb_sc1922317532",
+   "path": "Video Thumbs / Thumb_sc1922317532",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc1922317532"
+  },
+  "NT78R5HoAkGwU9_PSDloEA": {
+   "name": "Thumb_92WIN7UPGSU",
+   "path": "Video Thumbs / Thumb_92WIN7UPGSU",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_92WIN7UPGSU"
+  },
+  "-ID90E2DN0y88k62aK97bA": {
+   "name": "Poly Trophy Body 04",
+   "path": "SpawnPointWrapper / === MUSEUM === / Poly Trophies / Poly Trophy Body 04",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Poly Trophy Body 04"
+  },
+  "-iqwUUGdeEGM_NGCTZlRAQ": {
+   "name": "Thumb_tpMYU4Abbp8",
+   "path": "Video Thumbs / Thumb_tpMYU4Abbp8",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_tpMYU4Abbp8"
+  },
+  "q1R2a6nMqkG9QcSr95lhJg": {
+   "name": "Label_Btn_Back",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Back"
+  },
+  "ztknLI7ZaUKb6ydoPxZKMQ": {
+   "name": "CallLamp_SecretRoom",
+   "path": "SpawnPointWrapper / === NAVIGATION === / Elevator Call Stations / CallStation_SecretRoom / CallLamp_SecretRoom",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "CallLamp_SecretRoom"
+  },
+  "AA7j_mG6AE-YmqnRlNfy1w": {
+   "name": "Couch 1 Seat 5",
+   "path": "SpawnPointWrapper / Hidden Room Couch Seats / Couch 1 Seat 5",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Couch 1 Seat 5"
+  },
+  "oCHopvsABkCZRGfCprcEmw": {
+   "name": "Thumb_WJ3wiBCGVY8",
+   "path": "Video Thumbs / Thumb_WJ3wiBCGVY8",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_WJ3wiBCGVY8"
+  },
+  "GoN5iIhFYUiBMP10fxtOAQ": {
+   "name": "FloorLamp_Platforms_Atrium_Lit",
+   "path": "SpawnPointWrapper / === NAVIGATION === / Elevator Call Stations / CallStation_Platforms / FloorLights / FloorLamp_Platforms_Atrium_Lit",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "FloorLamp_Platforms_Atrium_Lit"
+  },
+  "8sRdoRQ8IUyk2VLF5D5t7g": {
+   "name": "Thumb_DjmbxWXmLQM",
+   "path": "Video Thumbs / Thumb_DjmbxWXmLQM",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_DjmbxWXmLQM"
+  },
+  "ULMWvGebtEONIVLT33T8jw": {
+   "name": "Thumb_BlwvD3tTT9Y",
+   "path": "Video Thumbs / Thumb_BlwvD3tTT9Y",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_BlwvD3tTT9Y"
+  },
+  "7Rjhsve5P0ORkf9pncCGew": {
+   "name": "Thumb_r2aPFCzhtS4",
+   "path": "Video Thumbs / Thumb_r2aPFCzhtS4",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_r2aPFCzhtS4"
+  },
+  "7QGo1v1D6E2JM0HH1DGE1w": {
+   "name": "Thumb_kL8n34EEbEA",
+   "path": "Video Thumbs / Thumb_kL8n34EEbEA",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_kL8n34EEbEA"
+  },
+  "1J0nqYVXaUuh9Qd5jtNObg": {
+   "name": "Award_38",
+   "path": "Award Tiles / Award_38",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_38"
+  },
+  "b1Va2c0yHku1wJKklOqRvA": {
+   "name": "Thumb_f6vi4eJkCJg",
+   "path": "Video Thumbs / Thumb_f6vi4eJkCJg",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_f6vi4eJkCJg"
+  },
+  "G4Si8BLrX0GSvUXETGzQVA": {
+   "name": "CallLamp_Atrium",
+   "path": "SpawnPointWrapper / === NAVIGATION === / Elevator Call Stations / CallStation_Atrium / CallLamp_Atrium",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "CallLamp_Atrium"
+  },
+  "vPMRQDcWT0Clt0vSgWZwOw": {
+   "name": "ConjunctionBase_BottomBand",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "ConjunctionBase_BottomBand"
+  },
+  "Lg52iRBzGUG1TKt1HqbydA": {
+   "name": "Thumb_sBz0Ceh74eI",
+   "path": "Video Thumbs / Thumb_sBz0Ceh74eI",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sBz0Ceh74eI"
+  },
+  "2DWRrGvnmUaKvnysN36CSw": {
+   "name": "Label_Btn_Slot19",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Slot19"
+  },
+  "bBCmI9P63Uq-ufb_SwqRjw": {
+   "name": "Thumb_gfA7a8XzuLU",
+   "path": "Video Thumbs / Thumb_gfA7a8XzuLU",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_gfA7a8XzuLU"
+  },
+  "Y61Lyb6mtkqHTn86VekidA": {
+   "name": "Label_Btn_Home",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Home"
+  },
+  "RgNgS9dHVUCKuA7BHoj2gA": {
+   "name": "FloorLamp_Earth_Earth_Lit",
+   "path": "SpawnPointWrapper / === NAVIGATION === / Elevator Call Stations / CallStation_Earth / FloorLights / FloorLamp_Earth_Earth_Lit",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "FloorLamp_Earth_Earth_Lit"
+  },
+  "zzBMtedrk0iazPI9jR68Ew": {
+   "name": "Thumb_VXqPbts5z7k",
+   "path": "Video Thumbs / Thumb_VXqPbts5z7k",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_VXqPbts5z7k"
+  },
+  "tMaJ4Tu9oUOCKOUn69d0Xg": {
+   "name": "Thumb_sc113421241",
+   "path": "Video Thumbs / Thumb_sc113421241",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc113421241"
+  },
+  "JfSqMbdtmUCJxUWBSQrfdg": {
+   "name": "Thumb_BafeqbhGSHM",
+   "path": "Video Thumbs / Thumb_BafeqbhGSHM",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_BafeqbhGSHM"
+  },
+  "a4xBs40YYEuc_mR3KA_ojw": {
+   "name": "Couch 2 Seat 6",
+   "path": "SpawnPointWrapper / Hidden Room Couch Seats / Couch 2 Seat 6",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Couch 2 Seat 6"
+  },
+  "TdeTwXygt0-jU_7PhSoPUw": {
+   "name": "Label_Btn_Slot13",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Slot13"
+  },
+  "3S5WTpRXjEeHlnOTA6Q6yg": {
+   "name": "Thumb_YDjbBjsrM7o",
+   "path": "Video Thumbs / Thumb_YDjbBjsrM7o",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_YDjbBjsrM7o"
+  },
+  "p8G8PPCOqU-mgyoYz4M9Mw": {
+   "name": "Thumb_4hAb79C5Ncg",
+   "path": "Video Thumbs / Thumb_4hAb79C5Ncg",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_4hAb79C5Ncg"
+  },
+  "srNw3hA_f0Oe6JL2MoJMtQ": {
+   "name": "Thumb_sc1151686630",
+   "path": "Video Thumbs / Thumb_sc1151686630",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc1151686630"
+  },
+  "AAUq9bfBPEiQVjNBpmNb9Q": {
+   "name": "Poly Trophy Body 02",
+   "path": "SpawnPointWrapper / === MUSEUM === / Poly Trophies / Poly Trophy Body 02",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Poly Trophy Body 02"
+  },
+  "f3tNDmmKUkeVkCcsm5b7Ug": {
+   "name": "Couch 1 Seat 9",
+   "path": "SpawnPointWrapper / Hidden Room Couch Seats / Couch 1 Seat 9",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Couch 1 Seat 9"
+  },
+  "3chaG1K5kkKMBLFJyiizkw": {
+   "name": "Thumb_F5Opi5jtjnA",
+   "path": "Video Thumbs / Thumb_F5Opi5jtjnA",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_F5Opi5jtjnA"
+  },
+  "PUsxiWKgukaU7ZHKozMEUA": {
+   "name": "Thumb_WbMceLhz1nI",
+   "path": "Video Thumbs / Thumb_WbMceLhz1nI",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_WbMceLhz1nI"
+  },
+  "RaENzReD9Eei5F18UvkBxQ": {
+   "name": "Award_40",
+   "path": "Award Tiles / Award_40",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_40"
+  },
+  "TnTG5PfT-EaAF2uEQjP61w": {
+   "name": "Thumb_sc73522338",
+   "path": "Video Thumbs / Thumb_sc73522338",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc73522338"
+  },
+  "6ufIlyQ-FUePz9ZbW9FCXA": {
+   "name": "Tile_2",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Tile_2"
+  },
+  "V-siD4dV8Uao6b1cspYTkw": {
+   "name": "Thumb_sc7929261",
+   "path": "Video Thumbs / Thumb_sc7929261",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc7929261"
+  },
+  "VXxqlB-uiEir6h9f169dAg": {
+   "name": "Thumb_ughlv-CMQkg",
+   "path": "Video Thumbs / Thumb_ughlv-CMQkg",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_ughlv-CMQkg"
+  },
+  "-sz7EIviYEiij9rJlAydSg": {
+   "name": "Award_64",
+   "path": "Award Tiles / Award_64",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_64"
+  },
+  "ZE5Fkq0Zi0yPxcaJ_sXpXQ": {
+   "name": "Thumb_sc7929274",
+   "path": "Video Thumbs / Thumb_sc7929274",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc7929274"
+  },
+  "42755eMjGUyj75JRfoIOqQ": {
+   "name": "Thumb_CvXBFyAbj1Y",
+   "path": "Video Thumbs / Thumb_CvXBFyAbj1Y",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_CvXBFyAbj1Y"
+  },
+  "l0TryrJxjEOq69W_9cgqaA": {
+   "name": "Thumb_2ExsSO_ujdc",
+   "path": "Video Thumbs / Thumb_2ExsSO_ujdc",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_2ExsSO_ujdc"
+  },
+  "UMjCArZZ8kyHcVQXm8WKEQ": {
+   "name": "Thumb_53SSiVwMC8Y",
+   "path": "Video Thumbs / Thumb_53SSiVwMC8Y",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_53SSiVwMC8Y"
+  },
+  "RKcmfzAIfkqz538-GmlC_A": {
+   "name": "Thumb_-yrU1Vts9Qw",
+   "path": "Video Thumbs / Thumb_-yrU1Vts9Qw",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_-yrU1Vts9Qw"
+  },
+  "GpTyNPuBc06VlsCYD5aapA": {
+   "name": "Thumb_Dd-CncuNfKo",
+   "path": "Video Thumbs / Thumb_Dd-CncuNfKo",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_Dd-CncuNfKo"
+  },
+  "7K39pUx30EyQFWAgFXqAzw": {
+   "name": "Btn_Call_SecretRoom_Touch",
+   "path": "SpawnPointWrapper / === NAVIGATION === / Elevator Call Stations / CallStation_SecretRoom / CallButton_SecretRoom / Btn_Call_SecretRoom_Touch",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Btn_Call_SecretRoom_Touch"
+  },
+  "qFCgCCuPpEGP6nvbFA2Rvw": {
+   "name": "Thumb_KGdFJYgvAw8",
+   "path": "Video Thumbs / Thumb_KGdFJYgvAw8",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_KGdFJYgvAw8"
+  },
+  "wocMkSB5gUyDlCktk86QGg": {
+   "name": "Thumb_U2gYV3XmmRE",
+   "path": "Video Thumbs / Thumb_U2gYV3XmmRE",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_U2gYV3XmmRE"
+  },
+  "GtQN83WHMEGcmpwABxOXtw": {
+   "name": "Award_09",
+   "path": "Award Tiles / Award_09",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_09"
+  },
+  "P9qYxDiLykeZjOBE7LT6MA": {
+   "name": "Polys Stage Video",
+   "path": "SpawnPointWrapper / === EVENTS === / Polys Stage Video",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Polys Stage Video"
+  },
+  "ebyHRmWlIEmtuiDUHjgReA": {
+   "name": "Thumb_sc884207392",
+   "path": "Video Thumbs / Thumb_sc884207392",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc884207392"
+  },
+  "Drz-XK8cI0Gb2_trc4ubDQ": {
+   "name": "Label_Btn_Slot11",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Slot11"
+  },
+  "Xva5NzOhKUSdlPcFGdp-3w": {
+   "name": "Thumb_ucw2EhxDxL0",
+   "path": "Video Thumbs / Thumb_ucw2EhxDxL0",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_ucw2EhxDxL0"
+  },
+  "ficoQGkJcEmHKf13ccdhvQ": {
+   "name": "Thumb_sc7929174",
+   "path": "Video Thumbs / Thumb_sc7929174",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc7929174"
+  },
+  "VKLdxcKOdUC8qM9RnaKw6A": {
+   "name": "Thumb_sc2067030524",
+   "path": "Video Thumbs / Thumb_sc2067030524",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc2067030524"
+  },
+  "AJpiRGd5eUOn-5WCr27sAg": {
+   "name": "Award_68",
+   "path": "Award Tiles / Award_68",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_68"
+  },
+  "gfDSuMTYqkG6vIUOiD_AyQ": {
+   "name": "Thumb_8BYiiIjMwwo",
+   "path": "Video Thumbs / Thumb_8BYiiIjMwwo",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_8BYiiIjMwwo"
+  },
+  "QELxopQ0HUebgduN5VYHsg": {
+   "name": "Label_Btn_Sub8",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Sub8"
+  },
+  "68MbyIaEx0Knkf6HAylcyg": {
+   "name": "Tile_20",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Tile_20"
+  },
+  "99MZXypKF06hfSdBhU_Bzw": {
+   "name": "Thumb_u4knP89OVfI",
+   "path": "Video Thumbs / Thumb_u4knP89OVfI",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_u4knP89OVfI"
+  },
+  "gn5shE7myUKS3pxkWXSURw": {
+   "name": "Label_Btn_Slot2",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Slot2"
+  },
+  "tJ_k2OF4lkqxEJ4lBqpIng": {
+   "name": "Thumb_IaINDqMOJ2c",
+   "path": "Video Thumbs / Thumb_IaINDqMOJ2c",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_IaINDqMOJ2c"
+  },
+  "KhQwQ5sYz0mqWePo8twMZA": {
+   "name": "Couch 2 Seat 1",
+   "path": "SpawnPointWrapper / Hidden Room Couch Seats / Couch 2 Seat 1",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Couch 2 Seat 1"
+  },
+  "PHMUtWlknUqNECwkiIawhQ": {
+   "name": "Thumb_NYZ7_csL8ec",
+   "path": "Video Thumbs / Thumb_NYZ7_csL8ec",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_NYZ7_csL8ec"
+  },
+  "y2BEAmM-IUSa1bGYwF4k-g": {
+   "name": "Award_25",
+   "path": "Award Tiles / Award_25",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_25"
+  },
+  "cxKtEp-UDEO_NTdr_civLQ": {
+   "name": "Thumb_GpLZe8XO3MA",
+   "path": "Video Thumbs / Thumb_GpLZe8XO3MA",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_GpLZe8XO3MA"
+  },
+  "sblcvwPpZEGXK1fJ_m693g": {
+   "name": "Thumb_o5EW1oFGJjs",
+   "path": "Video Thumbs / Thumb_o5EW1oFGJjs",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_o5EW1oFGJjs"
+  },
+  "5iecXiGVD0irBZUFU0GrHw": {
+   "name": "Thumb_sc7859842",
+   "path": "Video Thumbs / Thumb_sc7859842",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc7859842"
+  },
+  "clxG8fCjKEixTaKlliu3sg": {
+   "name": "Award_02",
+   "path": "Award Tiles / Award_02",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_02"
+  },
+  "_ue5360S-EGH0bZqW-QMiA": {
+   "name": "Award_32",
+   "path": "Award Tiles / Award_32",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_32"
+  },
+  "ABO2aaKGCEiTyOTUH3I_Cw": {
+   "name": "Thumb_DM-nQOs6aWo",
+   "path": "Video Thumbs / Thumb_DM-nQOs6aWo",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_DM-nQOs6aWo"
+  },
+  "Q143yokjxE2QwonpO7KeIA": {
+   "name": "Award_48",
+   "path": "Award Tiles / Award_48",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_48"
+  },
+  "XCETB9tNBkqm6Idc-DZn0Q": {
+   "name": "Thumb_sc319662792",
+   "path": "Video Thumbs / Thumb_sc319662792",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc319662792"
+  },
+  "uQ27ubWGfEGrEjNkAejQ8Q": {
+   "name": "Thumb_V7Oqr3N7esA",
+   "path": "Video Thumbs / Thumb_V7Oqr3N7esA",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_V7Oqr3N7esA"
+  },
+  "OOyJ5Wt3dE6rbEmguFCjWA": {
+   "name": "Thumb_tsWL_T4XKh8",
+   "path": "Video Thumbs / Thumb_tsWL_T4XKh8",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_tsWL_T4XKh8"
+  },
+  "Uqzg38ITUkmQobWBpNtFvw": {
+   "name": "Label_Btn_Slot4",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Slot4"
+  },
+  "oMnev1wUtUOy_gp6HtX_MA": {
+   "name": "Thumb_sc1567609135",
+   "path": "Video Thumbs / Thumb_sc1567609135",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc1567609135"
+  },
+  "X7m_BBRW3kqrXHr1IP8vMg": {
+   "name": "Thumb_sc1443618454",
+   "path": "Video Thumbs / Thumb_sc1443618454",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc1443618454"
+  },
+  "T6LTnDolBU2Epj0P-fWAaw": {
+   "name": "Thumb_zWMXxp5LBlo",
+   "path": "Video Thumbs / Thumb_zWMXxp5LBlo",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_zWMXxp5LBlo"
+  },
+  "Fsk8mg2QGUSIrSRmkRolFQ": {
+   "name": "Label_Btn_Sub4",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Sub4"
+  },
+  "_UXxwgFXbka6SdjsbhgnzQ": {
+   "name": "Thumb_wdjClkreUwk",
+   "path": "Video Thumbs / Thumb_wdjClkreUwk",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_wdjClkreUwk"
+  },
+  "AebY5O-ZiEeugKGPIy_cTw": {
+   "name": "Thumb_2cCrbv_q4m0",
+   "path": "Video Thumbs / Thumb_2cCrbv_q4m0",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_2cCrbv_q4m0"
+  },
+  "9u-sQBCk-0KYVFroi4jpuA": {
+   "name": "Thumb_sc198989136",
+   "path": "Video Thumbs / Thumb_sc198989136",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc198989136"
+  },
+  "izeZ01RCtUiIEcorILQk_w": {
+   "name": "Poly Trophy Body 08",
+   "path": "SpawnPointWrapper / === MUSEUM === / Poly Trophies / Poly Trophy Body 08",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Poly Trophy Body 08"
+  },
+  "XsoKe-zTmEmoCx3hTxARkQ": {
+   "name": "Thumb_sc188414300",
+   "path": "Video Thumbs / Thumb_sc188414300",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc188414300"
+  },
+  "Q55_2lCoCUersEC3pV0UBg": {
+   "name": "Thumb_10JaPa97d7I",
+   "path": "Video Thumbs / Thumb_10JaPa97d7I",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_10JaPa97d7I"
+  },
+  "PLlN-eUa10e8PfhJ1L5Q1w": {
+   "name": "Thumb_aVwyoGuVNoo",
+   "path": "Video Thumbs / Thumb_aVwyoGuVNoo",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_aVwyoGuVNoo"
+  },
+  "JisHJGSJakSlKFInN-ozdA": {
+   "name": "Thumb_41-N9N9ev98",
+   "path": "Video Thumbs / Thumb_41-N9N9ev98",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_41-N9N9ev98"
+  },
+  "eKe9U--3AkG-RwvfX-OrpQ": {
+   "name": "Tile_22",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Tile_22"
+  },
+  "cZmNFBI240SKGoK_3982aA": {
+   "name": "Thumb_ybwQxtP_qkI",
+   "path": "Video Thumbs / Thumb_ybwQxtP_qkI",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_ybwQxtP_qkI"
+  },
+  "N86_biXxDU-z6RDjFIalaQ": {
+   "name": "Thumb_sc301127966",
+   "path": "Video Thumbs / Thumb_sc301127966",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc301127966"
+  },
+  "WReAoPK2nUqKz1iHNOpp1A": {
+   "name": "Polys Video Screen",
+   "path": "SpawnPointWrapper / === EVENTS === / YouTube Screen (browser) / Polys Video Screen",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Polys Video Screen"
+  },
+  "qdQQej2NfkisrVfuf4VkbQ": {
+   "name": "Poly Trophy Body 07",
+   "path": "SpawnPointWrapper / === MUSEUM === / Poly Trophies / Poly Trophy Body 07",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Poly Trophy Body 07"
+  },
+  "XlRAHK12H0e5Cf9lWLbNwA": {
+   "name": "Couch 2 Seat 11",
+   "path": "SpawnPointWrapper / Hidden Room Couch Seats / Couch 2 Seat 11",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Couch 2 Seat 11"
+  },
+  "X_P4gTLSr0WwZRtlfAYGtg": {
+   "name": "Award_43",
+   "path": "Award Tiles / Award_43",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_43"
+  },
+  "gEbBSKpv0ECjZpaWIK9Lgg": {
+   "name": "Thumb_sc7929141",
+   "path": "Video Thumbs / Thumb_sc7929141",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc7929141"
+  },
+  "QBPINTjgCkWCPNC_RK7-Xw": {
+   "name": "Thumb_TFoveDrjtaE",
+   "path": "Video Thumbs / Thumb_TFoveDrjtaE",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_TFoveDrjtaE"
+  },
+  "Wd0GOc_zNkCJIdBdja_yfg": {
+   "name": "Thumb_sc78204129",
+   "path": "Video Thumbs / Thumb_sc78204129",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc78204129"
+  },
+  "f9bj2UgRHU608owvJFdnLg": {
+   "name": "Thumb_Zsd0JvSjU9U",
+   "path": "Video Thumbs / Thumb_Zsd0JvSjU9U",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_Zsd0JvSjU9U"
+  },
+  "fW8j6k7JiUyeYxNs5U_7xA": {
+   "name": "Thumb_sc268510045",
+   "path": "Video Thumbs / Thumb_sc268510045",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc268510045"
+  },
+  "kO0RovjXKUiiqUvmxla2Ig": {
+   "name": "Secret Door to Balcony",
+   "path": "SpawnPointWrapper / === NAVIGATION === / Secret Door to Balcony",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Secret Door to Balcony"
+  },
+  "aKy-GlRSF0GGyKBHJLdE4w": {
+   "name": "Thumb_ngSbsdEil5s",
+   "path": "Video Thumbs / Thumb_ngSbsdEil5s",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_ngSbsdEil5s"
+  },
+  "AYJ6SVbcIkWHt6R037T9Tg": {
+   "name": "Label_Btn_Slot7",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Slot7"
+  },
+  "ZxZBdkoNl0-4e-rsIJ-rIA": {
+   "name": "Thumb_aalydXmr-js",
+   "path": "Video Thumbs / Thumb_aalydXmr-js",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_aalydXmr-js"
+  },
+  "6uwiA3jZ40iuyK5gQZu7Ig": {
+   "name": "Thumb_3AiPWPEk2Cc",
+   "path": "Video Thumbs / Thumb_3AiPWPEk2Cc",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_3AiPWPEk2Cc"
+  },
+  "BgtcrADJM0Ks3YCPFSYLuw": {
+   "name": "Label_Btn_Sub9",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Sub9"
+  },
+  "-O_lXf2DcU6mT_0amUv1iw": {
+   "name": "Thumb_nJ0eCqZBQx0",
+   "path": "Video Thumbs / Thumb_nJ0eCqZBQx0",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_nJ0eCqZBQx0"
+  },
+  "aLPZAc-OcUSvqKpJ4tf3JA": {
+   "name": "Thumb_WrN6ZolR2nw",
+   "path": "Video Thumbs / Thumb_WrN6ZolR2nw",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_WrN6ZolR2nw"
+  },
+  "00EuQ6KJuUK55g6VqedkUA": {
+   "name": "Btn_Call_Earth_Lit",
+   "path": "SpawnPointWrapper / === NAVIGATION === / Elevator Call Stations / CallStation_Earth / CallButton_Earth / Btn_Call_Earth_Lit",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Btn_Call_Earth_Lit"
+  },
+  "9j0mFKrjEEGiMWOKBG8QEg": {
+   "name": "Thumb_dovs-eV3Tm4",
+   "path": "Video Thumbs / Thumb_dovs-eV3Tm4",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_dovs-eV3Tm4"
+  },
+  "mKiv9aQk7EaAF6-USqkGqA": {
+   "name": "ConjunctionBase_InnerCylinder",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "ConjunctionBase_InnerCylinder"
+  },
+  "4l7Hb8T1-UCCj1ANF64aAQ": {
+   "name": "Thumb_BiEr2ZOsEw0",
+   "path": "Video Thumbs / Thumb_BiEr2ZOsEw0",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_BiEr2ZOsEw0"
+  },
+  "ehYBDHuy3kamn6WjT_3-6w": {
+   "name": "Thumb_sn33Zr7OOTg",
+   "path": "Video Thumbs / Thumb_sn33Zr7OOTg",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sn33Zr7OOTg"
+  },
+  "LA70mC4_Y0SqG8GLmtWOuA": {
+   "name": "Thumb_cpHQrbnCx_U",
+   "path": "Video Thumbs / Thumb_cpHQrbnCx_U",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_cpHQrbnCx_U"
+  },
+  "9eVe6ymOk0KEgqLRGxrK9g": {
+   "name": "Thumb_Y0x0NMTZnaU",
+   "path": "Video Thumbs / Thumb_Y0x0NMTZnaU",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_Y0x0NMTZnaU"
+  },
+  "TFFZTw0rp0GL9jPUPeK8sg": {
+   "name": "Thumb_Hnd4pacekNY",
+   "path": "Video Thumbs / Thumb_Hnd4pacekNY",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_Hnd4pacekNY"
+  },
+  "WNzWZRfGe0urm5omJJZTJA": {
+   "name": "Thumb_7iYX7Ykk9gg",
+   "path": "Video Thumbs / Thumb_7iYX7Ykk9gg",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_7iYX7Ykk9gg"
+  },
+  "NW09vqy2D0mE_wtNtb5KQw": {
+   "name": "Btn_Call_SecretRoom_Lit",
+   "path": "SpawnPointWrapper / === NAVIGATION === / Elevator Call Stations / CallStation_SecretRoom / CallButton_SecretRoom / Btn_Call_SecretRoom_Lit",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Btn_Call_SecretRoom_Lit"
+  },
+  "8wTZz73LvUmhJrFbVib8hA": {
+   "name": "Thumb_PrkKknFxtyc",
+   "path": "Video Thumbs / Thumb_PrkKknFxtyc",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_PrkKknFxtyc"
+  },
+  "576eO2LKP0GwwpcqmMgraA": {
+   "name": "Label_Btn_Slot22",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Slot22"
+  },
+  "gfCisAImtUW28IT2_zgQuA": {
+   "name": "Couch 1 Seat 4",
+   "path": "SpawnPointWrapper / Hidden Room Couch Seats / Couch 1 Seat 4",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Couch 1 Seat 4"
+  },
+  "UH27SqnZZkyyu9MwMNI8yg": {
+   "name": "Label_Btn_Slot14",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Slot14"
+  },
+  "wt9KNW3ziUydnPq2_2jiCQ": {
+   "name": "Thumb_k0Dk-6WRZkk",
+   "path": "Video Thumbs / Thumb_k0Dk-6WRZkk",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_k0Dk-6WRZkk"
+  },
+  "PCuz2tvFqkSSxn6Ma3BgMw": {
+   "name": "Award_08",
+   "path": "Award Tiles / Award_08",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_08"
+  },
+  "wJqJMcTHQUm0qNlX1WfcVA": {
+   "name": "Award_04",
+   "path": "Award Tiles / Award_04",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_04"
+  },
+  "Mjh2yCXsP0KB34QIs_D4qg": {
+   "name": "Couch 1 Seat 6",
+   "path": "SpawnPointWrapper / Hidden Room Couch Seats / Couch 1 Seat 6",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Couch 1 Seat 6"
+  },
+  "aK6jm6Jjr02wxtIJLrGlfA": {
+   "name": "Mini Monolith 2021 Home",
+   "path": "SpawnPointWrapper / === MUSEUM === / Pad 2 Summit Table / Mini Monolith 2021 Home",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Mini Monolith 2021 Home"
+  },
+  "RxGl60VA6UOxkmWkVb-szA": {
+   "name": "Thumb_sc786299944",
+   "path": "Video Thumbs / Thumb_sc786299944",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc786299944"
+  },
+  "tbP2JgV4ZUyuSYo7Fc0BYA": {
+   "name": "Thumb_sc186278408",
+   "path": "Video Thumbs / Thumb_sc186278408",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc186278408"
+  },
+  "SYhxwI_Te0a17gIHZVqL-A": {
+   "name": "Thumb_mSdGO40dVQQ",
+   "path": "Video Thumbs / Thumb_mSdGO40dVQQ",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_mSdGO40dVQQ"
+  },
+  "NE-Qx9CaCUytv2UX1DU16g": {
+   "name": "Thumb_nQ3zRh54eSc",
+   "path": "Video Thumbs / Thumb_nQ3zRh54eSc",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_nQ3zRh54eSc"
+  },
+  "2ME3BrODy0uvUwrRKoEdNg": {
+   "name": "Thumb_sc152496183",
+   "path": "Video Thumbs / Thumb_sc152496183",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc152496183"
+  },
+  "6nU-PjuxyEatbqa3N6e1oA": {
+   "name": "Poly Trophy Home 12",
+   "path": "SpawnPointWrapper / === MUSEUM === / Poly Trophies / Poly Trophy Home 12",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Poly Trophy Home 12"
+  },
+  "YGeCZu6S4keVwhhOUG__pg": {
+   "name": "Thumb_gNSBAw8WQOU",
+   "path": "Video Thumbs / Thumb_gNSBAw8WQOU",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_gNSBAw8WQOU"
+  },
+  "9e9cbe9222d5428888be9a": {
+   "name": "Label_Btn_VolUp",
+   "path": "Btn_VolUp / Label_Btn_VolUp",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_VolUp"
+  },
+  "BKk3nyFPbk-QWqV9wMIaRg": {
+   "name": "Award_71",
+   "path": "Award Tiles / Award_71",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_71"
+  },
+  "IH8w_Yjwh0OyuDevLKu7TA": {
+   "name": "Thumb_9bPX81X_pcg",
+   "path": "Video Thumbs / Thumb_9bPX81X_pcg",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_9bPX81X_pcg"
+  },
+  "3KbNrWDxHEOb1D8jumvizw": {
+   "name": "FloorLamp_Platforms_Earth_Lit",
+   "path": "SpawnPointWrapper / === NAVIGATION === / Elevator Call Stations / CallStation_Platforms / FloorLights / FloorLamp_Platforms_Earth_Lit",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "FloorLamp_Platforms_Earth_Lit"
+  },
+  "-NTotE6RJE651mm1epag_g": {
+   "name": "FloorLamp_Platforms_SecretRoom_Lit",
+   "path": "SpawnPointWrapper / === NAVIGATION === / Elevator Call Stations / CallStation_Platforms / FloorLights / FloorLamp_Platforms_SecretRoom_Lit",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "FloorLamp_Platforms_SecretRoom_Lit"
+  },
+  "5E1vHnaRpEK-u3xq_O1usA": {
+   "name": "Label_Btn_Slot23",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Slot23"
+  },
+  "djpmaWntdEC8OnfFy4V3ow": {
+   "name": "Thumb_yHdj8H4UfJc",
+   "path": "Video Thumbs / Thumb_yHdj8H4UfJc",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_yHdj8H4UfJc"
+  },
+  "PkhUd4GbA0uK8_or0svMqg": {
+   "name": "Tile_14",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Tile_14"
+  },
+  "C_3ofu5Brkuwh1cWgrh_VQ": {
+   "name": "Thumb_m3-R7BoxVF0",
+   "path": "Video Thumbs / Thumb_m3-R7BoxVF0",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_m3-R7BoxVF0"
+  },
+  "DA7mOh3z60qh9l7GuJgnHA": {
+   "name": "Thumb_-CAQaKlbmzI",
+   "path": "Video Thumbs / Thumb_-CAQaKlbmzI",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_-CAQaKlbmzI"
+  },
+  "acA8XS8BaUWcUxHQW2K2gA": {
+   "name": "FloorLamp_SecretRoom_Atrium_Lit",
+   "path": "SpawnPointWrapper / === NAVIGATION === / Elevator Call Stations / CallStation_SecretRoom / FloorLights / FloorLamp_SecretRoom_Atrium_Lit",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "FloorLamp_SecretRoom_Atrium_Lit"
+  },
+  "0GLevwCUsEqvcafWZ3DhWQ": {
+   "name": "Thumb_sc319651186",
+   "path": "Video Thumbs / Thumb_sc319651186",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc319651186"
+  },
+  "YesUArQtzEOdQ9sdN4EYBA": {
+   "name": "Thumb_mozjoUP0GIE",
+   "path": "Video Thumbs / Thumb_mozjoUP0GIE",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_mozjoUP0GIE"
+  },
+  "xsLmhxUCEkSbHa2qqQ0XFg": {
+   "name": "Thumb_boFFsLXOlus",
+   "path": "Video Thumbs / Thumb_boFFsLXOlus",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_boFFsLXOlus"
+  },
+  "1bFFjIeKAU2UZ4I7rowo8Q": {
+   "name": "Thumb_LbHYHAhSg3U",
+   "path": "Video Thumbs / Thumb_LbHYHAhSg3U",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_LbHYHAhSg3U"
+  },
+  "t3E1fAJEXkSXn5vY8qz-2A": {
+   "name": "Award_19",
+   "path": "Award Tiles / Award_19",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_19"
+  },
+  "F7fRAlyjBUKfAMv3f8GqhQ": {
+   "name": "Thumb_5YC-ZvjRbbw",
+   "path": "Video Thumbs / Thumb_5YC-ZvjRbbw",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_5YC-ZvjRbbw"
+  },
+  "G2EhOu8SLkCLaN8D6RaKwA": {
+   "name": "Thumb_ZXnSgDj2y_0",
+   "path": "Video Thumbs / Thumb_ZXnSgDj2y_0",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_ZXnSgDj2y_0"
+  },
+  "jv_xrHkwX0uWaNgvVeSCgQ": {
+   "name": "Tile_15",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Tile_15"
+  },
+  "qevXcZ0zXUmVl1XdyC6-Bg": {
+   "name": "Thumb_X_KgDvJwEEY",
+   "path": "Video Thumbs / Thumb_X_KgDvJwEEY",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_X_KgDvJwEEY"
+  },
+  "j0KJdhxgqkaNHe3KrKgwRA": {
+   "name": "Screen_Status",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Screen_Status"
+  },
+  "rWimIl7NNUKm4_jO2qTWcg": {
+   "name": "Thumb_e3tlXtkbjFo",
+   "path": "Video Thumbs / Thumb_e3tlXtkbjFo",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_e3tlXtkbjFo"
+  },
+  "6pBjWxiCtkOl5QtxljZ_jQ": {
+   "name": "Thumb__3gtWlyPOc0",
+   "path": "Video Thumbs / Thumb__3gtWlyPOc0",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb__3gtWlyPOc0"
+  },
+  "on9UME6mGkCIVTYhY40-MQ": {
+   "name": "Thumb_Lp0GzNFloSA",
+   "path": "Video Thumbs / Thumb_Lp0GzNFloSA",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_Lp0GzNFloSA"
+  },
+  "QkmTUjopzUOgtqvbbr1aJQ": {
+   "name": "Thumb_q-0ZG9X4YsM",
+   "path": "Video Thumbs / Thumb_q-0ZG9X4YsM",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_q-0ZG9X4YsM"
+  },
+  "6HGwdElRE0SuZRoXvBNTyA": {
+   "name": "Thumb_CW5hW1zwp40",
+   "path": "Video Thumbs / Thumb_CW5hW1zwp40",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_CW5hW1zwp40"
+  },
+  "a8trUbhwrU-TR0eJJXpZFQ": {
+   "name": "Poly Trophy Body 03",
+   "path": "SpawnPointWrapper / === MUSEUM === / Poly Trophies / Poly Trophy Body 03",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Poly Trophy Body 03"
+  },
+  "N3u_pYHaC0SyZkzp2OWmLw": {
+   "name": "Thumb_ef4CyaGlAfA",
+   "path": "Video Thumbs / Thumb_ef4CyaGlAfA",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_ef4CyaGlAfA"
+  },
+  "f_Q1OEPPFkWubNQpDY0aUw": {
+   "name": "Thumb_oisdaQPImXU",
+   "path": "Video Thumbs / Thumb_oisdaQPImXU",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_oisdaQPImXU"
+  },
+  "YsI0TKQb60qTib2Kxo2f2g": {
+   "name": "Couch 1 Seat 11",
+   "path": "SpawnPointWrapper / Hidden Room Couch Seats / Couch 1 Seat 11",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Couch 1 Seat 11"
+  },
+  "B8EQ_MgVtUmRSYM4Bqv0Kg": {
+   "name": "Thumb_sc7860494",
+   "path": "Video Thumbs / Thumb_sc7860494",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc7860494"
+  },
+  "zdcv_Uzmk0aBFZCCNM8h7Q": {
+   "name": "Award_39",
+   "path": "Award Tiles / Award_39",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_39"
+  },
+  "1LDyyvr_dkG-4btKagnhrQ": {
+   "name": "Award_56",
+   "path": "Award Tiles / Award_56",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_56"
+  },
+  "571x0cQrsUeCWMCMQJvwfA": {
+   "name": "Thumb_zhMZnngKwc0",
+   "path": "Video Thumbs / Thumb_zhMZnngKwc0",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_zhMZnngKwc0"
+  },
+  "3c8de7af5fc5431aa15c10": {
+   "name": "Btn_VolUp",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Btn_VolUp"
+  },
+  "d0Uvnfz4LU2xO6Y9hNPj4A": {
+   "name": "Thumb_sc748512664",
+   "path": "Video Thumbs / Thumb_sc748512664",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc748512664"
+  },
+  "CLgtGHxxQkGt0mGbiYIEqA": {
+   "name": "Thumb_dFi6gDVKYTM",
+   "path": "Video Thumbs / Thumb_dFi6gDVKYTM",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_dFi6gDVKYTM"
+  },
+  "3enSuy6LYEyVrmAqpAQWhA": {
+   "name": "Thumb_3mQSIGiUjYE",
+   "path": "Video Thumbs / Thumb_3mQSIGiUjYE",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_3mQSIGiUjYE"
+  },
+  "7AfvEzT6LkKtnrv3uLZYUg": {
+   "name": "Thumb_sc757512475",
+   "path": "Video Thumbs / Thumb_sc757512475",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc757512475"
+  },
+  "vSs5NsXVdESMuJ2TAOM7KQ": {
+   "name": "Thumb_YRI9qarvAmY",
+   "path": "Video Thumbs / Thumb_YRI9qarvAmY",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_YRI9qarvAmY"
+  },
+  "cT36LWbwrEeHoDrwhh5C8w": {
+   "name": "Award_63",
+   "path": "Award Tiles / Award_63",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_63"
+  },
+  "dI0NU5exekGiuA7JohMZow": {
+   "name": "Thumb_7HV-2FukB3c",
+   "path": "Video Thumbs / Thumb_7HV-2FukB3c",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_7HV-2FukB3c"
+  },
+  "MmaHJOngVU6S2iNO56nhlA": {
+   "name": "Award_37",
+   "path": "Award Tiles / Award_37",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_37"
+  },
+  "FaroGymBx0-B9QisxiWsAw": {
+   "name": "Thumb_iB1aS_DCaEM",
+   "path": "Video Thumbs / Thumb_iB1aS_DCaEM",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_iB1aS_DCaEM"
+  },
+  "QfHyXDS-LECWszOGyMXQ7A": {
+   "name": "Award_14",
+   "path": "Award Tiles / Award_14",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_14"
+  },
+  "39iM3UBlqkaim2mGyj4cwA": {
+   "name": "Label_Btn_Slot12",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Slot12"
+  },
+  "Nz6hP8XqG0GsXP5kEPqa3w": {
+   "name": "Label_Btn_Menu4",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Menu4"
+  },
+  "to_NCRQ4k0iJUoP7fruDnA": {
+   "name": "Label_Btn_Sub1",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Sub1"
+  },
+  "YZyykP1arUCznAtx5S9Udw": {
+   "name": "Thumb_sc506355318",
+   "path": "Video Thumbs / Thumb_sc506355318",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc506355318"
+  },
+  "hXAJJgEOKEyBRJ0PEclHKQ": {
+   "name": "Thumb_eMqGBwFlzTQ",
+   "path": "Video Thumbs / Thumb_eMqGBwFlzTQ",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_eMqGBwFlzTQ"
+  },
+  "iCdfiOaTqESOqQKykZTwpA": {
+   "name": "Thumb_sc207703970",
+   "path": "Video Thumbs / Thumb_sc207703970",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc207703970"
+  },
+  "eCuNhXObq0q03czeIKBx9Q": {
+   "name": "Thumb_ra_LB-ncHTw",
+   "path": "Video Thumbs / Thumb_ra_LB-ncHTw",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_ra_LB-ncHTw"
+  },
+  "SlRE-OHOYUOI-bir4lz-rQ": {
+   "name": "Thumb_sc677386068",
+   "path": "Video Thumbs / Thumb_sc677386068",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc677386068"
+  },
+  "03R1OnTFjU-NQFmpFK4wPQ": {
+   "name": "Thumb_MPaK11u9tjc",
+   "path": "Video Thumbs / Thumb_MPaK11u9tjc",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_MPaK11u9tjc"
+  },
+  "BNlRBFAs_UGlx10mspmGcQ": {
+   "name": "Award_72",
+   "path": "Award Tiles / Award_72",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_72"
+  },
+  "Wb79wzHd5kyd32Mv-XwaRQ": {
+   "name": "Thumb_DagLpWnhoAE",
+   "path": "Video Thumbs / Thumb_DagLpWnhoAE",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_DagLpWnhoAE"
+  },
+  "HWS2UjH7yESc47sPXSpaRg": {
+   "name": "Thumb_mYTKiQu72Kw",
+   "path": "Video Thumbs / Thumb_mYTKiQu72Kw",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_mYTKiQu72Kw"
+  },
+  "Uck8yPY4gEq4egdn4CAdMg": {
+   "name": "Poly Trophy Body 10",
+   "path": "SpawnPointWrapper / === MUSEUM === / Poly Trophies / Poly Trophy Body 10",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Poly Trophy Body 10"
+  },
+  "IIfXW9gcvkabGLjxjBIHHg": {
+   "name": "Tile_23",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Tile_23"
+  },
+  "gJtU9KmOt0qPCuam7zgDQg": {
+   "name": "Couch 2 Seat 7",
+   "path": "SpawnPointWrapper / Hidden Room Couch Seats / Couch 2 Seat 7",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Couch 2 Seat 7"
+  },
+  "AgmQ41CTIEaFya0SzATxMg": {
+   "name": "Thumb_yzljv331Zkg",
+   "path": "Video Thumbs / Thumb_yzljv331Zkg",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_yzljv331Zkg"
+  },
+  "l9cUnGJ7vEixRbokdBU5dA": {
+   "name": "Thumb_ru8FXu891Jk",
+   "path": "Video Thumbs / Thumb_ru8FXu891Jk",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_ru8FXu891Jk"
+  },
+  "SJv6mTf6oUqW98j4yb2cfw": {
+   "name": "Thumb_77Ca7xcqNbI",
+   "path": "Video Thumbs / Thumb_77Ca7xcqNbI",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_77Ca7xcqNbI"
+  },
+  "FjP78wmhDk-a86Gmfan_-A": {
+   "name": "Thumb_TIJdTWrfllE",
+   "path": "Video Thumbs / Thumb_TIJdTWrfllE",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_TIJdTWrfllE"
+  },
+  "ryJtj3C1WECdCLPfSq-FlA": {
+   "name": "Award_28",
+   "path": "Award Tiles / Award_28",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_28"
+  },
+  "7t0tRD-RB0aHRQ1rBz1gIw": {
+   "name": "Thumb_uN0ef0XW-VA",
+   "path": "Video Thumbs / Thumb_uN0ef0XW-VA",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_uN0ef0XW-VA"
+  },
+  "hUTlpCgZPESCN_hlN73BQA": {
+   "name": "Thumb_F-iprWiuoig",
+   "path": "Video Thumbs / Thumb_F-iprWiuoig",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_F-iprWiuoig"
+  },
+  "U848p6qeMUK_Lq4XPgFMfw": {
+   "name": "Thumb_PBaxqr_yeFA",
+   "path": "Video Thumbs / Thumb_PBaxqr_yeFA",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_PBaxqr_yeFA"
+  },
+  "52K_heCoyEeSz81zaMl6yQ": {
+   "name": "Thumb_sc7929180",
+   "path": "Video Thumbs / Thumb_sc7929180",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc7929180"
+  },
+  "Aj9fHHS3AU-yFihHQjhihA": {
+   "name": "Award_27",
+   "path": "Award Tiles / Award_27",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_27"
+  },
+  "uNKRhWLBVEu58viUA2B7Zg": {
+   "name": "Seat Academy 1",
+   "path": "SpawnPointWrapper / === MUSEUM === / Academy Emblem / Seats / Seat Academy 1",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Seat Academy 1"
+  },
+  "96SrZ4nKSkquFlsHSnc-kg": {
+   "name": "Thumb_sc752580895",
+   "path": "Video Thumbs / Thumb_sc752580895",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc752580895"
+  },
+  "rkEy_z3PtECdIlZlDRIWxg": {
+   "name": "Thumb_sc285806129",
+   "path": "Video Thumbs / Thumb_sc285806129",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc285806129"
+  },
+  "6AZoNhScHk2Gob2zEkqFVg": {
+   "name": "Thumb_xg3U8QqD-XM",
+   "path": "Video Thumbs / Thumb_xg3U8QqD-XM",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_xg3U8QqD-XM"
+  },
+  "XHJ8d7AgmEOBwZpkAyzWdQ": {
+   "name": "Thumb_vN4UBqki350",
+   "path": "Video Thumbs / Thumb_vN4UBqki350",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_vN4UBqki350"
+  },
+  "RD8RNijQO0ScXnoWRa4w2Q": {
+   "name": "Thumb_4yqsBZ1VAGs",
+   "path": "Video Thumbs / Thumb_4yqsBZ1VAGs",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_4yqsBZ1VAGs"
+  },
+  "ITFFaTcyDkmxXbJzx2lE_g": {
+   "name": "Thumb_Bv3Ux2xXxFE",
+   "path": "Video Thumbs / Thumb_Bv3Ux2xXxFE",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_Bv3Ux2xXxFE"
+  },
+  "6omQJeZECkON8XRKFtskRA": {
+   "name": "Thumb_sc520577952",
+   "path": "Video Thumbs / Thumb_sc520577952",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc520577952"
+  },
+  "YfdKYVCVskyfiSppNSBsrw": {
+   "name": "Thumb_gOpyjdHNM78",
+   "path": "Video Thumbs / Thumb_gOpyjdHNM78",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_gOpyjdHNM78"
+  },
+  "BRA-1NM6aU-Okf_c5JCKiw": {
+   "name": "Thumb_3BRUVvGs6Io",
+   "path": "Video Thumbs / Thumb_3BRUVvGs6Io",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_3BRUVvGs6Io"
+  },
+  "xrB0EVyhyUeJixgSLOkPEw": {
+   "name": "Thumb_MlGvp2Z_2lw",
+   "path": "Video Thumbs / Thumb_MlGvp2Z_2lw",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_MlGvp2Z_2lw"
+  },
+  "D0kFzgkgwEacWyctzBrfqA": {
+   "name": "Thumb_oJWLWUFo4sQ",
+   "path": "Video Thumbs / Thumb_oJWLWUFo4sQ",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_oJWLWUFo4sQ"
+  },
+  "fpc6fboqv0q6oicZFP9-lQ": {
+   "name": "Thumb_F2-S7FDsW7E",
+   "path": "Video Thumbs / Thumb_F2-S7FDsW7E",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_F2-S7FDsW7E"
+  },
+  "AXqoTr6PfUixvugpBUmYnQ": {
+   "name": "Thumb_5BCshlK-968",
+   "path": "Video Thumbs / Thumb_5BCshlK-968",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_5BCshlK-968"
+  },
+  "3vB17uMKl0G3nBIRnErK3g": {
+   "name": "Thumb_sc2039793188",
+   "path": "Video Thumbs / Thumb_sc2039793188",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc2039793188"
+  },
+  "ZQydtLyxo0u83oo7u2hsWg": {
+   "name": "Thumb_trpqKWwzud0",
+   "path": "Video Thumbs / Thumb_trpqKWwzud0",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_trpqKWwzud0"
+  },
+  "VvKmAfKe30CyKnhA09edIA": {
+   "name": "Label_Btn_PlayPause",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_PlayPause"
+  },
+  "dK4F88oRVEOQxaftXX4JWg": {
+   "name": "Award_10",
+   "path": "Award Tiles / Award_10",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_10"
+  },
+  "ZM6uKp_C2kSdjDWk3cepMw": {
+   "name": "Label_Btn_Slot24",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Slot24"
+  },
+  "DkeKW615P0akRXWHDOmCsA": {
+   "name": "Award_46",
+   "path": "Award Tiles / Award_46",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_46"
+  },
+  "qTtrBnG_hEWcJwQGi-qNkg": {
+   "name": "Thumb_sc2207176339",
+   "path": "Video Thumbs / Thumb_sc2207176339",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc2207176339"
+  },
+  "odS59EKgbkK4kiV7ZOPP9Q": {
+   "name": "Thumb_QbZmdw4yo4Q",
+   "path": "Video Thumbs / Thumb_QbZmdw4yo4Q",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_QbZmdw4yo4Q"
+  },
+  "emhEHop4oUqy87ndO_4fZQ": {
+   "name": "Thumb_0NGHrAPNKQo",
+   "path": "Video Thumbs / Thumb_0NGHrAPNKQo",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_0NGHrAPNKQo"
+  },
+  "3PXMQ8qzLkKOKHkhPssx_Q": {
+   "name": "Award_18",
+   "path": "Award Tiles / Award_18",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_18"
+  },
+  "VlbabP_M_UWwYQLpDEueNg": {
+   "name": "Thumb_uz1mVnuutKA",
+   "path": "Video Thumbs / Thumb_uz1mVnuutKA",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_uz1mVnuutKA"
+  },
+  "wZmuYxIyFUqD-mg9gWF0gQ": {
+   "name": "Thumb_sc1643227593",
+   "path": "Video Thumbs / Thumb_sc1643227593",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc1643227593"
+  },
+  "ZK9Lqs4k9EmdPXFIPK6i7Q": {
+   "name": "Thumb_tmVTVzCbJlk",
+   "path": "Video Thumbs / Thumb_tmVTVzCbJlk",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_tmVTVzCbJlk"
+  },
+  "k2tp7YY3-kipybJjmf3MSg": {
+   "name": "Thumb_co1zrwCtyyI",
+   "path": "Video Thumbs / Thumb_co1zrwCtyyI",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_co1zrwCtyyI"
+  },
+  "Rbe5Vn9JF0m3wHNj6q6nVw": {
+   "name": "Thumb_1ZFXa-QWazM",
+   "path": "Video Thumbs / Thumb_1ZFXa-QWazM",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_1ZFXa-QWazM"
+  },
+  "fm7kuwZ6ZEGmpHspw0xlYw": {
+   "name": "Thumb_A2AyPTzG5KQ",
+   "path": "Video Thumbs / Thumb_A2AyPTzG5KQ",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_A2AyPTzG5KQ"
+  },
+  "LGJsnzKhT0mlPoJ0raIRpw": {
+   "name": "Thumb_sc1744485690",
+   "path": "Video Thumbs / Thumb_sc1744485690",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc1744485690"
+  },
+  "0ZopK5NQxk2Vb2V6LhLe4A": {
+   "name": "Btn_Call_Atrium",
+   "path": "SpawnPointWrapper / === NAVIGATION === / Elevator Call Stations / CallStation_Atrium / CallButton_Atrium / Btn_Call_Atrium",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Btn_Call_Atrium"
+  },
+  "ZfumiOAQ3USpdtZwhuNj5A": {
+   "name": "Thumb_mLudvXjSPX8",
+   "path": "Video Thumbs / Thumb_mLudvXjSPX8",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_mLudvXjSPX8"
+  },
+  "6QQckqoZ-USzTDbk84QjIQ": {
+   "name": "Poly Trophy Home 03",
+   "path": "SpawnPointWrapper / === MUSEUM === / Poly Trophies / Poly Trophy Home 03",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Poly Trophy Home 03"
+  },
+  "8xDbTQIOSkKEZ_nbIz6w-Q": {
+   "name": "Award_01",
+   "path": "Award Tiles / Award_01",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_01"
+  },
+  "rUCkNrPPck6BKsd-qYtv3g": {
+   "name": "Tile_3",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Tile_3"
+  },
+  "A69vuJxiAUukLjUrdvyXYg": {
+   "name": "Label_Btn_Slot15",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Slot15"
+  },
+  "qhlj3i4Xu0iJHMPZtMHOeg": {
+   "name": "Btn_Call_Atrium_Touch",
+   "path": "SpawnPointWrapper / === NAVIGATION === / Elevator Call Stations / CallStation_Atrium / CallButton_Atrium / Btn_Call_Atrium_Touch",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Btn_Call_Atrium_Touch"
+  },
+  "3mm2Bmr1JEO2tuo7Ds7lCg": {
+   "name": "Thumb_AWFgm65j4n8",
+   "path": "Video Thumbs / Thumb_AWFgm65j4n8",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_AWFgm65j4n8"
+  },
+  "KPAlDl_kG02Ga4oAs9ZJog": {
+   "name": "Thumb_sc1190608201",
+   "path": "Video Thumbs / Thumb_sc1190608201",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc1190608201"
+  },
+  "o36cf970hEaWiTcJhYJPJQ": {
+   "name": "Thumb_xW5DsNYUIHI",
+   "path": "Video Thumbs / Thumb_xW5DsNYUIHI",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_xW5DsNYUIHI"
+  },
+  "kVmExlMxUEiFthnYxeSp8A": {
+   "name": "Thumb_MzMH0NK1D_8",
+   "path": "Video Thumbs / Thumb_MzMH0NK1D_8",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_MzMH0NK1D_8"
+  },
+  "3No5DE5Lp0mjAzxzo29D1w": {
+   "name": "Poly Trophy Body 11",
+   "path": "SpawnPointWrapper / === MUSEUM === / Poly Trophies / Poly Trophy Body 11",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Poly Trophy Body 11"
+  },
+  "4btZXYAzsEGLh9C7CnlUKA": {
+   "name": "Poly Trophy Body 05",
+   "path": "SpawnPointWrapper / === MUSEUM === / Poly Trophies / Poly Trophy Body 05",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Poly Trophy Body 05"
+  },
+  "eBlY9MA760-P02twIQGa_g": {
+   "name": "Thumb_p7KuUiBo3hI",
+   "path": "Video Thumbs / Thumb_p7KuUiBo3hI",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_p7KuUiBo3hI"
+  },
+  "zJAOQGxkVk2WZCzBK7yM4g": {
+   "name": "Thumb_Ca-p_3qkXV4",
+   "path": "Video Thumbs / Thumb_Ca-p_3qkXV4",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_Ca-p_3qkXV4"
+  },
+  "CVS8SEXXP02qF_P0ahWzQg": {
+   "name": "Thumb_iiuFtQ8h-pY",
+   "path": "Video Thumbs / Thumb_iiuFtQ8h-pY",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_iiuFtQ8h-pY"
+  },
+  "ZjKUz403dUGxIB7Fd7Dekw": {
+   "name": "Award_24",
+   "path": "Award Tiles / Award_24",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_24"
+  },
+  "6U8Cbvd3z0OxiqNNeAA5lw": {
+   "name": "Label_Btn_Next",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Next"
+  },
+  "U0Yrpur4Qk6N4SSfJR4RTQ": {
+   "name": "Thumb_iQZHKnm-ys4",
+   "path": "Video Thumbs / Thumb_iQZHKnm-ys4",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_iQZHKnm-ys4"
+  },
+  "z-hD_G0GaUCZNHCrMFIz5A": {
+   "name": "Thumb_UnmYNfDMpVM",
+   "path": "Video Thumbs / Thumb_UnmYNfDMpVM",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_UnmYNfDMpVM"
+  },
+  "7fcb739abbd8413ea930fe": {
+   "name": "Screen Car",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Screen Car"
+  },
+  "11MjAm-Jt0-QVu2WlB0QbQ": {
+   "name": "Thumb_zJtI8CE1hYc",
+   "path": "Video Thumbs / Thumb_zJtI8CE1hYc",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_zJtI8CE1hYc"
+  },
+  "huWFf_4Y_UOjZLd6JllYRg": {
+   "name": "Award_45",
+   "path": "Award Tiles / Award_45",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_45"
+  },
+  "xCC6YrSkeUS1Dur-oRmCxw": {
+   "name": "Video Thumbs",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Video Thumbs"
+  },
+  "XCROY0I2jEyP3nTsakWZwg": {
+   "name": "FloorLamp_Earth_Atrium_Lit",
+   "path": "SpawnPointWrapper / === NAVIGATION === / Elevator Call Stations / CallStation_Earth / FloorLights / FloorLamp_Earth_Atrium_Lit",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "FloorLamp_Earth_Atrium_Lit"
+  },
+  "hpcaOqPdOES1wJrFm7pEtg": {
+   "name": "Thumb_Vut4LrI153s",
+   "path": "Video Thumbs / Thumb_Vut4LrI153s",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_Vut4LrI153s"
+  },
+  "jRj6CloA_UyXWl__AiLxgA": {
+   "name": "Couch 2 Seat 2",
+   "path": "SpawnPointWrapper / Hidden Room Couch Seats / Couch 2 Seat 2",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Couch 2 Seat 2"
+  },
+  "lknb5l9Ly0uHItX-dpaV_g": {
+   "name": "Award_36",
+   "path": "Award Tiles / Award_36",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_36"
+  },
+  "ZGlwf2_iSkaBZqrhB66vzQ": {
+   "name": "Tile_18",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Tile_18"
+  },
+  "KySfa1A1yUiJ4eBP_V7MXg": {
+   "name": "Thumb_HtRpPMVn1kA",
+   "path": "Video Thumbs / Thumb_HtRpPMVn1kA",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_HtRpPMVn1kA"
+  },
+  "gupq-vK-WEe2aUu7HT6FZA": {
+   "name": "Thumb_8FuuPUtHSPU",
+   "path": "Video Thumbs / Thumb_8FuuPUtHSPU",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_8FuuPUtHSPU"
+  },
+  "i-OSlwGr6Uqxg5AFwW3l4g": {
+   "name": "CallLamp_Platforms",
+   "path": "SpawnPointWrapper / === NAVIGATION === / Elevator Call Stations / CallStation_Platforms / CallLamp_Platforms",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "CallLamp_Platforms"
+  },
+  "dyf5G72vJUewoWIIBmjVNA": {
+   "name": "Thumb_c55ulF8ODcQ",
+   "path": "Video Thumbs / Thumb_c55ulF8ODcQ",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_c55ulF8ODcQ"
+  },
+  "-yiOStHpz0etM2R6ffqf5w": {
+   "name": "Thumb_YIajiyCrSt0",
+   "path": "Video Thumbs / Thumb_YIajiyCrSt0",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_YIajiyCrSt0"
+  },
+  "jtZi55pD5UWWahVHfApVyQ": {
+   "name": "Thumb_sc633450195",
+   "path": "Video Thumbs / Thumb_sc633450195",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc633450195"
+  },
+  "F-WVGFM8AUGgX4NaNk1ByA": {
+   "name": "Thumb_sc2036676489",
+   "path": "Video Thumbs / Thumb_sc2036676489",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc2036676489"
+  },
+  "StdbgUvUekSyylB_74dQJQ": {
+   "name": "Poly Trophy Home 06",
+   "path": "SpawnPointWrapper / === MUSEUM === / Poly Trophies / Poly Trophy Home 06",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Poly Trophy Home 06"
+  },
+  "x6LiP6E670mix9r9Xa2xNQ": {
+   "name": "FloorLamp_Atrium_SecretRoom_Lit",
+   "path": "SpawnPointWrapper / === NAVIGATION === / Elevator Call Stations / CallStation_Atrium / FloorLights / FloorLamp_Atrium_SecretRoom_Lit",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "FloorLamp_Atrium_SecretRoom_Lit"
+  },
+  "tGlju_inlkeLmARNCdRM8g": {
+   "name": "Award_15",
+   "path": "Award Tiles / Award_15",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_15"
+  },
+  "FoeqqNYydkuG2Ny3mNDq7Q": {
+   "name": "Thumb_sc7929302",
+   "path": "Video Thumbs / Thumb_sc7929302",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc7929302"
+  },
+  "SptbaezjH0ONlI5oRXdr3Q": {
+   "name": "Tile_8",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Tile_8"
+  },
+  "SKddbLtoYkO9Nb5bSn8NDA": {
+   "name": "Balcony Teleport (Tunnel 6)",
+   "path": "SpawnPointWrapper / === NAVIGATION === / Balcony Teleport (Tunnel 6)",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Balcony Teleport (Tunnel 6)"
+  },
+  "ZQf9zF-_Kk6TX-Nb9TLEUg": {
+   "name": "Thumb_alKSQT1Xb78",
+   "path": "Video Thumbs / Thumb_alKSQT1Xb78",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_alKSQT1Xb78"
+  },
+  "TTWcXCoj3Ee3eksAcUtCKQ": {
+   "name": "Thumb_00d-DmPNRYg",
+   "path": "Video Thumbs / Thumb_00d-DmPNRYg",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_00d-DmPNRYg"
+  },
+  "4h7aYworVEGauZwnXkJZ1Q": {
+   "name": "Thumb_WXPNl41vZBw",
+   "path": "Video Thumbs / Thumb_WXPNl41vZBw",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_WXPNl41vZBw"
+  },
+  "L8xCKbUpvkGmFuxIKzewRg": {
+   "name": "Thumb_y3Bw-aj-qz0",
+   "path": "Video Thumbs / Thumb_y3Bw-aj-qz0",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_y3Bw-aj-qz0"
+  },
+  "YXtLjTGwcEGddXNsB9HNcg": {
+   "name": "Poly Trophy Home 05",
+   "path": "SpawnPointWrapper / === MUSEUM === / Poly Trophies / Poly Trophy Home 05",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Poly Trophy Home 05"
+  },
+  "ATbCLDZ90UyWLZnXG7KInw": {
+   "name": "Thumb_na744MyPr3w",
+   "path": "Video Thumbs / Thumb_na744MyPr3w",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_na744MyPr3w"
+  },
+  "JXUCfEsosEONaeS1WJ4tVg": {
+   "name": "Polys",
+   "path": "SpawnPointWrapper / === EVENTS === / Polys",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Polys"
+  },
+  "JX3lVsDh10WuAWCzXcCkKg": {
+   "name": "FloorLamp_Atrium_Platforms_Lit",
+   "path": "SpawnPointWrapper / === NAVIGATION === / Elevator Call Stations / CallStation_Atrium / FloorLights / FloorLamp_Atrium_Platforms_Lit",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "FloorLamp_Atrium_Platforms_Lit"
+  },
+  "0m5BbcSIXEiniFRH0vvrjA": {
+   "name": "Award_58",
+   "path": "Award Tiles / Award_58",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_58"
+  },
+  "sSPYn7Hv00C9kWWEdbdOtg": {
+   "name": "Thumb_Bu_hTRMSKbc",
+   "path": "Video Thumbs / Thumb_Bu_hTRMSKbc",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_Bu_hTRMSKbc"
+  },
+  "mG9qMKFfzEC8PaV8_lWX1w": {
+   "name": "Couch 1 Seat 3",
+   "path": "SpawnPointWrapper / Hidden Room Couch Seats / Couch 1 Seat 3",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Couch 1 Seat 3"
+  },
+  "_6ut4TcMbEWWEnRvs9kt-Q": {
+   "name": "Thumb_sc280609138",
+   "path": "Video Thumbs / Thumb_sc280609138",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc280609138"
+  },
+  "DhkTn4FJv0in4QtB9ZKLzQ": {
+   "name": "Thumb_SXjsAQrFENo",
+   "path": "Video Thumbs / Thumb_SXjsAQrFENo",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_SXjsAQrFENo"
+  },
+  "4mk8KNSIc0ORTqMM7ZymzQ": {
+   "name": "Thumb_sc7929152",
+   "path": "Video Thumbs / Thumb_sc7929152",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc7929152"
+  },
+  "gPncKPVtq0-LnuHTuIa-_g": {
+   "name": "Thumb_sc73521084",
+   "path": "Video Thumbs / Thumb_sc73521084",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc73521084"
+  },
+  "GpafowcE20GJhVjsAS__fA": {
+   "name": "Thumb_sc970150723",
+   "path": "Video Thumbs / Thumb_sc970150723",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc970150723"
+  },
+  "wxshKYJLtUK1P9kgNgtHKg": {
+   "name": "Thumb_MEEZT-VCnVI",
+   "path": "Video Thumbs / Thumb_MEEZT-VCnVI",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_MEEZT-VCnVI"
+  },
+  "PWWEougpx0iP-LrkI5uL7A": {
+   "name": "Thumb_azZajarbUuk",
+   "path": "Video Thumbs / Thumb_azZajarbUuk",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_azZajarbUuk"
+  },
+  "F-KUX7Xa6kSphb1IOMfJmg": {
+   "name": "Award_12",
+   "path": "Award Tiles / Award_12",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_12"
+  },
+  "FaARgDA2-UyDQNZHgk78cw": {
+   "name": "Award_51",
+   "path": "Award Tiles / Award_51",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_51"
+  },
+  "a0-v7hEST0GlMj0jefRilg": {
+   "name": "Award_42",
+   "path": "Award Tiles / Award_42",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_42"
+  },
+  "uW_DPJRqo0OyVNqvyeFWfA": {
+   "name": "Thumb_sc868303618",
+   "path": "Video Thumbs / Thumb_sc868303618",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc868303618"
+  },
+  "2MGc67ImfkWXrM23Wo4Rrg": {
+   "name": "Thumb_bkakKc9d3ME",
+   "path": "Video Thumbs / Thumb_bkakKc9d3ME",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_bkakKc9d3ME"
+  },
+  "y3oBiH2C6EGMt5NCgcZoUw": {
+   "name": "Thumb_wy86LTUZN0o",
+   "path": "Video Thumbs / Thumb_wy86LTUZN0o",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_wy86LTUZN0o"
+  },
+  "SMo_MmT8BESTYfBWnfN9vQ": {
+   "name": "Label_Btn_Sub5",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Sub5"
+  },
+  "qNuSnDBdykCho1u3O62vfQ": {
+   "name": "Label_Btn_Sub3",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Sub3"
+  },
+  "Clqm5V7G5k-vrKY-okqmLg": {
+   "name": "Thumb_XSenSvwjElw",
+   "path": "Video Thumbs / Thumb_XSenSvwjElw",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_XSenSvwjElw"
+  },
+  "c6pz5Q90SkS_DpAGBjmYqg": {
+   "name": "Poly Trophy Home 11",
+   "path": "SpawnPointWrapper / === MUSEUM === / Poly Trophies / Poly Trophy Home 11",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Poly Trophy Home 11"
+  },
+  "WzFFT6CraEeYsO4-ua3s6Q": {
+   "name": "Btn_Call_SecretRoom",
+   "path": "SpawnPointWrapper / === NAVIGATION === / Elevator Call Stations / CallStation_SecretRoom / CallButton_SecretRoom / Btn_Call_SecretRoom",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Btn_Call_SecretRoom"
+  },
+  "3Ug7hsm_sECjjUb20AG84g": {
+   "name": "Award_26",
+   "path": "Award Tiles / Award_26",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_26"
+  },
+  "2XdOn9Hv5UqdPwoRxMG5ug": {
+   "name": "Thumb_QA-bLAxE2rI",
+   "path": "Video Thumbs / Thumb_QA-bLAxE2rI",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_QA-bLAxE2rI"
+  },
+  "IFzRQLuhuEOA2vk7fvDgtg": {
+   "name": "Thumb_sc7929287",
+   "path": "Video Thumbs / Thumb_sc7929287",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc7929287"
+  },
+  "Kwomx1njfkaGR8fJhSLsvQ": {
+   "name": "Thumb_lfOEpBbwPcc",
+   "path": "Video Thumbs / Thumb_lfOEpBbwPcc",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_lfOEpBbwPcc"
+  },
+  "-B9BNZ3muU-5jPqQZqVahg": {
+   "name": "Thumb_vkKqW4_yB54",
+   "path": "Video Thumbs / Thumb_vkKqW4_yB54",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_vkKqW4_yB54"
+  },
+  "Gc6PoXXpjEuqS2L6IK0iyw": {
+   "name": "Thumb_-A-SQVc3l44",
+   "path": "Video Thumbs / Thumb_-A-SQVc3l44",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_-A-SQVc3l44"
+  },
+  "dZuKOSQEc0CrrpZyrxETTg": {
+   "name": "Thumb_QeWiczfIrT0",
+   "path": "Video Thumbs / Thumb_QeWiczfIrT0",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_QeWiczfIrT0"
+  },
+  "PJyctLhLwEeMqVA_y-tK8A": {
+   "name": "Tile_1",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Tile_1"
+  },
+  "Vuev86aqdU-X0lgMonLY3g": {
+   "name": "Thumb_mifouQGxg4w",
+   "path": "Video Thumbs / Thumb_mifouQGxg4w",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_mifouQGxg4w"
+  },
+  "QsetrxGX30OsTbMw284t6Q": {
+   "name": "Thumb_pQDD2xTH4vc",
+   "path": "Video Thumbs / Thumb_pQDD2xTH4vc",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_pQDD2xTH4vc"
+  },
+  "fXzqgwl90U-PL-bG5j5KqQ": {
+   "name": "Thumb_sc205519602",
+   "path": "Video Thumbs / Thumb_sc205519602",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc205519602"
+  },
+  "DuXXmVDuhkaBcSrPuwT8Yg": {
+   "name": "Thumb_I2Jr_Nw5jso",
+   "path": "Video Thumbs / Thumb_I2Jr_Nw5jso",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_I2Jr_Nw5jso"
+  },
+  "PkyEGLMwlUOJ7wCyMwgo4Q": {
+   "name": "Thumb_sc726413434",
+   "path": "Video Thumbs / Thumb_sc726413434",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc726413434"
+  },
+  "wfOZJNQmJkSKVbAxFVelTg": {
+   "name": "Thumb_UlvTn-S4itE",
+   "path": "Video Thumbs / Thumb_UlvTn-S4itE",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_UlvTn-S4itE"
+  },
+  "Z5LLAwfAb0GoWDwYBWKWoA": {
+   "name": "Thumb_sc1002174388",
+   "path": "Video Thumbs / Thumb_sc1002174388",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc1002174388"
+  },
+  "eRxCTW9IJE6utFaUlVE2Mw": {
+   "name": "Thumb_LF4HLQRLbDU",
+   "path": "Video Thumbs / Thumb_LF4HLQRLbDU",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_LF4HLQRLbDU"
+  },
+  "NO0jmB4alk-C-gVSpOnXiQ": {
+   "name": "Thumb_sc2062493792",
+   "path": "Video Thumbs / Thumb_sc2062493792",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc2062493792"
+  },
+  "nB97f9Pro0iISjB4eyeA0A": {
+   "name": "Thumb_RthE2gtP5KU",
+   "path": "Video Thumbs / Thumb_RthE2gtP5KU",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_RthE2gtP5KU"
+  },
+  "E7Bc9gVO9kWWKOuWr9YDgA": {
+   "name": "Stop_Atrium",
+   "path": "SpawnPointWrapper / === NAVIGATION === / Elevator Stops / Stop_Atrium",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Stop_Atrium"
+  },
+  "R3mum7VrrU6oimWX_HDL9A": {
+   "name": "Btn_Call_Earth",
+   "path": "SpawnPointWrapper / === NAVIGATION === / Elevator Call Stations / CallStation_Earth / CallButton_Earth / Btn_Call_Earth",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Btn_Call_Earth"
+  },
+  "_Pp7YZWMk0iKX0cisLz5cA": {
+   "name": "Poly Trophy Home 07",
+   "path": "SpawnPointWrapper / === MUSEUM === / Poly Trophies / Poly Trophy Home 07",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Poly Trophy Home 07"
+  },
+  "DqtiNQldW0Kc0a2dI1qS0A": {
+   "name": "Thumb_Oxa6LDHGJmA",
+   "path": "Video Thumbs / Thumb_Oxa6LDHGJmA",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_Oxa6LDHGJmA"
+  },
+  "pmqBL_X3u0-Ktu7tcenLFA": {
+   "name": "Award_65",
+   "path": "Award Tiles / Award_65",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_65"
+  },
+  "JD0sVStab0KOu1By_wUmwg": {
+   "name": "Thumb_sc888426445",
+   "path": "Video Thumbs / Thumb_sc888426445",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc888426445"
+  },
+  "r0VsNEtbDkanWXDg4bxuiw": {
+   "name": "Thumb_gPKvxw_ntg4",
+   "path": "Video Thumbs / Thumb_gPKvxw_ntg4",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_gPKvxw_ntg4"
+  },
+  "7VmBsP7JLUOW1NHJIUPAtg": {
+   "name": "Thumb_ZKfdQsvYi3Q",
+   "path": "Video Thumbs / Thumb_ZKfdQsvYi3Q",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_ZKfdQsvYi3Q"
+  },
+  "HmgzoBDU-Uy_DVGy_agzOA": {
+   "name": "Btn_Call_Earth_Touch",
+   "path": "SpawnPointWrapper / === NAVIGATION === / Elevator Call Stations / CallStation_Earth / CallButton_Earth / Btn_Call_Earth_Touch",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Btn_Call_Earth_Touch"
+  },
+  "eTlGnjRFDUmSWZFuACC5rA": {
+   "name": "Thumb_98icpeMvL4w",
+   "path": "Video Thumbs / Thumb_98icpeMvL4w",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_98icpeMvL4w"
+  },
+  "wVq081yWHUuafIEwZ75UGA": {
+   "name": "Thumb_48oe_SAyfDY",
+   "path": "Video Thumbs / Thumb_48oe_SAyfDY",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_48oe_SAyfDY"
+  },
+  "w-_c-eMMeEu71M-QMLBoCg": {
+   "name": "Thumb_xhPS_myrVTk",
+   "path": "Video Thumbs / Thumb_xhPS_myrVTk",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_xhPS_myrVTk"
+  },
+  "-DDBm-STHUq_HQWMrqtCmA": {
+   "name": "Couch 2 Seat 8",
+   "path": "SpawnPointWrapper / Hidden Room Couch Seats / Couch 2 Seat 8",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Couch 2 Seat 8"
+  },
+  "U9M7P2_KE0OfjXq9IyYEsQ": {
+   "name": "Thumb_uDxLPwuOTpI",
+   "path": "Video Thumbs / Thumb_uDxLPwuOTpI",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_uDxLPwuOTpI"
+  },
+  "Xy_VUlE13Eqn4a-gE5Xl_A": {
+   "name": "Thumb_7edKMn8Lq6k",
+   "path": "Video Thumbs / Thumb_7edKMn8Lq6k",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_7edKMn8Lq6k"
+  },
+  "0JtCdsGA8kelfSbvidC2Vg": {
+   "name": "Thumb_UtNlanhK2fw",
+   "path": "Video Thumbs / Thumb_UtNlanhK2fw",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_UtNlanhK2fw"
+  },
+  "CIrJPA53qEqU80P3Gn-mYQ": {
+   "name": "Thumb_OzA5bdGbGJU",
+   "path": "Video Thumbs / Thumb_OzA5bdGbGJU",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_OzA5bdGbGJU"
+  },
+  "wtaugrQ5KUmsZK7KZJE4Sw": {
+   "name": "Thumb_IKcaY606-RI",
+   "path": "Video Thumbs / Thumb_IKcaY606-RI",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_IKcaY606-RI"
+  },
+  "lFelcfZEk0SQEOz_oGD5ow": {
+   "name": "Spawn",
+   "path": "SpawnPointWrapper / Spawn",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Spawn"
+  },
+  "UkXUZq482E67N07AOOVFaQ": {
+   "name": "Poly Trophy Home 02",
+   "path": "SpawnPointWrapper / === MUSEUM === / Poly Trophies / Poly Trophy Home 02",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Poly Trophy Home 02"
+  },
+  "92XaPdgwTES23illYMonOQ": {
+   "name": "Thumb_SKgslQYUnCo",
+   "path": "Video Thumbs / Thumb_SKgslQYUnCo",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_SKgslQYUnCo"
+  },
+  "xHsWMyRNO0eqyo7vsU0CMA": {
+   "name": "Btn_Call_Platforms_Touch",
+   "path": "SpawnPointWrapper / === NAVIGATION === / Elevator Call Stations / CallStation_Platforms / CallButton_Platforms / Btn_Call_Platforms_Touch",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Btn_Call_Platforms_Touch"
+  },
+  "0czsog4aE0STHc7udW5a8Q": {
+   "name": "Thumb_woI0zqeLriQ",
+   "path": "Video Thumbs / Thumb_woI0zqeLriQ",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_woI0zqeLriQ"
+  },
+  "LJiuKwpkSUGZRjV5UpnAUA": {
+   "name": "IX Podium Lift",
+   "path": "SpawnPointWrapper / === EVENTS === / Immersive X / IX Podium Lift",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "IX Podium Lift"
+  },
+  "eNeF63E1P0eQ4mCM7zCUng": {
+   "name": "Thumb_sc611042928",
+   "path": "Video Thumbs / Thumb_sc611042928",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc611042928"
+  },
+  "gzNTPTI6VkaCYDQNwaME5Q": {
+   "name": "Label_Btn_Slot1",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Slot1"
+  },
+  "vmgFvvitkE6QB6KpOkomtA": {
+   "name": "Thumb_sc7860497",
+   "path": "Video Thumbs / Thumb_sc7860497",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc7860497"
+  },
+  "T9l-1xonzkCpj0YjRXAroQ": {
+   "name": "Thumb_3tqmn_YGakE",
+   "path": "Video Thumbs / Thumb_3tqmn_YGakE",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_3tqmn_YGakE"
+  },
+  "mak5cyPzyEqrVVIT2aDJfA": {
+   "name": "Thumb_CCT1YG_Ay9A",
+   "path": "Video Thumbs / Thumb_CCT1YG_Ay9A",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_CCT1YG_Ay9A"
+  },
+  "tTVl9RE75ki5oC-J-cOENw": {
+   "name": "Thumb_sc72259937",
+   "path": "Video Thumbs / Thumb_sc72259937",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc72259937"
+  },
+  "0erSmJIABUqeHpRnbpdOAg": {
+   "name": "Screen_Breadcrumb",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Screen_Breadcrumb"
+  },
+  "quqb8UwN3Uqo3OiL94volw": {
+   "name": "Thumb_8AwgzW7-bt8",
+   "path": "Video Thumbs / Thumb_8AwgzW7-bt8",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_8AwgzW7-bt8"
+  },
+  "8SNP1sT08EKHspsVV9g8tg": {
+   "name": "Thumb_sc16897900",
+   "path": "Video Thumbs / Thumb_sc16897900",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc16897900"
+  },
+  "bFO3pki8U069eMPtuDx-PA": {
+   "name": "Thumb_MNvVOhcFidY",
+   "path": "Video Thumbs / Thumb_MNvVOhcFidY",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_MNvVOhcFidY"
+  },
+  "V4wEzc3Y4kmKpMJARwMkQg": {
+   "name": "Red Carpet",
+   "path": "SpawnPointWrapper / === EVENTS === / Red Carpet",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Red Carpet"
+  },
+  "hEser8dNp0eLl17Ghx0WSg": {
+   "name": "Award_49",
+   "path": "Award Tiles / Award_49",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_49"
+  },
+  "csyLcr72wkilhKAw_iraOg": {
+   "name": "Thumb_YwgpEEIL_go",
+   "path": "Video Thumbs / Thumb_YwgpEEIL_go",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_YwgpEEIL_go"
+  },
+  "CLjtHEwdLEKzf4E4SV9BPw": {
+   "name": "Label_Btn_Slot20",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Slot20"
+  },
+  "Bm9H15k9t0CMVnAp78QQlg": {
+   "name": "Thumb_t-YAEq0MDuM",
+   "path": "Video Thumbs / Thumb_t-YAEq0MDuM",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_t-YAEq0MDuM"
+  },
+  "4tSCX3arYEqIAllV3VoDzw": {
+   "name": "Thumb_d4-2vxJf26I",
+   "path": "Video Thumbs / Thumb_d4-2vxJf26I",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_d4-2vxJf26I"
+  },
+  "df-fP78lfEGEsO7krvHxmg": {
+   "name": "Tile_6",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Tile_6"
+  },
+  "nFzK9ZnsJEePI4i46p8tDg": {
+   "name": "Thumb_T3Ps3bDecKk",
+   "path": "Video Thumbs / Thumb_T3Ps3bDecKk",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_T3Ps3bDecKk"
+  },
+  "cIzKMwIl-0O8b0BxWEzHyw": {
+   "name": "Thumb_2cYu4VYxS8k",
+   "path": "Video Thumbs / Thumb_2cYu4VYxS8k",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_2cYu4VYxS8k"
+  },
+  "enr5bheoAkCtn4ifdmnS9Q": {
+   "name": "Tile_5",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Tile_5"
+  },
+  "1aqzPal4MEu07224Uq-3bQ": {
+   "name": "Award Tiles",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award Tiles"
+  },
+  "L_rUS7jD80-lHw0-ED8aXQ": {
+   "name": "Stop_SecretRoom",
+   "path": "SpawnPointWrapper / === NAVIGATION === / Elevator Stops / Stop_SecretRoom",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Stop_SecretRoom"
+  },
+  "JbArO7a5lkC-EmqZvdTq_Q": {
+   "name": "Thumb_f3KQyqTk4Js",
+   "path": "Video Thumbs / Thumb_f3KQyqTk4Js",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_f3KQyqTk4Js"
+  },
+  "5HzZSuYTm0GCYifNh3K7CQ": {
+   "name": "Label_Btn_Slot16",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Slot16"
+  },
+  "4izn5tPR0EeFxzdMxXk5Hw": {
+   "name": "Mini Monolith 2021",
+   "path": "SpawnPointWrapper / === MUSEUM === / Pad 2 Summit Table / Mini Monolith 2021",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Mini Monolith 2021"
+  },
+  "s377kP2v_0-OS9MQMDc7vA": {
+   "name": "Thumb_0177KZyzabo",
+   "path": "Video Thumbs / Thumb_0177KZyzabo",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_0177KZyzabo"
+  },
+  "oWWjWoU_uEelJSTEEVn4Ww": {
+   "name": "Thumb_21kVjt-qQdI",
+   "path": "Video Thumbs / Thumb_21kVjt-qQdI",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_21kVjt-qQdI"
+  },
+  "1wx8JhMcnk-kTbXBRLxaEQ": {
+   "name": "Thumb_sc1032884227",
+   "path": "Video Thumbs / Thumb_sc1032884227",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc1032884227"
+  },
+  "V3sHajD2VkuKf9j_vJM6wA": {
+   "name": "Label_Btn_Slot17",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Slot17"
+  },
+  "diQ7RHODyU-p2assxOZ4VA": {
+   "name": "Thumb_CitIo4gP7oA",
+   "path": "Video Thumbs / Thumb_CitIo4gP7oA",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_CitIo4gP7oA"
+  },
+  "Mqqa9nMrckCRhnikyjOuuQ": {
+   "name": "Stop_Platforms",
+   "path": "SpawnPointWrapper / === NAVIGATION === / Elevator Stops / Stop_Platforms",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Stop_Platforms"
+  },
+  "asxYS_3DHEyl5o32x5z5SA": {
+   "name": "Thumb_v_w6RkWDCio",
+   "path": "Video Thumbs / Thumb_v_w6RkWDCio",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_v_w6RkWDCio"
+  },
+  "ePu60aR2XkiznuuqIzVpMg": {
+   "name": "Thumb_rn-Z_aQcuZg",
+   "path": "Video Thumbs / Thumb_rn-Z_aQcuZg",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_rn-Z_aQcuZg"
+  },
+  "zd1MVu0PmUC4q5fumhTOoA": {
+   "name": "Tile_21",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Tile_21"
+  },
+  "KxmmybTqnEOEQB39zXdObw": {
+   "name": "Award_54",
+   "path": "Award Tiles / Award_54",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_54"
+  },
+  "bWUNHUK07U6bnPVYZYk1IA": {
+   "name": "Thumb_OROCiZkOvVk",
+   "path": "Video Thumbs / Thumb_OROCiZkOvVk",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_OROCiZkOvVk"
+  },
+  "9dXJJLlTvEu1vVTfc_bmNg": {
+   "name": "Thumb_kqULrVyYCQ8",
+   "path": "Video Thumbs / Thumb_kqULrVyYCQ8",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_kqULrVyYCQ8"
+  },
+  "Mzl2yrx7sEirhe1tznkquw": {
+   "name": "FloorLamp_SecretRoom_Earth_Lit",
+   "path": "SpawnPointWrapper / === NAVIGATION === / Elevator Call Stations / CallStation_SecretRoom / FloorLights / FloorLamp_SecretRoom_Earth_Lit",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "FloorLamp_SecretRoom_Earth_Lit"
+  },
+  "KSOKSsLHeEyV3q6pkaMOSg": {
+   "name": "Thumb_6iB5--0_hsg",
+   "path": "Video Thumbs / Thumb_6iB5--0_hsg",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_6iB5--0_hsg"
+  },
+  "TjsWVrBSmEG9R1uCtdQOfA": {
+   "name": "Thumb_fbnKQhE4SJE",
+   "path": "Video Thumbs / Thumb_fbnKQhE4SJE",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_fbnKQhE4SJE"
+  },
+  "3mrDdCvZTUuToi8i1M5vNA": {
+   "name": "Award_41",
+   "path": "Award Tiles / Award_41",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_41"
+  },
+  "Q4VFUT9Z2U6E3X25gKAE0Q": {
+   "name": "Thumb_ExLPScxrwyA",
+   "path": "Video Thumbs / Thumb_ExLPScxrwyA",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_ExLPScxrwyA"
+  },
+  "LwNGQFj4S0ecJnnxg8u6Sg": {
+   "name": "Tile_19",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Tile_19"
+  },
+  "FH8OUwCg6UeLcIbD5ECWbg": {
+   "name": "Thumb_ZGlcrFxbsHc",
+   "path": "Video Thumbs / Thumb_ZGlcrFxbsHc",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_ZGlcrFxbsHc"
+  },
+  "xcyNWMXr_UaEiyBaJDeRxQ": {
+   "name": "Thumb_aQmyE7btrYE",
+   "path": "Video Thumbs / Thumb_aQmyE7btrYE",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_aQmyE7btrYE"
+  },
+  "mv2OWY2MHUy_eYYW01oTrQ": {
+   "name": "Thumb_33QAJh8H4-A",
+   "path": "Video Thumbs / Thumb_33QAJh8H4-A",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_33QAJh8H4-A"
+  },
+  "V-KHwqUs8E-Aff2pMAfcsQ": {
+   "name": "Thumb_X4RO3HNVHkI",
+   "path": "Video Thumbs / Thumb_X4RO3HNVHkI",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_X4RO3HNVHkI"
+  },
+  "_aTUbNc71USoioII5Vnf3A": {
+   "name": "SecretBtn_Logo_Lit",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "SecretBtn_Logo_Lit"
+  },
+  "xtnYN3mzuU2ErTkPBmq7vg": {
+   "name": "Thumb_HtbdXsQJuWE",
+   "path": "Video Thumbs / Thumb_HtbdXsQJuWE",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_HtbdXsQJuWE"
+  },
+  "xIDzslwkwEWRAKsioA5AZg": {
+   "name": "Thumb_4u0TB_Yv-L8",
+   "path": "Video Thumbs / Thumb_4u0TB_Yv-L8",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_4u0TB_Yv-L8"
+  },
+  "4OLGTX2h00qPPc3T_0Smng": {
+   "name": "Thumb_xV0ODUKySK4",
+   "path": "Video Thumbs / Thumb_xV0ODUKySK4",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_xV0ODUKySK4"
+  },
+  "HAtkn-CDt0WMXK0ic2cNww": {
+   "name": "Thumb_CrxHF4iosOc",
+   "path": "Video Thumbs / Thumb_CrxHF4iosOc",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_CrxHF4iosOc"
+  },
+  "sPNd6CGjBU6lv2rGR8pbsw": {
+   "name": "Poly Trophy Body 12",
+   "path": "SpawnPointWrapper / === MUSEUM === / Poly Trophies / Poly Trophy Body 12",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Poly Trophy Body 12"
+  },
+  "oOU78c5xtU2cKtMUw7BFIg": {
+   "name": "Couch 1 Seat 7",
+   "path": "SpawnPointWrapper / Hidden Room Couch Seats / Couch 1 Seat 7",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Couch 1 Seat 7"
+  },
+  "IUrggs4VuU2S5ziVQvpfoQ": {
+   "name": "Thumb_sc396212097",
+   "path": "Video Thumbs / Thumb_sc396212097",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc396212097"
+  },
+  "tvM2eEsnMkmOnM1lkjKCIw": {
+   "name": "Thumb_sc7854740",
+   "path": "Video Thumbs / Thumb_sc7854740",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc7854740"
+  },
+  "i_CV_1ultk2Byocs5s4ZYw": {
+   "name": "Thumb_sc1252506622",
+   "path": "Video Thumbs / Thumb_sc1252506622",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc1252506622"
+  },
+  "et8_R8JIbUqSAXmuVvoV6g": {
+   "name": "Thumb_siyv6QYjJmI",
+   "path": "Video Thumbs / Thumb_siyv6QYjJmI",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_siyv6QYjJmI"
+  },
+  "Q5yq3PnpXUOKRVS79CzwAQ": {
+   "name": "Poly Trophy Home 04",
+   "path": "SpawnPointWrapper / === MUSEUM === / Poly Trophies / Poly Trophy Home 04",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Poly Trophy Home 04"
+  },
+  "yOUa0XzOUEqGmeJrrp3lng": {
+   "name": "Award_31",
+   "path": "Award Tiles / Award_31",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_31"
+  },
+  "yyiB7jNOmky3F0bDMHO4rA": {
+   "name": "Thumb_sc897737008",
+   "path": "Video Thumbs / Thumb_sc897737008",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc897737008"
+  },
+  "pfHPsiZJJkGdxRa4lgIRog": {
+   "name": "Thumb_neR_nkMl0H4",
+   "path": "Video Thumbs / Thumb_neR_nkMl0H4",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_neR_nkMl0H4"
+  },
+  "WJ-9dNF2kkyh61rgqC3d4Q": {
+   "name": "Thumb__qsX-KxGN3M",
+   "path": "Video Thumbs / Thumb__qsX-KxGN3M",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb__qsX-KxGN3M"
+  },
+  "c0wBsYNxA0C_jjX3Tpte5w": {
+   "name": "Thumb_sc1067253571",
+   "path": "Video Thumbs / Thumb_sc1067253571",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc1067253571"
+  },
+  "A31oSKM1xE6Hjbzo_w0EQA": {
+   "name": "Thumb_e8NE9lMulBw",
+   "path": "Video Thumbs / Thumb_e8NE9lMulBw",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_e8NE9lMulBw"
+  },
+  "MfFY3mD650-B4NW3rpMK_g": {
+   "name": "Award_13",
+   "path": "Award Tiles / Award_13",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_13"
+  },
+  "m4JiOQ06tUSfaQohN6SLdQ": {
+   "name": "Thumb_JDgbObhnH4w",
+   "path": "Video Thumbs / Thumb_JDgbObhnH4w",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_JDgbObhnH4w"
+  },
+  "zx9O7Y8Pj02IDONN8Hltmw": {
+   "name": "Thumb_eoNq3Z_j2u0",
+   "path": "Video Thumbs / Thumb_eoNq3Z_j2u0",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_eoNq3Z_j2u0"
+  },
+  "wLK7iFA1mkqIJiiR1g8l3A": {
+   "name": "Thumb_BPJaVNHlq-0",
+   "path": "Video Thumbs / Thumb_BPJaVNHlq-0",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_BPJaVNHlq-0"
+  },
+  "AHaVulIZc0mYaSxQdGPt-g": {
+   "name": "Thumb_sc298277851",
+   "path": "Video Thumbs / Thumb_sc298277851",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc298277851"
+  },
+  "RTe4bf0gcESP_QDygmolPA": {
+   "name": "Award_21",
+   "path": "Award Tiles / Award_21",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_21"
+  },
+  "c1ogM5DYJUe-ikZOrVL0BA": {
+   "name": "Thumb_sc976750432",
+   "path": "Video Thumbs / Thumb_sc976750432",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc976750432"
+  },
+  "a8Pq8nwoeUOhvs89AZgg8Q": {
+   "name": "Thumb_sc203491320",
+   "path": "Video Thumbs / Thumb_sc203491320",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc203491320"
+  },
+  "TyrJN4u2ZUCxJOvWaznIQA": {
+   "name": "Thumb_C4kruJ3p2AE",
+   "path": "Video Thumbs / Thumb_C4kruJ3p2AE",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_C4kruJ3p2AE"
+  },
+  "tcWlgl7qZE6UYiBwE449uA": {
+   "name": "Thumb_V3nXwIo5wnU",
+   "path": "Video Thumbs / Thumb_V3nXwIo5wnU",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_V3nXwIo5wnU"
+  },
+  "_KRSOYA2nECwMWc7U_XuIQ": {
+   "name": "Thumb_2UCzDVd2DSA",
+   "path": "Video Thumbs / Thumb_2UCzDVd2DSA",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_2UCzDVd2DSA"
+  },
+  "pqumNH5U-EiDn8NYqwtL8Q": {
+   "name": "Polys Teleprompter",
+   "path": "SpawnPointWrapper / === EVENTS === / Mission Responsible / Polys Teleprompter",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Polys Teleprompter"
+  },
+  "rG-6N2bgE0qIrDBIdaNc4g": {
+   "name": "Tile_10",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Tile_10"
+  },
+  "-z82F5FEIUC3aEUf7l-0Pw": {
+   "name": "Thumb_eXdVhprPS2U",
+   "path": "Video Thumbs / Thumb_eXdVhprPS2U",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_eXdVhprPS2U"
+  },
+  "vuDssd9ocUOTXnq_f2hv4A": {
+   "name": "Label_Btn_Sub6",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Sub6"
+  },
+  "yPKo4i2IskCQN0lMtpYXGA": {
+   "name": "Couch 1 Seat 12",
+   "path": "SpawnPointWrapper / Hidden Room Couch Seats / Couch 1 Seat 12",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Couch 1 Seat 12"
+  },
+  "Ye05k6NB7EqYBtshPHujLg": {
+   "name": "Award_55",
+   "path": "Award Tiles / Award_55",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_55"
+  },
+  "cevhxkHS0EyPV-tr_1YDzA": {
+   "name": "Award_23",
+   "path": "Award Tiles / Award_23",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_23"
+  },
+  "yZXRLyYSJkSleiVpskO3uA": {
+   "name": "Award_07",
+   "path": "Award Tiles / Award_07",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_07"
+  },
+  "_ShpQ0ovH02VLVMTWaG9FA": {
+   "name": "Thumb_ZUDETkB9zhQ",
+   "path": "Video Thumbs / Thumb_ZUDETkB9zhQ",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_ZUDETkB9zhQ"
+  },
+  "55a78d8caf5d48a386221e": {
+   "name": "Label_Btn_VolDown",
+   "path": "Btn_VolDown / Label_Btn_VolDown",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_VolDown"
+  },
+  "LDIQShb38U-MXLyZCQaemQ": {
+   "name": "Thumb_KJzzOYp6z58",
+   "path": "Video Thumbs / Thumb_KJzzOYp6z58",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_KJzzOYp6z58"
+  },
+  "yWF6b2zxQkSqZ14AUErFtA": {
+   "name": "Thumb_sc142484580",
+   "path": "Video Thumbs / Thumb_sc142484580",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc142484580"
+  },
+  "kV_0YapmVkaKEhR1UYx9gQ": {
+   "name": "Thumb_-NDdZrYLF68",
+   "path": "Video Thumbs / Thumb_-NDdZrYLF68",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_-NDdZrYLF68"
+  },
+  "2K2kVi4LO02s2Lu3k6s9Mw": {
+   "name": "Thumb_e7OadlC1fGI",
+   "path": "Video Thumbs / Thumb_e7OadlC1fGI",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_e7OadlC1fGI"
+  },
+  "gGsMH8b8PUGVoKe4Invenw": {
+   "name": "Thumb_hapSM0i8U5c",
+   "path": "Video Thumbs / Thumb_hapSM0i8U5c",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_hapSM0i8U5c"
+  },
+  "6kcy_dpRL0WKHeYWAhF7wg": {
+   "name": "Thumb_OiM8sVMhcdQ",
+   "path": "Video Thumbs / Thumb_OiM8sVMhcdQ",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_OiM8sVMhcdQ"
+  },
+  "fzzxCdJQtU2tf6NMuE-B3A": {
+   "name": "Thumb_sc107747525",
+   "path": "Video Thumbs / Thumb_sc107747525",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc107747525"
+  },
+  "3ExX-nvHIEGMu0mByQ-Jwg": {
+   "name": "Thumb_AH0IpbN5WsQ",
+   "path": "Video Thumbs / Thumb_AH0IpbN5WsQ",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_AH0IpbN5WsQ"
+  },
+  "fvglSlhj3E64eqJdMEm7-w": {
+   "name": "CallLamp_Earth",
+   "path": "SpawnPointWrapper / === NAVIGATION === / Elevator Call Stations / CallStation_Earth / CallLamp_Earth",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "CallLamp_Earth"
+  },
+  "YVu27gdlUkmNcLfVwGOtxA": {
+   "name": "Award_05",
+   "path": "Award Tiles / Award_05",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_05"
+  },
+  "N8gzl6wmaEiu-M_d-iFuHQ": {
+   "name": "Couch 2 Seat 3",
+   "path": "SpawnPointWrapper / Hidden Room Couch Seats / Couch 2 Seat 3",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Couch 2 Seat 3"
+  },
+  "egVrH-YXX0-9XQckOe4A8A": {
+   "name": "Thumb_sc7929137",
+   "path": "Video Thumbs / Thumb_sc7929137",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc7929137"
+  },
+  "NWUoHB0Lgk6ihUtGS67Pew": {
+   "name": "Thumb_063X3sMQTqU",
+   "path": "Video Thumbs / Thumb_063X3sMQTqU",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_063X3sMQTqU"
+  },
+  "2Hr28OqnskmM9WHP-aOUHw": {
+   "name": "Seat Academy 3",
+   "path": "SpawnPointWrapper / === MUSEUM === / Academy Emblem / Seats / Seat Academy 3",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Seat Academy 3"
+  },
+  "Ety94xVbrkSjddvu9JaSTw": {
+   "name": "Thumb_sc7858615",
+   "path": "Video Thumbs / Thumb_sc7858615",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc7858615"
+  },
+  "34E4c1x8okmP9feiYyIL7A": {
+   "name": "Thumb_sc96937274",
+   "path": "Video Thumbs / Thumb_sc96937274",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc96937274"
+  },
+  "fVVt7RLgekaxKimm4urfUQ": {
+   "name": "Thumb_tN0SlYuvAts",
+   "path": "Video Thumbs / Thumb_tN0SlYuvAts",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_tN0SlYuvAts"
+  },
+  "EU-p67lsNUuyapx63svGeg": {
+   "name": "Thumb_YWslK7tMiMY",
+   "path": "Video Thumbs / Thumb_YWslK7tMiMY",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_YWslK7tMiMY"
+  },
+  "tK2RvOigZECZsAB5STuAhg": {
+   "name": "Thumb_tRDPF8AxczI",
+   "path": "Video Thumbs / Thumb_tRDPF8AxczI",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_tRDPF8AxczI"
+  },
+  "LYfLfxFKdE69jd1a_eWzXw": {
+   "name": "Thumb_sc400152486",
+   "path": "Video Thumbs / Thumb_sc400152486",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc400152486"
+  },
+  "-qUR4_xBAUiMDTUnmlUAMQ": {
+   "name": "Tile_16",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Tile_16"
+  },
+  "LPUvJPEFxE6buiK5GzOcDA": {
+   "name": "Thumb_sc812908288",
+   "path": "Video Thumbs / Thumb_sc812908288",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc812908288"
+  },
+  "sJlIUkCnQUOwls_ZNoNw5g": {
+   "name": "Thumb_55YCP4X6gGk",
+   "path": "Video Thumbs / Thumb_55YCP4X6gGk",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_55YCP4X6gGk"
+  },
+  "MzoKx6L4jki5OhrJokHsVw": {
+   "name": "Award_66",
+   "path": "Award Tiles / Award_66",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_66"
+  },
+  "lCcjfMxNbk-eOa5rV1L0TQ": {
+   "name": "Thumb_cmWcqXHzxJc",
+   "path": "Video Thumbs / Thumb_cmWcqXHzxJc",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_cmWcqXHzxJc"
+  },
+  "GslSukvW2U6o8Lo2xIFRkg": {
+   "name": "Label_Btn_Slot9",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Slot9"
+  },
+  "ACN_6PHxr0eSoVZOIRbnVw": {
+   "name": "Thumb_psWsAi4GMuE",
+   "path": "Video Thumbs / Thumb_psWsAi4GMuE",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_psWsAi4GMuE"
+  },
+  "AEs-gGKyxUyN1n9BfTNi0A": {
+   "name": "FloorLamp_Atrium_Earth_Lit",
+   "path": "SpawnPointWrapper / === NAVIGATION === / Elevator Call Stations / CallStation_Atrium / FloorLights / FloorLamp_Atrium_Earth_Lit",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "FloorLamp_Atrium_Earth_Lit"
+  },
+  "a2f8Xt-nJUS7KFXRBZNPWw": {
+   "name": "Thumb_sc7929155",
+   "path": "Video Thumbs / Thumb_sc7929155",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc7929155"
+  },
+  "Hh3vn2R8V0qb2Y5kRmH-ig": {
+   "name": "Thumb_K3tXxsJP5yY",
+   "path": "Video Thumbs / Thumb_K3tXxsJP5yY",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_K3tXxsJP5yY"
+  },
+  "7SDZLkVT-UKCfhaHsDCq7A": {
+   "name": "Thumb_W0qCkrCpb1w",
+   "path": "Video Thumbs / Thumb_W0qCkrCpb1w",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_W0qCkrCpb1w"
+  },
+  "7Lk5bEzJmE2UOVQTW_-fmQ": {
+   "name": "Btn_Call_Platforms_Lit",
+   "path": "SpawnPointWrapper / === NAVIGATION === / Elevator Call Stations / CallStation_Platforms / CallButton_Platforms / Btn_Call_Platforms_Lit",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Btn_Call_Platforms_Lit"
+  },
+  "VMgKx1YXg0eWeb7w6BKzQA": {
+   "name": "Thumb_1qze4DnZFU8",
+   "path": "Video Thumbs / Thumb_1qze4DnZFU8",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_1qze4DnZFU8"
+  },
+  "Xu0r-Cx4MUaT5vUMR1b-WQ": {
+   "name": "Thumb_sc125681533",
+   "path": "Video Thumbs / Thumb_sc125681533",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc125681533"
+  },
+  "aIfyNkdftEmbntBy8q23Gg": {
+   "name": "Btn_Call_Platforms",
+   "path": "SpawnPointWrapper / === NAVIGATION === / Elevator Call Stations / CallStation_Platforms / CallButton_Platforms / Btn_Call_Platforms",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Btn_Call_Platforms"
+  },
+  "io73Axro8UW4RwsxYNcbAw": {
+   "name": "Tile_11",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Tile_11"
+  },
+  "pRAg5hzNaE-JKCTeiVjwYQ": {
+   "name": "Thumb_FVfe_KO_8KA",
+   "path": "Video Thumbs / Thumb_FVfe_KO_8KA",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_FVfe_KO_8KA"
+  },
+  "JBfpwhV1jEmgoS7BQUErRg": {
+   "name": "Thumb_Mp5NKnKUx8s",
+   "path": "Video Thumbs / Thumb_Mp5NKnKUx8s",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_Mp5NKnKUx8s"
+  },
+  "1ES2X4W8QU2avk1OrUjTMQ": {
+   "name": "Thumb_w3N3hlsgsN8",
+   "path": "Video Thumbs / Thumb_w3N3hlsgsN8",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_w3N3hlsgsN8"
+  },
+  "rfuEYA4lA0C42TLfwtdFKg": {
+   "name": "Thumb_CUyX0cuO-6I",
+   "path": "Video Thumbs / Thumb_CUyX0cuO-6I",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_CUyX0cuO-6I"
+  },
+  "j5MYMOcQ4EGcbxjGKbYuhw": {
+   "name": "Thumb_sc1550825914",
+   "path": "Video Thumbs / Thumb_sc1550825914",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc1550825914"
+  },
+  "5rhQ9CW77E-oyzrmXRgyvw": {
+   "name": "Award_33",
+   "path": "Award Tiles / Award_33",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_33"
+  },
+  "eztkF2WcX06QdaniZ2QHCA": {
+   "name": "Thumb_3YIouuKr3-s",
+   "path": "Video Thumbs / Thumb_3YIouuKr3-s",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_3YIouuKr3-s"
+  },
+  "X8Ni5CnqNkCQif08wiQ33g": {
+   "name": "Label_Btn_Sub2",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Sub2"
+  },
+  "h8DAQ90GU0i8G7yacozB8A": {
+   "name": "Award_52",
+   "path": "Award Tiles / Award_52",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_52"
+  },
+  "HQNB94uBTECydida2369BA": {
+   "name": "Thumb_z-BDb8GgPfs",
+   "path": "Video Thumbs / Thumb_z-BDb8GgPfs",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_z-BDb8GgPfs"
+  },
+  "zB-djyMnJEa_ZFVpNXoxcQ": {
+   "name": "Award_35",
+   "path": "Award Tiles / Award_35",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_35"
+  },
+  "f90RsFlh1kGzaVL-NrBcpQ": {
+   "name": "Thumb_xcZZNFFFnQY",
+   "path": "Video Thumbs / Thumb_xcZZNFFFnQY",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_xcZZNFFFnQY"
+  },
+  "Taioo81tKUap3RlMOGOCeA": {
+   "name": "Thumb_Vc3172Y5QX4",
+   "path": "Video Thumbs / Thumb_Vc3172Y5QX4",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_Vc3172Y5QX4"
+  },
+  "BBOUsdnfRki0JwAnai6_cA": {
+   "name": "Award_17",
+   "path": "Award Tiles / Award_17",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_17"
+  },
+  "rQ4tVhg390OShHLQ_y_L9A": {
+   "name": "Thumb_sc469083873",
+   "path": "Video Thumbs / Thumb_sc469083873",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc469083873"
+  },
+  "E6DayscTiESoBVhQq_1aQw": {
+   "name": "ShaftGuard_SecretRoom",
+   "path": "SpawnPointWrapper / === NAVIGATION === / ShaftGuard_SecretRoom",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "ShaftGuard_SecretRoom"
+  },
+  "vNpEkDv3d0qqFn-Cl2KkQw": {
+   "name": "Thumb_6l9TKJ57Mlg",
+   "path": "Video Thumbs / Thumb_6l9TKJ57Mlg",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_6l9TKJ57Mlg"
+  },
+  "d4tLDhlu7kOkQQgjo_pPrw": {
+   "name": "Poly Trophy Body 01",
+   "path": "SpawnPointWrapper / === MUSEUM === / Poly Trophies / Poly Trophy Body 01",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Poly Trophy Body 01"
+  },
+  "QttcvD9N7k6OZzuF5GzDqQ": {
+   "name": "Thumb_ryeD9B38OGA",
+   "path": "Video Thumbs / Thumb_ryeD9B38OGA",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_ryeD9B38OGA"
+  },
+  "blL0To_4nkKKtCFVP9s3aQ": {
+   "name": "Thumb_sc1907253500",
+   "path": "Video Thumbs / Thumb_sc1907253500",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc1907253500"
+  },
+  "SUOhOSCkA0ebRwqPiuCnJA": {
+   "name": "Thumb_YHfClGVi4l0",
+   "path": "Video Thumbs / Thumb_YHfClGVi4l0",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_YHfClGVi4l0"
+  },
+  "xmq23A6dckaj1Vj5Dv9FMQ": {
+   "name": "Thumb_sc839349598",
+   "path": "Video Thumbs / Thumb_sc839349598",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc839349598"
+  },
+  "MOK31lts80eSmZDGpqD_pw": {
+   "name": "Thumb_wK-fA391ego",
+   "path": "Video Thumbs / Thumb_wK-fA391ego",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_wK-fA391ego"
+  },
+  "FdPYJZPtM0OHjGpqkSALyg": {
+   "name": "Award_50",
+   "path": "Award Tiles / Award_50",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_50"
+  },
+  "ORI8O-dekUCW4c6lh9kJGg": {
+   "name": "Thumb_sc54781987",
+   "path": "Video Thumbs / Thumb_sc54781987",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc54781987"
+  },
+  "BSeElczbt0ShfCi3ovBXMQ": {
+   "name": "Thumb_o72YufrEFhc",
+   "path": "Video Thumbs / Thumb_o72YufrEFhc",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_o72YufrEFhc"
+  },
+  "wLmyD4COYkCkzSX-AEQuHA": {
+   "name": "Thumb_sc278577468",
+   "path": "Video Thumbs / Thumb_sc278577468",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc278577468"
+  },
+  "m0vYSd_JXU6FlIHqaYGaHw": {
+   "name": "Thumb_p81XDezzdbc",
+   "path": "Video Thumbs / Thumb_p81XDezzdbc",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_p81XDezzdbc"
+  },
+  "WTJ86ZvTgkeMk_CFon7MEQ": {
+   "name": "Award_22",
+   "path": "Award Tiles / Award_22",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_22"
+  },
+  "bK7NILk-eU6gfp24FhN35A": {
+   "name": "Thumb_ad7RkhzVV1g",
+   "path": "Video Thumbs / Thumb_ad7RkhzVV1g",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_ad7RkhzVV1g"
+  },
+  "qjnS25ZWnU2gTN-JIymkaA": {
+   "name": "Thumb_VTiqnehl-GQ",
+   "path": "Video Thumbs / Thumb_VTiqnehl-GQ",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_VTiqnehl-GQ"
+  },
+  "2woFG6Bx2U-mKJL-xgLP_w": {
+   "name": "Stop_Earth",
+   "path": "SpawnPointWrapper / === NAVIGATION === / Elevator Stops / Stop_Earth",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Stop_Earth"
+  },
+  "tDjWogi6n022Tqbeyec0Kw": {
+   "name": "Thumb_LonTCvoew4s",
+   "path": "Video Thumbs / Thumb_LonTCvoew4s",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_LonTCvoew4s"
+  },
+  "DylV782EBk60HLmj5KHgmQ": {
+   "name": "Thumb_sc16897591",
+   "path": "Video Thumbs / Thumb_sc16897591",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc16897591"
+  },
+  "eqtYhBE3BkKENBHoTGWZGA": {
+   "name": "Couch 1 Seat 2",
+   "path": "SpawnPointWrapper / Hidden Room Couch Seats / Couch 1 Seat 2",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Couch 1 Seat 2"
+  },
+  "dMuWnN121U-sr9NPIEgZuA": {
+   "name": "Thumb_ruZZWZq3B44",
+   "path": "Video Thumbs / Thumb_ruZZWZq3B44",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_ruZZWZq3B44"
+  },
+  "NK8Kpq8ZO0Gos2CV-kTYtA": {
+   "name": "Thumb_nDv70RQc01U",
+   "path": "Video Thumbs / Thumb_nDv70RQc01U",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_nDv70RQc01U"
+  },
+  "D59oM8u6rECilLJI_QGRYA": {
+   "name": "Screen_NowPlaying",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Screen_NowPlaying"
+  },
+  "WBpMHfXF0k2W8BmVzUmJ_Q": {
+   "name": "Thumb_aU9pySNLP5U",
+   "path": "Video Thumbs / Thumb_aU9pySNLP5U",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_aU9pySNLP5U"
+  },
+  "jpm5ZZ77W0ebrEcRhn97eQ": {
+   "name": "FloorLamp_SecretRoom_SecretRoom_Lit",
+   "path": "SpawnPointWrapper / === NAVIGATION === / Elevator Call Stations / CallStation_SecretRoom / FloorLights / FloorLamp_SecretRoom_SecretRoom_Lit",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "FloorLamp_SecretRoom_SecretRoom_Lit"
+  },
+  "O1CWd8LHSkefzcwEwnpvMA": {
+   "name": "Thumb_sc7929231",
+   "path": "Video Thumbs / Thumb_sc7929231",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc7929231"
+  },
+  "LGM-aeAUa0GBNYc_BJPzmw": {
+   "name": "Thumb_5IXaJNWrri8",
+   "path": "Video Thumbs / Thumb_5IXaJNWrri8",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_5IXaJNWrri8"
+  },
+  "aF9Vb8L3aEO_5CHuKHeO7Q": {
+   "name": "Thumb_2SUQ7jgVmm8",
+   "path": "Video Thumbs / Thumb_2SUQ7jgVmm8",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_2SUQ7jgVmm8"
+  },
+  "61smyUItJEWjnmwypEKuYA": {
+   "name": "Thumb_MjAq7EA6o0g",
+   "path": "Video Thumbs / Thumb_MjAq7EA6o0g",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_MjAq7EA6o0g"
+  },
+  "FX-8v8iU8k6Josv8XvfpdQ": {
+   "name": "Thumb_vWDzy-qIUWk",
+   "path": "Video Thumbs / Thumb_vWDzy-qIUWk",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_vWDzy-qIUWk"
+  },
+  "xSe7pshCNE2UQi0WWv509w": {
+   "name": "Award_47",
+   "path": "Award Tiles / Award_47",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_47"
+  },
+  "mmXQa7u9xki3idED_ARd4g": {
+   "name": "Label_Btn_Slot10",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Slot10"
+  },
+  "ElwFXV1gq0qKZ1eHC4MH0w": {
+   "name": "Label_Btn_Slot18",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Slot18"
+  },
+  "BqSUCYkugEq2vyUHQes0Zg": {
+   "name": "Thumb_sc7929132",
+   "path": "Video Thumbs / Thumb_sc7929132",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc7929132"
+  },
+  "zhYx_OHl4UWf_NVVKp4wXQ": {
+   "name": "Thumb_et3kIdUQajk",
+   "path": "Video Thumbs / Thumb_et3kIdUQajk",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_et3kIdUQajk"
+  },
+  "HJBOck8ThkyxqHZigOY_uw": {
+   "name": "Award_30",
+   "path": "Award Tiles / Award_30",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_30"
+  },
+  "jCAMe-PpwEebz-uHIytS2w": {
+   "name": "Thumb_uL-dipoC49o",
+   "path": "Video Thumbs / Thumb_uL-dipoC49o",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_uL-dipoC49o"
+  },
+  "cdJb33ytckG2zdyhUMeoew": {
+   "name": "Award_03",
+   "path": "Award Tiles / Award_03",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_03"
+  },
+  "epxa6zikRE-xnTttxQRn4A": {
+   "name": "Award_44",
+   "path": "Award Tiles / Award_44",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_44"
+  },
+  "e95HduohJ0CtGIGjbL_5-w": {
+   "name": "Poly Trophy Body 06",
+   "path": "SpawnPointWrapper / === MUSEUM === / Poly Trophies / Poly Trophy Body 06",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Poly Trophy Body 06"
+  },
+  "KSeHJaAT9U6oJFF_PnP_Kg": {
+   "name": "Label_Btn_Slot5",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Slot5"
+  },
+  "Zgyz21TPT0KVyZu7ZBwccA": {
+   "name": "Thumb_sc865229308",
+   "path": "Video Thumbs / Thumb_sc865229308",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc865229308"
+  },
+  "2f1lwlZruEaJONUkcbh-3g": {
+   "name": "Thumb_5jh8vLLHUz0",
+   "path": "Video Thumbs / Thumb_5jh8vLLHUz0",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_5jh8vLLHUz0"
+  },
+  "4FtapI0geE65WvKNTt8Kjw": {
+   "name": "Tile_9",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Tile_9"
+  },
+  "dbb85c657b7e49f8be572e": {
+   "name": "Btn_VolDown",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Btn_VolDown"
+  },
+  "WNGd5Qb4Y0OE0_Q0hv4MEQ": {
+   "name": "Thumb_tRe2aONIWQw",
+   "path": "Video Thumbs / Thumb_tRe2aONIWQw",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_tRe2aONIWQw"
+  },
+  "9zivAszE8EeafOx2ISvOjQ": {
+   "name": "Poly Trophy Home 01",
+   "path": "SpawnPointWrapper / === MUSEUM === / Poly Trophies / Poly Trophy Home 01",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Poly Trophy Home 01"
+  },
+  "pEoBHmfdl0S-GNcDtoGW4Q": {
+   "name": "Thumb_sc553708782",
+   "path": "Video Thumbs / Thumb_sc553708782",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc553708782"
+  },
+  "ep44Vc0cCUWq_L-_jXd9UQ": {
+   "name": "Award_29",
+   "path": "Award Tiles / Award_29",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_29"
+  },
+  "qybDW-ZqkE2aln4kyHOUZw": {
+   "name": "Label_Btn_Menu3",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Menu3"
+  },
+  "rzzhGOOVcUG9hy874zjwpg": {
+   "name": "Poly Trophy Home 10",
+   "path": "SpawnPointWrapper / === MUSEUM === / Poly Trophies / Poly Trophy Home 10",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Poly Trophy Home 10"
+  },
+  "Ql7nK8LOlkWzpp_vuu8jFA": {
+   "name": "Thumb_sc336622015",
+   "path": "Video Thumbs / Thumb_sc336622015",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc336622015"
+  },
+  "x9y8tAHkfUCwYwf0SfBUkg": {
+   "name": "Couch 2 Seat 5",
+   "path": "SpawnPointWrapper / Hidden Room Couch Seats / Couch 2 Seat 5",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Couch 2 Seat 5"
+  },
+  "tozL_aMqlE24AfUYS_jppQ": {
+   "name": "Thumb_XaKxCzyAXPQ",
+   "path": "Video Thumbs / Thumb_XaKxCzyAXPQ",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_XaKxCzyAXPQ"
+  },
+  "c1Ub1aSm6kufOPY8nTXH-Q": {
+   "name": "Thumb_sc1238337577",
+   "path": "Video Thumbs / Thumb_sc1238337577",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc1238337577"
+  },
+  "pVKqNoYQnUilMhsl1fFVNg": {
+   "name": "Thumb_CcDQyIoEUD0",
+   "path": "Video Thumbs / Thumb_CcDQyIoEUD0",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_CcDQyIoEUD0"
+  },
+  "HQyGNaHSukWHms2LoTd0wQ": {
+   "name": "Thumb_1V0pEX3THFA",
+   "path": "Video Thumbs / Thumb_1V0pEX3THFA",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_1V0pEX3THFA"
+  },
+  "gEri55y6nEq7nm_L1wRt9g": {
+   "name": "Thumb_Y60ddQJe4Qg",
+   "path": "Video Thumbs / Thumb_Y60ddQJe4Qg",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_Y60ddQJe4Qg"
+  },
+  "49GysXiOO0qNuQ6kj8SpUQ": {
+   "name": "Thumb_4i3oBy8gP7U",
+   "path": "Video Thumbs / Thumb_4i3oBy8gP7U",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_4i3oBy8gP7U"
+  },
+  "UHXZaaRM-068R3oXIVm4dg": {
+   "name": "Thumb_sc54664894",
+   "path": "Video Thumbs / Thumb_sc54664894",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc54664894"
+  },
+  "zUL4deBh00aXIV26qibAZQ": {
+   "name": "Thumb_Haz51a0gGfs",
+   "path": "Video Thumbs / Thumb_Haz51a0gGfs",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_Haz51a0gGfs"
+  },
+  "nwTIELGmkE6ll1ijg7_6TQ": {
+   "name": "Btn_Call_Atrium_Lit",
+   "path": "SpawnPointWrapper / === NAVIGATION === / Elevator Call Stations / CallStation_Atrium / CallButton_Atrium / Btn_Call_Atrium_Lit",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Btn_Call_Atrium_Lit"
+  },
+  "2sE6FWaHAkOhqzXBonYYFQ": {
+   "name": "FloorLamp_SecretRoom_Platforms_Lit",
+   "path": "SpawnPointWrapper / === NAVIGATION === / Elevator Call Stations / CallStation_SecretRoom / FloorLights / FloorLamp_SecretRoom_Platforms_Lit",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "FloorLamp_SecretRoom_Platforms_Lit"
+  },
+  "Qvt9tRm0WUapkueub2lYwA": {
+   "name": "FloorLamp_Platforms_Platforms_Lit",
+   "path": "SpawnPointWrapper / === NAVIGATION === / Elevator Call Stations / CallStation_Platforms / FloorLights / FloorLamp_Platforms_Platforms_Lit",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "FloorLamp_Platforms_Platforms_Lit"
+  },
+  "1dan3A2IA0a4FVRQySeVZQ": {
+   "name": "SecretBtn_Events_Lit",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "SecretBtn_Events_Lit"
+  },
+  "Fd2VlH_ts0mh1z4-C8BhzA": {
+   "name": "Thumb_Vm_fLBOcVI0",
+   "path": "Video Thumbs / Thumb_Vm_fLBOcVI0",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_Vm_fLBOcVI0"
+  },
+  "XouVz06L6USCj_ZCDgkeQA": {
+   "name": "Thumb__TCHSc5N_4E",
+   "path": "Video Thumbs / Thumb__TCHSc5N_4E",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb__TCHSc5N_4E"
+  },
+  "a3Np9eGBtkyztBQnDyeS2Q": {
+   "name": "Thumb_57SMQN4g27E",
+   "path": "Video Thumbs / Thumb_57SMQN4g27E",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_57SMQN4g27E"
+  },
+  "yYRX-nBjHki_dm7BJpHsDw": {
+   "name": "Label_Btn_Slot6",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Slot6"
+  },
+  "GiQ7vUHGH0WNIhtjJIxi4g": {
+   "name": "ShaftGuard_Platforms",
+   "path": "SpawnPointWrapper / === NAVIGATION === / ShaftGuard_Platforms",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "ShaftGuard_Platforms"
+  },
+  "JAXYC24Tn0KmwWXgpdvg0A": {
+   "name": "Thumb_3YVBoZv7kdw",
+   "path": "Video Thumbs / Thumb_3YVBoZv7kdw",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_3YVBoZv7kdw"
+  },
+  "3wqfgCnTh0exiLNugySjfQ": {
+   "name": "Label_Btn_Sub7",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Sub7"
+  },
+  "1QWDRERsWUqdpkoTlDa1YA": {
+   "name": "Thumb_1Lxri-FHvHE",
+   "path": "Video Thumbs / Thumb_1Lxri-FHvHE",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_1Lxri-FHvHE"
+  },
+  "lc0TmO-LUkiIaHngKVhBVA": {
+   "name": "Seat Academy 2",
+   "path": "SpawnPointWrapper / === MUSEUM === / Academy Emblem / Seats / Seat Academy 2",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Seat Academy 2"
+  },
+  "xIdn9runo0uU7QrP0GZ4oA": {
+   "name": "Thumb_4XsWtmX-XRk",
+   "path": "Video Thumbs / Thumb_4XsWtmX-XRk",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_4XsWtmX-XRk"
+  },
+  "qBaOK89n002lV5_bfEK6Fw": {
+   "name": "Tile_12",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Tile_12"
+  },
+  "nYPdL0vbFkm3AINu-y0F2Q": {
+   "name": "Couch 1 Seat 8",
+   "path": "SpawnPointWrapper / Hidden Room Couch Seats / Couch 1 Seat 8",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Couch 1 Seat 8"
+  },
+  "gefuJn9ZikqkK19nRlhuQA": {
+   "name": "Thumb_PY3xo0WLqCA",
+   "path": "Video Thumbs / Thumb_PY3xo0WLqCA",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_PY3xo0WLqCA"
+  },
+  "LA7QatYnJ0GrcfUPxz6FXQ": {
+   "name": "Poly Trophy Home 09",
+   "path": "SpawnPointWrapper / === MUSEUM === / Poly Trophies / Poly Trophy Home 09",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Poly Trophy Home 09"
+  },
+  "PH_8q1Q670iCHdqGH4W65A": {
+   "name": "Mini Monolith 2022 Home",
+   "path": "SpawnPointWrapper / === MUSEUM === / Pad 2 Summit Table / Mini Monolith 2022 Home",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Mini Monolith 2022 Home"
+  },
+  "JyXE0RQ4UU-c3OBDdEVcUQ": {
+   "name": "Thumb_RMdIF10DiFs",
+   "path": "Video Thumbs / Thumb_RMdIF10DiFs",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_RMdIF10DiFs"
+  },
+  "DcER68poC06jl8yINYifAQ": {
+   "name": "Couch 1 Seat 1",
+   "path": "SpawnPointWrapper / Hidden Room Couch Seats / Couch 1 Seat 1",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Couch 1 Seat 1"
+  },
+  "F1TSaDWaCkurvu5Tl_oBrw": {
+   "name": "Award_67",
+   "path": "Award Tiles / Award_67",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_67"
+  },
+  "n7FQaZlOtkeZy-1L2o2NGQ": {
+   "name": "Seat Academy 4",
+   "path": "SpawnPointWrapper / === MUSEUM === / Academy Emblem / Seats / Seat Academy 4",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Seat Academy 4"
+  },
+  "LYKLRo8YXU6dgOPSkOa3_w": {
+   "name": "Thumb_ZO5icwASgJA",
+   "path": "Video Thumbs / Thumb_ZO5icwASgJA",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_ZO5icwASgJA"
+  },
+  "dXYlzc20XkOEWsFlWtFzOw": {
+   "name": "FloorLamp_Earth_Platforms_Lit",
+   "path": "SpawnPointWrapper / === NAVIGATION === / Elevator Call Stations / CallStation_Earth / FloorLights / FloorLamp_Earth_Platforms_Lit",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "FloorLamp_Earth_Platforms_Lit"
+  },
+  "_EzWSSFcAUapUWZGSLHbPg": {
+   "name": "Thumb_sc602111556",
+   "path": "Video Thumbs / Thumb_sc602111556",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc602111556"
+  },
+  "XrEDswZdMk-wbyr7lGRiPw": {
+   "name": "Thumb_sc7922340",
+   "path": "Video Thumbs / Thumb_sc7922340",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc7922340"
+  },
+  "pi1nSngP3km_WvsvUqFfDw": {
+   "name": "Thumb_Atsu-wUceBM",
+   "path": "Video Thumbs / Thumb_Atsu-wUceBM",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_Atsu-wUceBM"
+  },
+  "bWgKGC0bHkGChj6pPGTbgQ": {
+   "name": "Tile_4",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Tile_4"
+  },
+  "0XblYUEHdUehsnJoBUKEFw": {
+   "name": "Thumb_sc205214266",
+   "path": "Video Thumbs / Thumb_sc205214266",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc205214266"
+  },
+  "bN65BDaBcEyVDI7Q-ODG3A": {
+   "name": "Thumb_rvvwQwhNu1U",
+   "path": "Video Thumbs / Thumb_rvvwQwhNu1U",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_rvvwQwhNu1U"
+  },
+  "aIsmIuLbGEq4h2thEzJNJg": {
+   "name": "Couch 1 Seat 10",
+   "path": "SpawnPointWrapper / Hidden Room Couch Seats / Couch 1 Seat 10",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Couch 1 Seat 10"
+  },
+  "3-l5AbM880O1hUlRgM_RIQ": {
+   "name": "Immersive X",
+   "path": "SpawnPointWrapper / === EVENTS === / Immersive X",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Immersive X"
+  },
+  "2uGMvWadQUOMnwsMV64vgw": {
+   "name": "Thumb_UAgs2o4FowM",
+   "path": "Video Thumbs / Thumb_UAgs2o4FowM",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_UAgs2o4FowM"
+  },
+  "zhjNVRDGhE-bF7tJhvg_YA": {
+   "name": "Thumb_CYW8Avx48MA",
+   "path": "Video Thumbs / Thumb_CYW8Avx48MA",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_CYW8Avx48MA"
+  },
+  "w_W-d-PDBE2ODUtrCrxcdg": {
+   "name": "Thumb_sc72589233",
+   "path": "Video Thumbs / Thumb_sc72589233",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc72589233"
+  },
+  "AVB5kLWaHU2zMdHrg_j4vQ": {
+   "name": "Thumb_sc208223032",
+   "path": "Video Thumbs / Thumb_sc208223032",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc208223032"
+  },
+  "XmEI0Apthku9jJnhxSS7rA": {
+   "name": "Thumb_b1lYVr9pE0I",
+   "path": "Video Thumbs / Thumb_b1lYVr9pE0I",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_b1lYVr9pE0I"
+  },
+  "RTYQ6ZvL1ESRZv-ydHwRGA": {
+   "name": "Thumb_sc2158191576",
+   "path": "Video Thumbs / Thumb_sc2158191576",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc2158191576"
+  },
+  "IFbHoW-HyUGxWcpMwzq1RA": {
+   "name": "Thumb_sc169073073",
+   "path": "Video Thumbs / Thumb_sc169073073",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc169073073"
+  },
+  "1ew3yVJ7ekiFC89dWmDBhg": {
+   "name": "Thumb_sc7929129",
+   "path": "Video Thumbs / Thumb_sc7929129",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc7929129"
+  },
+  "wQeapGrDdUiGpZcNeoIKEA": {
+   "name": "Thumb_1y2PoQVX1NE",
+   "path": "Video Thumbs / Thumb_1y2PoQVX1NE",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_1y2PoQVX1NE"
+  },
+  "Qk3aFcM9LEO7GhXvrLYAYQ": {
+   "name": "Thumb_jk5K-X4Kw70",
+   "path": "Video Thumbs / Thumb_jk5K-X4Kw70",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_jk5K-X4Kw70"
+  },
+  "Vv6sI3hC3kuK-UDao79xBg": {
+   "name": "Couch 2 Seat 12",
+   "path": "SpawnPointWrapper / Hidden Room Couch Seats / Couch 2 Seat 12",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Couch 2 Seat 12"
+  },
+  "xwKyHv0Ir0S1uAw5ltgoEg": {
+   "name": "Thumb_nvQbnqJa6QI",
+   "path": "Video Thumbs / Thumb_nvQbnqJa6QI",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_nvQbnqJa6QI"
+  },
+  "0iHbJdhejEC9Fq2QOzbOIQ": {
+   "name": "Thumb_sc1298154205",
+   "path": "Video Thumbs / Thumb_sc1298154205",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc1298154205"
+  },
+  "_eRBtHMFnEOwDcBi1DZMFw": {
+   "name": "Thumb_ZALU1orRd7Y",
+   "path": "Video Thumbs / Thumb_ZALU1orRd7Y",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_ZALU1orRd7Y"
+  },
+  "6WtOwbejrkOhPvLwwWWuRQ": {
+   "name": "Thumb_PX6u3ksu9o4",
+   "path": "Video Thumbs / Thumb_PX6u3ksu9o4",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_PX6u3ksu9o4"
+  },
+  "1ABueeZgTUCLbnoi7aSQNA": {
+   "name": "Thumb_tAHJuCtrRDc",
+   "path": "Video Thumbs / Thumb_tAHJuCtrRDc",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_tAHJuCtrRDc"
+  },
+  "xJcmUMpu9Eql7c1zPmCWoA": {
+   "name": "Thumb_sc7929123",
+   "path": "Video Thumbs / Thumb_sc7929123",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc7929123"
+  },
+  "HH5c3bksbEerx1UqUgb84w": {
+   "name": "Mini Monolith 2022",
+   "path": "SpawnPointWrapper / === MUSEUM === / Pad 2 Summit Table / Mini Monolith 2022",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Mini Monolith 2022"
+  },
+  "7o-pNh49Kka_8EzHLErzLA": {
+   "name": "FloorLamp_Earth_SecretRoom_Lit",
+   "path": "SpawnPointWrapper / === NAVIGATION === / Elevator Call Stations / CallStation_Earth / FloorLights / FloorLamp_Earth_SecretRoom_Lit",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "FloorLamp_Earth_SecretRoom_Lit"
+  },
+  "h365PJ091E-cfisn1Fxf3g": {
+   "name": "Thumb_c9yaW2cNtAw",
+   "path": "Video Thumbs / Thumb_c9yaW2cNtAw",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_c9yaW2cNtAw"
+  },
+  "6x4140sr3UeR1nUyabwAmg": {
+   "name": "Thumb_sc7929269",
+   "path": "Video Thumbs / Thumb_sc7929269",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc7929269"
+  },
+  "tjMW6H03YEeVrSeTEn1-FQ": {
+   "name": "Poly Trophy Home 08",
+   "path": "SpawnPointWrapper / === MUSEUM === / Poly Trophies / Poly Trophy Home 08",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Poly Trophy Home 08"
+  },
+  "PJnTu0MOVEWEaL9bUYPNEg": {
+   "name": "Thumb_sc601529910",
+   "path": "Video Thumbs / Thumb_sc601529910",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc601529910"
+  },
+  "1qi9Fn6h0EKdW0WrtjGUUQ": {
+   "name": "Label_Btn_Menu1",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Menu1"
+  },
+  "vzyl1gFTCE6sViY4Oume6g": {
+   "name": "Label_Btn_Prev",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Prev"
+  },
+  "FjxXVnrm2k-qUogUqu0iKw": {
+   "name": "Tile_17",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Tile_17"
+  },
+  "Fts3auo-kkuoSlsmhM6jDQ": {
+   "name": "Label_Btn_Menu6",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Menu6"
+  },
+  "4PthJhM-MUeb9jvWmaMkTw": {
+   "name": "Thumb_tkfDUpNgV04",
+   "path": "Video Thumbs / Thumb_tkfDUpNgV04",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_tkfDUpNgV04"
+  },
+  "Y2KBBlcfREKvg2VDRS8Fsw": {
+   "name": "Thumb_D1ySqciy5Kw",
+   "path": "Video Thumbs / Thumb_D1ySqciy5Kw",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_D1ySqciy5Kw"
+  },
+  "Y58jpvFwxEmzAclKOOekZQ": {
+   "name": "Thumb_tLcnCotmLOM",
+   "path": "Video Thumbs / Thumb_tLcnCotmLOM",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_tLcnCotmLOM"
+  },
+  "xBoc0R5Vt0qaz-heAYAB6g": {
+   "name": "Tile_7",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Tile_7"
+  },
+  "lIxNYxrW9EO7N_7GyzWdtA": {
+   "name": "Award_06",
+   "path": "Award Tiles / Award_06",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_06"
+  },
+  "hJEgGkR74Ee5QpMpTUO0hA": {
+   "name": "Award_70",
+   "path": "Award Tiles / Award_70",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_70"
+  },
+  "BMeMitz7U0eNM2enLv2C0g": {
+   "name": "Award_11",
+   "path": "Award Tiles / Award_11",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_11"
+  },
+  "IvE6axLk-0ak-RGYfTZbJA": {
+   "name": "Couch 2 Seat 4",
+   "path": "SpawnPointWrapper / Hidden Room Couch Seats / Couch 2 Seat 4",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Couch 2 Seat 4"
+  },
+  "wUVDDTcL9U-l4WD8-b1R1Q": {
+   "name": "Thumb_Nw4NiQO4JBQ",
+   "path": "Video Thumbs / Thumb_Nw4NiQO4JBQ",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_Nw4NiQO4JBQ"
+  },
+  "c2jyJR5bNUasVs0UfqIVNw": {
+   "name": "Thumb_jw0j2fpXBh8",
+   "path": "Video Thumbs / Thumb_jw0j2fpXBh8",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_jw0j2fpXBh8"
+  },
+  "Em0y1XpypESGh20cg5xV3A": {
+   "name": "Label_Btn_Mute",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Mute"
+  },
+  "isubTF5WZki1ekvn7QPWug": {
+   "name": "Thumb_sc7860496",
+   "path": "Video Thumbs / Thumb_sc7860496",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc7860496"
+  },
+  "tEV24Eu5J0uuD4fszwlx_Q": {
+   "name": "Award_16",
+   "path": "Award Tiles / Award_16",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Award_16"
+  },
+  "ifaN1cMhQkmXXGVnfDUG6w": {
+   "name": "Poly Trophy Body 09",
+   "path": "SpawnPointWrapper / === MUSEUM === / Poly Trophies / Poly Trophy Body 09",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Poly Trophy Body 09"
+  },
+  "-_h1iBBoPkqWTCChNxiQVQ": {
+   "name": "Thumb_sc647820492",
+   "path": "Video Thumbs / Thumb_sc647820492",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc647820492"
+  },
+  "J1s4amJbrkSiy7lgLqSwOw": {
+   "name": "Label_Btn_Slot8",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Slot8"
+  },
+  "GF1dLxuQc0esG4WDd8CopQ": {
+   "name": "Thumb_sc7929147",
+   "path": "Video Thumbs / Thumb_sc7929147",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc7929147"
+  },
+  "1xCmHklXpEOALk4oZxbKbA": {
+   "name": "Thumb_kHDw1xOpTZY",
+   "path": "Video Thumbs / Thumb_kHDw1xOpTZY",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_kHDw1xOpTZY"
+  },
+  "O1OqXu4stU-dGcn9x3hsfw": {
+   "name": "Thumb_OrNiB6Oec38",
+   "path": "Video Thumbs / Thumb_OrNiB6Oec38",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_OrNiB6Oec38"
+  },
+  "Hjftl3Mxv0ilPnmlHrmySQ": {
+   "name": "Thumb_2fHjBnNR5a8",
+   "path": "Video Thumbs / Thumb_2fHjBnNR5a8",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_2fHjBnNR5a8"
+  },
+  "-e41ZiTmdUy2ktCp0gQExw": {
+   "name": "Thumb_OJnySgXn1-8",
+   "path": "Video Thumbs / Thumb_OJnySgXn1-8",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_OJnySgXn1-8"
+  },
+  "I74KmAvioU6o6cZN2tFayQ": {
+   "name": "Thumb_GsT2utHv3Tc",
+   "path": "Video Thumbs / Thumb_GsT2utHv3Tc",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_GsT2utHv3Tc"
+  },
+  "c5MNYKt9dkCPL0KOY5ghLQ": {
+   "name": "Thumb_J2Cm5Nms9H0",
+   "path": "Video Thumbs / Thumb_J2Cm5Nms9H0",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_J2Cm5Nms9H0"
+  },
+  "v-0IjtiTKU2g3OHjicBC4w": {
+   "name": "Thumb_sc7860498",
+   "path": "Video Thumbs / Thumb_sc7860498",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Thumb_sc7860498"
+  },
+  "hLtnq6nA0U6tn3fPuNzYXg": {
+   "name": "Label_Btn_Slot21",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Label_Btn_Slot21"
+  },
+  "TW28icbrWkmyk1QKGn3djw": {
+   "name": "Ship Axis",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Ship Axis"
+  },
+  "yvuQZ8nMxUedDwyPMUT5Iw": {
+   "name": "Loveseat R1 R3",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R1 R3 (2)"
+  },
+  "adzAUzxPTkaz_UfosnleCA": {
+   "name": "Loveseat R1 R3",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R1 R3"
+  },
+  "6TirzMGoGkyY6DT7z94hQg": {
+   "name": "Loveseat R1 L4",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R1 L4"
+  },
+  "ToGzJu_T1kqPAWP9LE-BXg": {
+   "name": "Loveseat R1 L4",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R1 L4 (2)"
+  },
+  "MLx4I1ZhyUiISbqGMJTHWQ": {
+   "name": "Stage Seat 4",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Stage Seat 4"
+  },
+  "sUBmyPeh10KyX65XYnivCw": {
+   "name": "Loveseat R2 L2",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R2 L2 (2)"
+  },
+  "SHXukueMukeT2nmwBHjWgg": {
+   "name": "Loveseat R2 L2",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R2 L2"
+  },
+  "T7AGzjph5U6IBN0HUY452w": {
+   "name": "ElevatorCar",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "ElevatorCar (12)"
+  },
+  "URPPIOFOnki5ynBeStusgg": {
+   "name": "ElevatorCar",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "ElevatorCar (14)"
+  },
+  "AlJs4Mm0f0OSxlPOGy3v8w": {
+   "name": "ElevatorCar",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "ElevatorCar (7)"
+  },
+  "jLObggzDkEiIgbhWF0rAww": {
+   "name": "ElevatorCar",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "ElevatorCar (17)"
+  },
+  "Q490_82kXUGFduUMCaxyEQ": {
+   "name": "ElevatorCar",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "ElevatorCar (10)"
+  },
+  "mOjrg6-ODUaKzD1TE2tRdA": {
+   "name": "ElevatorCar",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "ElevatorCar (21)"
+  },
+  "J2CWHHz1-EK7BGnNEdqlIg": {
+   "name": "ElevatorCar",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "ElevatorCar (9)"
+  },
+  "tG2Hil52AkWBqT23pR5K1Q": {
+   "name": "ElevatorCar",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "ElevatorCar (22)"
+  },
+  "UzzJV_LmCUeHX5yXT7ZQdw": {
+   "name": "ElevatorCar",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "ElevatorCar (15)"
+  },
+  "eKsMPd_LDUmkinyNhuUYdA": {
+   "name": "ElevatorCar",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "ElevatorCar (16)"
+  },
+  "jcPRw4BgMkCNA_7GQFWVJQ": {
+   "name": "ElevatorCar",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "ElevatorCar (18)"
+  },
+  "kUvzitG-6kKbwUUz7IN13Q": {
+   "name": "ElevatorCar",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "ElevatorCar (19)"
+  },
+  "l9F1gf9940SG5ziyrJpRNQ": {
+   "name": "ElevatorCar",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "ElevatorCar (20)"
+  },
+  "3q37PKBVdk6RdQ2E4xvn4Q": {
+   "name": "ElevatorCar",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "ElevatorCar (4)"
+  },
+  "3_muivZ_L06RBUf6A6Muow": {
+   "name": "ElevatorCar",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "ElevatorCar (3)"
+  },
+  "y2-Q7I94wEeeJsfCJrFu_w": {
+   "name": "ElevatorCar",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "ElevatorCar (24)"
+  },
+  "SWw0u1VPY02cAvOuWiDLdQ": {
+   "name": "ElevatorCar",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "ElevatorCar (11)"
+  },
+  "2kqooQnD6Ui2CgBSTa7TdQ": {
+   "name": "ElevatorCar",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "ElevatorCar (2)"
+  },
+  "U2EXx8DfMUCBoAYrXxTTTw": {
+   "name": "ElevatorCar",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "ElevatorCar (13)"
+  },
+  "4f2jZmg8SESuZtUnErVnOw": {
+   "name": "ElevatorCar",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "ElevatorCar (5)"
+  },
+  "7VUEaoymhES-1gPfTiHT5A": {
+   "name": "ElevatorCar",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "ElevatorCar (6)"
+  },
+  "-EAHSM_c-0q69S1vvVJaCQ": {
+   "name": "ElevatorCar",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "ElevatorCar"
+  },
+  "BpE9UHS3LkOg2x2lyGC3dQ": {
+   "name": "ElevatorCar",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "ElevatorCar (8)"
+  },
+  "_6O1uTwUZEeNA2P4jAdQJQ": {
+   "name": "Stage Seat 5",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Stage Seat 5"
+  },
+  "FeSBxxFZQU-ShXdKn4S4dA": {
+   "name": "Loveseat R4 L2",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R4 L2 (2)"
+  },
+  "Db0CgoMmKE6ZSOusyu6dSg": {
+   "name": "Loveseat R4 L2",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R4 L2"
+  },
+  "EQG6P_ej9USfOGgRvQpxYg": {
+   "name": "Loveseat R1 R2",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R1 R2"
+  },
+  "esefJMPOFE-LZnvDBKEbNA": {
+   "name": "Loveseat R1 R2",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R1 R2 (2)"
+  },
+  "jpr_TyyLIEyIntwhXVRDFA": {
+   "name": "Summit Chair 5",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Summit Chair 5"
+  },
+  "CZaqR0ATukKZcnS6DL7M1w": {
+   "name": "Loveseat R3 R3",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R3 R3"
+  },
+  "RnTpUY4atEuJdahEYiGQyg": {
+   "name": "Loveseat R3 R3",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R3 R3 (2)"
+  },
+  "DK3s0RYwI0StiOi4tciQgA": {
+   "name": "Loveseat R4 L4",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R4 L4"
+  },
+  "ZsPrT9JGukubE2QZL0D6mQ": {
+   "name": "Loveseat R4 L4",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R4 L4 (2)"
+  },
+  "5ZUnldwCj0KLfbjoCHhQHA": {
+   "name": "Loveseat R2 R3",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R2 R3"
+  },
+  "pNiSYwr1TEOeYONYZEmtKw": {
+   "name": "Loveseat R2 R3",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R2 R3 (2)"
+  },
+  "YLihetdp_kSQitn8E6U4yQ": {
+   "name": "Stage Seat 2",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Stage Seat 2"
+  },
+  "rblgW5cTWUubFWRgV6-WOw": {
+   "name": "Loveseat R2 R4",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R2 R4 (2)"
+  },
+  "4C2TgLxbjEi0d1DMF339Lg": {
+   "name": "Loveseat R2 R4",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R2 R4"
+  },
+  "LND8CwjktUq7Pf-Yx5DQNw": {
+   "name": "Summit Chair 1",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Summit Chair 1"
+  },
+  "NZLmIYb0uk65e0MWYgVZog": {
+   "name": "Loveseat R4 R4",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R4 R4 (2)"
+  },
+  "6epAKyanjE6rIIL9Ttcaig": {
+   "name": "Loveseat R4 R4",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R4 R4"
+  },
+  "Et5x0idUnkGDP0FWpcc-Nw": {
+   "name": "Loveseat R3 L4",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R3 L4"
+  },
+  "ckmMHwU4v0-Mm3PZqpY0tg": {
+   "name": "Loveseat R3 L4",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R3 L4 (2)"
+  },
+  "_D2eSMKKSU6FEmBvxn04dg": {
+   "name": "Loveseat R2 R2",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R2 R2"
+  },
+  "dLn_hOF6sUCnj-EBV6A0Ew": {
+   "name": "Loveseat R2 R2",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R2 R2 (2)"
+  },
+  "JJzRzQzkHUSa4g2n2P3U3g": {
+   "name": "Loveseat R4 R3",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R4 R3 (2)"
+  },
+  "CFuUQ9wSkEKEg0WTQOmMrQ": {
+   "name": "Loveseat R4 R3",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R4 R3"
+  },
+  "v9b4afApR0izyIDqoJ1UqA": {
+   "name": "Summit Chair 4",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Summit Chair 4"
+  },
+  "4jKHGld94E6v_rLQDUaRCw": {
+   "name": "Loveseat R1 L2",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R1 L2"
+  },
+  "bBxdbSclGUuUrKEj_wgp7g": {
+   "name": "Loveseat R1 L2",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R1 L2 (2)"
+  },
+  "0z6M_LxslU2D35Uef2J_CQ": {
+   "name": "Loveseat R4 L3",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R4 L3"
+  },
+  "aVW0nyAh2ECG17I9CinIQQ": {
+   "name": "Loveseat R4 L3",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R4 L3 (2)"
+  },
+  "3Bp68-LE8UiW0dhzH1e-gg": {
+   "name": "Loveseat R1 L3",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R1 L3"
+  },
+  "u00i7midj0u54ydl6Mi5zg": {
+   "name": "Loveseat R1 L3",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R1 L3 (2)"
+  },
+  "QnNQ2l2hq0G-F2uR1gedqg": {
+   "name": "Stage Seat 3",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Stage Seat 3"
+  },
+  "USxpjPGZqUaf6Bi1iOrqew": {
+   "name": "Loveseat R3 R2",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R3 R2 (2)"
+  },
+  "TfGRhf8Tg0uS7UATRLvsvg": {
+   "name": "Loveseat R3 R2",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R3 R2"
+  },
+  "Eq7i9WN_ikmg9dTEszDmcQ": {
+   "name": "Summit Chair 2",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Summit Chair 2"
+  },
+  "g-Uzqswsnk2zWEpcQdWe_w": {
+   "name": "Loveseat R4 R1",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R4 R1 (2)"
+  },
+  "MTYwBJJIUE-vUfjVImfO2A": {
+   "name": "Loveseat R4 R1",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R4 R1"
+  },
+  "zjjqlGVRLUaS2a3hrWefew": {
+   "name": "Loveseat R2 L3",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R2 L3 (2)"
+  },
+  "eLcfF19h8k2E4YoTduyDwQ": {
+   "name": "Loveseat R2 L3",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R2 L3"
+  },
+  "ZUHkLLwWN0qy9SEg_A1xwQ": {
+   "name": "Loveseat R4 R2",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R4 R2"
+  },
+  "boyyP61As0ScBEhFAl2-IQ": {
+   "name": "Loveseat R4 R2",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R4 R2 (2)"
+  },
+  "BJ-7erU_PUiPJlt-Qh3bJA": {
+   "name": "Loveseat R1 R4",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R1 R4"
+  },
+  "ZB2MhPsDyEqbe7P1KfjTgQ": {
+   "name": "Loveseat R1 R4",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R1 R4 (2)"
+  },
+  "c5gWY3DSI0GNx-IDCQsfKA": {
+   "name": "Loveseat R3 R1",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R3 R1"
+  },
+  "jSyEJFhT40OUX1B9VXon8g": {
+   "name": "Loveseat R3 R1",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R3 R1 (2)"
+  },
+  "uDknYfdmFUWXdUGmpkhjZg": {
+   "name": "Summit Chair 3",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Summit Chair 3"
+  },
+  "oL9K51hT602RMxxHJnemzQ": {
+   "name": "Loveseat R4 L1",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R4 L1 (2)"
+  },
+  "EA6TM4bKOUWX6IhJa64JVQ": {
+   "name": "Loveseat R4 L1",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R4 L1"
+  },
+  "ywYsps5VVkyBIn7f0AWJrQ": {
+   "name": "Loveseat R1 L1",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R1 L1 (2)"
+  },
+  "KUYaQzGbCk2qI55NXVJvNA": {
+   "name": "Loveseat R1 L1",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R1 L1"
+  },
+  "FNH2r48flEqyntXhunVpxw": {
+   "name": "Loveseat R2 L4",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R2 L4 (2)"
+  },
+  "7mf9xbE75USuUkWY_z9n2A": {
+   "name": "Loveseat R2 L4",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R2 L4"
+  },
+  "y2wHt49Y202tX5OmC4YYPg": {
+   "name": "Loveseat R3 L1",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R3 L1 (2)"
+  },
+  "oE-NkoKwZEaItxeoGUFaIw": {
+   "name": "Loveseat R3 L1",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R3 L1"
+  },
+  "VQl8BHDcQ0adHUpRLtbVmQ": {
+   "name": "Loveseat R3 R4",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R3 R4"
+  },
+  "ibTMm2fwx06QqKmThkNXLw": {
+   "name": "Loveseat R3 R4",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R3 R4 (2)"
+  },
+  "3TODwZAu9U2AiDomnVbFig": {
+   "name": "Summit Chair 6",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Summit Chair 6"
+  },
+  "dVuhd9govEq5moGZzVnn7A": {
+   "name": "Loveseat R2 L1",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R2 L1 (2)"
+  },
+  "G61RzEO_dUSFWHN6RS05Lg": {
+   "name": "Loveseat R2 L1",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R2 L1"
+  },
+  "lEHE71AvYEyeYf-yaPBIRg": {
+   "name": "Loveseat R3 L3",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R3 L3 (2)"
+  },
+  "6YmN1r5shk2PjI3UDBrqCA": {
+   "name": "Loveseat R3 L3",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R3 L3"
+  },
+  "oZgT9Jcn2UOTUjoojGde3w": {
+   "name": "Loveseat R1 R1",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R1 R1 (2)"
+  },
+  "nkdabL0i9EqY3TJMdCpRlg": {
+   "name": "Loveseat R1 R1",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R1 R1"
+  },
+  "xDzv7D-fLEGW-JoxQoPs7w": {
+   "name": "Loveseat R3 L2",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R3 L2 (2)"
+  },
+  "qwC67ELKWkujgWuwPcNzQA": {
+   "name": "Loveseat R3 L2",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R3 L2"
+  },
+  "uiVlrPf5XE26hqPVFXuY3g": {
+   "name": "Loveseat R2 R1",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R2 R1 (2)"
+  },
+  "c5r5pBwkakK6spzBORvfKA": {
+   "name": "Loveseat R2 R1",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Loveseat R2 R1"
+  },
+  "Ft-DFkMxSESURJDZZnI5gg": {
+   "name": "Limo Axis",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Limo Axis (2)"
+  },
+  "OZA6z8l-o0O4DoSwtWbTGQ": {
+   "name": "Limo Axis",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Limo Axis (4)"
+  },
+  "5WlOOPJXnUufNqufPinxmA": {
+   "name": "Limo Axis",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Limo Axis"
+  },
+  "L8O2V52xf02MXcgcCLz2JQ": {
+   "name": "Limo Axis",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Limo Axis (3)"
+  },
+  "nL69I62LbUu26kr5wJbLeQ": {
+   "name": "Limo Axis",
+   "in": "The Polys Red Carpet Theatre.unity",
+   "label": "Limo Axis (5)"
+  }
+ }
+}

@@ -12,6 +12,6 @@ const scene = buildScene(scenarios[name]);
 const clock = wallClock();
 const { client, durationMs } = createMockRoomClient({ clock, scene, displayName: 'Recorder' });
 await client.joinRoom({});
-startRecorder({ source: altspaceSource(client), clock, outDir, label: name });
+startRecorder({ source: altspaceSource(client), clock, outDir, label: name, voiceCodec: process.env.XRTM_TEST_CODEC || 'wav' });
 process.send?.('recording');
 await clock.runFor(durationMs + 60_000); // far longer than the harness waits before killing us
