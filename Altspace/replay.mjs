@@ -6,6 +6,11 @@
 //             --only "Ada"    only people whose name contains this
 //             --play          start playing as soon as the cast is in
 //             --loop          start again at the end
+//             --exclude "u1,Ada"  leave these people out (user ids, or names containing this)
+//
+// From XR Time Machine 1.0: the deck's clock device writes "xrtm.replay" v2, { v: 2, layers: [{ id, rec, t (s), playing,
+// at, mute, exclude: [uid] }] }. The layer whose "rec" names this recording drives it; whoever its "exclude" lists goes
+// offstage and silent while listed (the PEOPLE page), and "mute" silences the whole cast.
 //
 // Controls, all the same transport:
 //   - the control page (Play, the timeline, the keys) that this opens in the browser;
@@ -25,7 +30,7 @@ export const PLAYER_KEY = 'xrtm.player';   // public:    { name, t, playing, dur
 const RATE = 48_000, FRAME = 480;
 const HOLD_MS = 5000;                       // a still person sends few poses: hold the last one this long
 
-export async function createReplay({ dir, sdk, clientId, roomId, instance, max = 12, only = null, offstage = 300, loop = false, log = console.log }) {
+export async function createReplay({ dir, sdk, clientId, roomId, instance, max = 12, only = null, exclude = [], offstage = 300, loop = false, log = console.log }) {
   const rec = await openRecording(dir, { codecs });
   const D = rec.durationMs;
   const ffmpeg = findFfmpeg();
@@ -80,9 +85,16 @@ export async function createReplay({ dir, sdk, clientId, roomId, instance, max =
     return null;
   }
 
+  // ---- who is left out: on the command line for good; from the deck (xrtm.replay v2) while it says so ----
+  const uidOf = (peer) => String(rec.session.peers?.[peer.id]?.userId ?? '');
+  const never = (Array.isArray(exclude) ? exclude : String(exclude ?? '').split(',')).map((x) => String(x).trim()).filter(Boolean);
+  const neverIn = (peer) => never.some((x) => x === uidOf(peer) || peer.name.toLowerCase().includes(x.toLowerCase()));
+  let leftOut = new Set(), castMuted = false;
+  const isOut = (peer) => leftOut.has(uidOf(peer));
+
   // ---- who comes back: those with a body, the most talkative first ----
   const spoke = (p) => p.turns.reduce((s, [a, b]) => s + (b - a), 0);
-  let people = [...rec.peers.values()].filter((p) => !only || p.name.toLowerCase().includes(String(only).toLowerCase()));
+  let people = [...rec.peers.values()].filter((p) => (!only || p.name.toLowerCase().includes(String(only).toLowerCase())) && !neverIn(p));
   people = people.map((p) => ({ p, first: firstLine(p) })).filter((x) => x.first).sort((a, b) => spoke(b.p) - spoke(a.p));
   const left = people.length - max;
   people = people.slice(0, max);
@@ -111,7 +123,7 @@ export async function createReplay({ dir, sdk, clientId, roomId, instance, max =
     let last = first, decoded = null, decodedFor = null;
     const cur = () => {
       const t = now();
-      if (!presentAt(peer, t)) return null;
+      if (!presentAt(peer, t) || isOut(peer)) return null;
       const l = lineAt(peer.id, t);
       return l && t - l.t <= HOLD_MS ? l : null;
     };
@@ -182,7 +194,8 @@ export async function createReplay({ dir, sdk, clientId, roomId, instance, max =
         const skip = Math.min(queued, Math.floor(target - written - RATE * 0.08));
         take(skip); written += skip;
       }
-      while (written < target && queued >= FRAME && voice.buffer.bufferedMs < 120) { voice.buffer.write(take(FRAME)); written += FRAME; }
+      const silent = castMuted || isOut(peer);   // left out or muted: the voice keeps its place but isn't heard
+      while (written < target && queued >= FRAME && (silent || voice.buffer.bufferedMs < 120)) { const f = take(FRAME); if (!silent) voice.buffer.write(f); written += FRAME; }
       if (queued < RATE && proc.stdout.isPaused()) proc.stdout.resume();
     });
 
@@ -221,8 +234,27 @@ export async function createReplay({ dir, sdk, clientId, roomId, instance, max =
     if (typeof raw === 'string') { try { raw = JSON.parse(raw); } catch { raw = null; } }
     return raw && typeof raw === 'object' ? raw : null;
   };
+  // xrtm.replay v2 (XR Time Machine 1.0): the layer that names this recording
+  const names = new Set([dir.replace(/[\\/]+$/, '').split(/[\\/]/).pop(), rec.session.follows?.id, rec.session.label].filter(Boolean).flatMap((n) => [String(n), String(n).replace(/\.bot$/, '')]));
+  let lastV2 = null;
+  function commandV2(c, first) {
+    const l = (c.layers || []).find((x) => names.has(String(x.rec))) ?? null;
+    if (!l) return;
+    const ex = new Set((l.exclude || []).map(String));
+    const exChanged = [...ex].join() !== [...leftOut].join() || !!l.mute !== castMuted;
+    leftOut = ex; castMuted = !!l.mute;
+    if (exChanged) { log(`replay: left out now: ${[...ex].join(', ') || 'nobody'}${castMuted ? ' (muted)' : ''}`); for (const a of actors) a.resync(); }
+    const id = `${c.seq}|${l.playing}|${l.playing ? '' : l.t}`;
+    if (id === lastV2 || first) { lastV2 = id; return; }
+    lastV2 = id;
+    // t is the deck's time for the layer when written; while playing, it has moved on since (clocks differ, so at most 5 s)
+    const since = l.playing && Number.isFinite(l.at) ? Math.max(0, Math.min(5000, Date.now() - l.at)) : 0;
+    set(!!l.playing, Math.round((Number(l.t) || 0) * 1000 + since), 'deck');
+  }
   function command(first = false) {
-    const c = readCmd();
+    const c0 = readCmd();
+    if (c0?.v === 2) return commandV2(c0, first);
+    const c = c0;
     const id = c ? `${c.seq}|${c.cmd}|${c.t}|${c.d}` : null;
     if (id === lastCmd) return;
     lastCmd = id;
@@ -263,7 +295,7 @@ export async function createReplay({ dir, sdk, clientId, roomId, instance, max =
 }
 
 // Joins the world named on the command line and returns a replay of `dir` there.
-export async function replayInWorld({ dir, target, max, only, loop, log = console.log }) {
+export async function replayInWorld({ dir, target, max, only, exclude, loop, log = console.log }) {
   const sdk = await import('altspace.js');
   const lookup = sdk.createAltspaceClient();
   let world;
@@ -271,6 +303,6 @@ export async function replayInWorld({ dir, target, max, only, loop, log = consol
     world = await sdk.resolveWorld(target, { worldsDomain: lookup.config.worldsDomain, getBySlug: (slug) => lookup.worlds.getBySlug(slug) });
   } finally { try { lookup.dispose(); } catch { /* disposed */ } }
   if ('error' in world) throw new Error(world.error);
-  const replay = await createReplay({ dir, sdk, clientId: process.env.ALTSPACE_CLIENT_ID, roomId: world.roomId, instance: world.instance, max, only, loop, log });
+  const replay = await createReplay({ dir, sdk, clientId: process.env.ALTSPACE_CLIENT_ID, roomId: world.roomId, instance: world.instance, max, only, exclude, loop, log });
   return { replay, world };
 }

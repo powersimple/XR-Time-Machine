@@ -49,6 +49,12 @@ export function startRecorder({ source, clock, outDir, label = 'recording', voic
   const seenObjects = new Map(); // object id -> { key, owner }
   const stats = { poseSamples: 0, voiceFrames: 0, voiceErrors: 0, stateChanges: 0, objectSamples: 0 };
   const markers = [];
+  // Left out (XR Time Machine's PEOPLE page, or a replay bot): their poses, voice and user state aren't recorded while
+  // they are; an event says when. By user id, so it holds across a reconnect.
+  const excluded = new Set();
+  const isReplayBot = (r) => /\(replay\)\s*$/.test(r?.displayName ?? '');
+  const left = (id) => { const r = roster.get(id); return !!r && (isReplayBot(r) || (r.userId != null && excluded.has(String(r.userId)))); };
+  stats.excludedPoses = 0; stats.excludedVoiceFrames = 0;
   let stopped = false;
   let roomTime;
   try { roomTime = source.roomTime?.(); } catch { /* optional */ }
@@ -104,6 +110,7 @@ export function startRecorder({ source, clock, outDir, label = 'recording', voic
     const t = atFine();
     for (const [id, r] of roster) {
       if (!r.present) continue;
+      if (left(id)) { stats.excludedPoses++; continue; }
       let pose;
       try { pose = source.samplePose(id); } catch (error) { log(`recorder pose ${id}: ${error.message}`); continue; }
       if (!pose) continue;
@@ -132,6 +139,7 @@ export function startRecorder({ source, clock, outDir, label = 'recording', voic
     else line(state, { t: at(), type: 'room', scope: e.scope, changes: e.changes });
   })));
   if (source.onUserState) offs.push(source.onUserState(guarded('user state', (e) => {
+    if (left(e.peerId)) return;
     stats.stateChanges++;
     line(state, { t: at(), type: 'user', peer: e.peerId, ...(e.full ? { full: true } : {}), ...(e.removed ? { removed: true } : {}), changes: e.changes ?? [] });
   })));
@@ -170,6 +178,8 @@ export function startRecorder({ source, clock, outDir, label = 'recording', voic
 
   const stopVoice = source.onVoiceFrame((frame) => {
     if (stopped) return;
+    // a left-out voice isn't written: the gap is silence on that track, as a mute is
+    if (left(frame.peerId)) { stats.excludedVoiceFrames++; return; }
     try {
       let mono = downmix(frame.samples, frame.channels);
       if (frame.sampleRate !== SAMPLE_RATE) mono = resampleLinear(mono, frame.sampleRate, SAMPLE_RATE);
@@ -197,7 +207,7 @@ export function startRecorder({ source, clock, outDir, label = 'recording', voic
       poseHz: POSE_HZ, objectHz: OBJECT_HZ, dedupePoses, voiceSampleRate: SAMPLE_RATE, voiceCodec, ...(voiceCodec === 'opus' ? { voiceKbps } : {}),
       video: false, // by design
       files: { poses: 'poses.jsonl', events: 'events.jsonl', state: 'state.jsonl', objects: 'objects.jsonl' },
-      ...stats, objectsSeen: seenObjects.size, markers, ...rest,
+      ...stats, objectsSeen: seenObjects.size, markers, excluded: [...excluded], ...rest,
       // a voice heard from someone the roster never listed (a race at join): the file is kept and named here
       voicesWithoutPeer: [...voiceFiles].filter(([id]) => !roster.has(id)).map(([id, file]) => ({ id, file })),
       peers: Object.fromEntries([...roster].map(([id, r]) => [id, {
@@ -249,8 +259,20 @@ export function startRecorder({ source, clock, outDir, label = 'recording', voic
     });
   }
 
+  // Who is left out now (user ids). Each change is a marker: { type: 'exclude', uids, added, removed }.
+  function exclude(uids) {
+    if (stopped) return;
+    const next = new Set([...(uids ?? [])].map(String));
+    const added = [...next].filter((u) => !excluded.has(u)), removed = [...excluded].filter((u) => !next.has(u));
+    if (!added.length && !removed.length) return;
+    excluded.clear(); for (const u of next) excluded.add(u);
+    for (const [id, r] of roster) if (r.userId != null && added.includes(String(r.userId))) { lastPose.delete(id); voices.get(id)?.flush(); }
+    mark('exclude', { uids: [...next], added, removed });
+  }
+
   return {
-    stop, mark, outDir,
+    stop, mark, exclude, outDir,
+    get excluded() { return [...excluded]; },
     elapsedMs: at,
     stats: () => ({ ...stats, peers: [...roster.values()].filter((r) => r.present).length, voices: voices.size, objects: seenObjects.size }),
   };

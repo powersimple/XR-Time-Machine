@@ -1,0 +1,9 @@
+{
+  "name": "com.powersimple.xrtm",
+  "version": "1.0.0",
+  "displayName": "XR Time Machine",
+  "description": "Record, replay, layer and present in AltspaceVR worlds: one console, a hand palette, a miniature diorama, rock-solid media and scene state. Editor tooling plus a world-script runtime.",
+  "unity": "6000.3",
+  "author": { "name": "Ben Erwin / powersimple" },
+  "keywords": ["altspacevr", "recording", "replay", "xrtm"]
+}

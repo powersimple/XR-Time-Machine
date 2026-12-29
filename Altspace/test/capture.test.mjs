@@ -17,7 +17,7 @@ import { captureReport } from '../../core/check.mjs';
 import { decodeVoiceFile, findFfmpeg } from '../../core/voice-sink.mjs';
 import { altspaceSource } from '../adapter.mjs';
 import { codecs } from '../codec.mjs';
-import { createFollower, recordingKeys } from '../follow.mjs';
+import { createFollower, recordingKeys, excludedUids } from '../follow.mjs';
 
 let failed = 0, passed = 0;
 const ok = (cond, what, detail = '') => { if (cond) { passed++; console.log(`ok: ${what}`); } else { failed++; console.log(`FAIL: ${what}${detail ? `  (${detail})` : ''}`); } };
@@ -132,6 +132,39 @@ if (!findFfmpeg()) { console.log('FAIL: ffmpeg with libopus is not installed: Op
   ok(a.length >= 10 && a.length <= 12 && b.length >= 298, `de-duplication: someone sitting still writes ${a.length} poses in 10 s; someone walking writes ${b.length}`);
   let gap = 0; for (let i = 1; i < a.length; i++) gap = Math.max(gap, a[i].t - a[i - 1].t);
   ok(gap <= 1040, `de-duplication: a still person is still written every second (longest gap ${Math.round(gap)} ms)`);
+}
+
+// ---------- 2b. leaving people out (XR Time Machine's PEOPLE page) ----------
+{
+  ok(JSON.stringify(excludedUids({ 'xrtm1.deck': JSON.stringify({ ex: { u2: 'Bea', u1: 'Al' } }) })) === '["u1","u2"]' && excludedUids({}).length === 0 && excludedUids({ 'xrtm1.deck': 'not json' }).length === 0,
+    'exclusion: the deck\'s room-wide list is read as user ids');
+  const voiceHandlers = [];
+  const source = {
+    platform: 'test',
+    peers: () => [{ id: 'a', displayName: 'Al', userId: 'u1' }, { id: 'b', displayName: 'Bea', userId: 'u2' }, { id: 'c', displayName: 'Al (replay)', userId: 'bot9' }],
+    on: () => () => {}, onVoiceFrame: (f) => { voiceHandlers.push(f); return () => {}; },
+    samplePose: () => ({ position: [0, 800, 0], rotation: [0, 0, 0, 1] }),
+  };
+  const clock = virtualClock();
+  const dir = fresh('test-capture-exclude');
+  const recorder = startRecorder({ source, clock, outDir: dir });
+  const talk = clock.every(20, () => { for (const id of ['a', 'b']) for (const f of voiceHandlers) f({ peerId: id, samples: new Float32Array(960).fill(0.1), channels: 1, sampleRate: 48000 }); });
+  await clock.runFor(3000);
+  recorder.exclude(['u2']);                       // Bea is left out from 3 s
+  await clock.runFor(3000);
+  recorder.exclude([]);                           // and back in at 6 s
+  await clock.runFor(2000);
+  talk();
+  const session = await recorder.stop();
+  const p = lines(dir, 'poses.jsonl');
+  const bea = p.filter((l) => l.peer === 'b'), al = p.filter((l) => l.peer === 'a');
+  const beaGap = bea.filter((l) => l.t > 3100 && l.t < 5900).length;
+  ok(beaGap === 0 && bea.some((l) => l.t > 6100) && al.filter((l) => l.t > 3100 && l.t < 5900).length > 70,
+    `exclusion: no body for Bea while she's left out (${beaGap} poses), hers again after, Al's throughout`);
+  ok(p.every((l) => l.peer !== 'c'), 'exclusion: a replay bot is never recorded as a person');
+  const ex = session.markers.filter((m) => m.type === 'exclude');
+  ok(ex.length === 2 && ex[0].added[0] === 'u2' && ex[1].removed[0] === 'u2' && Math.abs(ex[0].t - 3000) < 50, 'exclusion: the timeline says when she was left out and when she came back');
+  ok(session.excludedVoiceFrames > 100 && session.peers.b.voiceFile, `exclusion: her voice isn't written while she's out (${session.excludedVoiceFrames} frames dropped), her track exists for the rest`);
 }
 
 // ---------- 3. following the moderator's Record and Stop ----------

@@ -19,6 +19,7 @@
     "view": "node view.mjs",
     "sim": "node --env-file-if-exists=.env record.mjs --mock --scenario show --out recordings/sim-show",
     "test:capture": "node test/capture.test.mjs",
+    "test:replay": "node test/replay.test.mjs",
     "show": "node --env-file-if-exists=.env record.mjs --follow",
     "probe": "node --env-file-if-exists=.env bots/probe.mjs",
     "report": "node view.mjs --check",

@@ -14,8 +14,16 @@
 import { join } from 'node:path';
 
 export const REC_PREFIX = 'xrtm.recs.';
+export const DECK_KEY = 'xrtm1.deck';   // XR Time Machine 1.0's deck: its "ex" is who the room leaves out of recordings
 export const STATUS_KEY = 'xrtm';
-export const FOLLOWER_VERSION = '0.6.0';
+export const FOLLOWER_VERSION = '0.7.0';
+
+// Who the deck leaves out of recordings, room-wide: user ids (deck.ex is { uid: name }).
+export function excludedUids(values) {
+  let d = values?.[DECK_KEY];
+  if (typeof d === 'string') { try { d = JSON.parse(d); } catch { return []; } }
+  return d && d.ex && typeof d.ex === 'object' ? Object.keys(d.ex).sort() : [];
+}
 
 // Every "xrtm.recs.*" entry in a flat room-state map, parsed: [{ key, rec }].
 export function recordingKeys(values) {
@@ -90,6 +98,8 @@ export function createFollower({ client, clock, outRoot, makeRecorder, lingerMs 
       log(`Recording ${id} (started by ${first.by ?? 'a moderator'}) → ${outDir}`);
     }
     if (!current) return;
+    // the PEOPLE page: whoever the deck leaves out isn't recorded (body, voice, user state) while they are
+    if (current.recorder.exclude) current.recorder.exclude(excludedUids(client.getRoomState?.().values));
     for (const { key, rec } of live) {
       // a chapter marked on the sleeve: the key carries a running count and the newest label
       const marks = Number(rec.marks) || 0;

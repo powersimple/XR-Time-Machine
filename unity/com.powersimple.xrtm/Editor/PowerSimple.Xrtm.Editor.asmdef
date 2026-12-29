@@ -1,0 +1,14 @@
+{
+    "name": "PowerSimple.Xrtm.Editor",
+    "rootNamespace": "XRTM.Editor",
+    "references": [ "BS.SDK" ],
+    "includePlatforms": [ "Editor" ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

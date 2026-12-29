@@ -4,7 +4,7 @@
 //   npm run view -- <folder> --check        print a capture report and exit (no browser)
 //   npm run replay -- <folder> --world <world>   the same page, and its Play also plays the recording IN THE WORLD:
 //                                           a bot for each recorded person, in their avatar, with their voice
-//                                           (--max 12 people, --only "name"). A moderator's sleeve controls it too.
+//                                           (--max 12 people, --only "name", --exclude "uid,name"). A moderator's sleeve controls it too.
 // It serves on this computer only (127.0.0.1).
 import { createServer } from 'node:http';
 import { createReadStream, existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
@@ -20,7 +20,7 @@ import { loadNames, worldOf } from './names.mjs';
 const args = process.argv.slice(2);
 const opt = (name, fallback) => (args.includes(`--${name}`) ? args[args.indexOf(`--${name}`) + 1] : fallback);
 const port = Number(opt('port', 47810));
-let dir = args.find((a, i) => !a.startsWith('--') && !(i > 0 && ['--port', '--world', '--max', '--only'].includes(args[i - 1])));
+let dir = args.find((a, i) => !a.startsWith('--') && !(i > 0 && ['--port', '--world', '--max', '--only', '--exclude'].includes(args[i - 1])));
 if (!dir) {
   const roots = ['recordings', join(homedir(), 'Documents', 'AltspaceVR', 'XRTimeMachine')].filter(existsSync);
   const all = roots.flatMap((r) => readdirSync(r).map((d) => join(r, d))).filter((d) => existsSync(join(d, 'session.json')));
@@ -129,7 +129,7 @@ server.listen(port, '127.0.0.1', () => {
   console.log(`\nPlayback of ${dir}\n  ${at}   (Ctrl-C closes it)`);
   if (worldTarget) {
     const say = (m) => { inWorld.log.push(m); console.log(m); };
-    import('./replay.mjs').then(({ replayInWorld }) => replayInWorld({ dir, target: worldTarget, max: Number(opt('max', 12)), only: opt('only', null), loop: args.includes('--loop'), log: say }))
+    import('./replay.mjs').then(({ replayInWorld }) => replayInWorld({ dir, target: worldTarget, max: Number(opt('max', 12)), only: opt('only', null), exclude: opt('exclude', ''), loop: args.includes('--loop'), log: say }))
       .then(({ replay }) => { inWorld.replay = replay; inWorld.state = 'ready'; if (args.includes('--play')) replay.play(0); say(`In ${worldTarget}: ${replay.cast.join(', ')}. Press Play on the page, or on a moderator's sleeve.`); })
       .catch((error) => { inWorld.state = 'failed'; inWorld.error = String(error?.message ?? error); say(`Could not play in ${worldTarget}: ${inWorld.error}`); });
     const bye = async () => { try { await inWorld.replay?.close(); } finally { process.exit(0); } };
